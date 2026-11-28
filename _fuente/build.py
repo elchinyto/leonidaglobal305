@@ -164,12 +164,12 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
 import json as _jsonld, datetime as _dt
-PUBLICADO = {"misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
+PUBLICADO = {"autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
 def jsonld(slug, title, desc):
     url = f"{DOMAIN}/{'' if slug == 'index.html' else slug}"
     hoy = _dt.date.today().isoformat()
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 27 de noviembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 28 de noviembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="autos-raros-gta-6.html"><span class="mile">Nuevo</span><h3>Autos raros de GTA 6</h3><p>Dónde están el Infernus, el Hellfire, el Toros dorado y los autos de Randy, a qué hora salen y cómo quedártelos.</p></a></li>
   <li><a href="misiones-gta-6.html"><span class="mile">Nuevo</span><h3>Misiones de GTA 6</h3><p>Las 91 misiones de los 5 capítulos en orden, cuáles son de Jason o Lucia y las secundarias que se pierden.</p></a></li>
   <li><a href="casas-seguras-garajes-gta-6.html"><span class="mile">Nuevo</span><h3>Casas seguras y garajes de GTA 6</h3><p>Dónde viven Jason y Lucia en cada capítulo, los ocho garajes con sus precios y el trofeo Little Boxes.</p></a></li>
   <li><a href="armas-gta-6.html"><span class="mile">Nuevo</span><h3>Armas de GTA 6</h3><p>Ammu-Nation, el casillero y el maletero, y las más de cien armas únicas de icono amarillo.</p></a></li>
@@ -453,6 +454,7 @@ fecha = f"""
   <li>Según Sony, en ese tiempo se jugaron <strong>683 millones de horas</strong>, unas 17 horas de media por jugador, y fue el primer juego que se abrió en el 70% de las PS5 nuevas.</li>
   <li>Son jugadores, no copias vendidas: Sony no dio cifras de ventas.</li>
   <li><strong>Estimación, no oficial:</strong> la firma de análisis Alinea Analytics calcula unos <strong>45 millones de copias</strong> vendidas al cierre del fin de semana (unos 33.7 millones en PS5 y 11.2 millones en Xbox Series X|S), más de 4,000 millones de dólares y unos 40.8 millones de jugadores el domingo 22. Take-Two no ha confirmado esas cifras.</li>
+  <li><strong>Nueva estimación (27 de noviembre), tampoco oficial:</strong> Alinea Analytics sube su cálculo a unos <strong>53 millones de copias</strong> y unos 4,700 millones de dólares, con cerca de 13 millones en Xbox. Ni Rockstar ni Take-Two han dado una cifra de ventas desde la del primer día.</li>
 </ul>
 <h2>Ventas del primer día: 3,790 millones de dólares (20 de noviembre)</h2>
 <p>Take-Two publicó un comunicado oficial con las primeras cifras del lanzamiento:</p>
@@ -1899,7 +1901,7 @@ dinero = f"""
   <tbody>
     <tr><td>1</td><td>Ninguno: avanza la historia y guarda hasta 5,000 dólares en Family Savings</td><td>No farmear</td></tr>
     <tr><td>2</td><td>Vender autos a Moses</td><td>Desde unos 1,000 dólares por auto</td></tr>
-    <tr><td>3</td><td>Joyerías y la lista de autos de Randy</td><td>10,000 a 25,000 por joyería; más de 30,000 por auto de Randy</td></tr>
+    <tr><td>3</td><td>Joyerías y la lista de autos de Randy</td><td>10,000 a 25,000 por joyería; de 20,000 a más de 30,000 por auto de Randy</td></tr>
     <tr><td>Final del 4 y después de la historia</td><td>Cámaras acorazadas de los bancos grandes</td><td>Hasta 205,000 dólares</td></tr>
   </tbody>
 </table></div>
@@ -1929,7 +1931,7 @@ dinero = f"""
   <thead><tr><th>Método</th><th>Cuándo se abre</th><th>Pago aproximado</th><th>Qué saber</th></tr></thead>
   <tbody>
     <tr><td>Joyerías</td><td>Misión "Yasmani's Jewelry Jobs"</td><td>10,000 a 25,000 dólares</td><td>Abre la caja fuerte de la trastienda y roba varias seguidas. Las tiendas se reponen con el tiempo.</td></tr>
-    <tr><td>Lista de deseos de Randy</td><td>Capítulo 3, cuando consigues el clonador de llaves (Key Cloner)</td><td>Más de 30,000 dólares por auto en buen estado</td><td>Son 18 autos de gama alta. Las pistas de cada uno aparecen en la app de recordatorios del teléfono.</td></tr>
+    <tr><td>Lista de deseos de Randy</td><td>Capítulo 3, cuando consigues el clonador de llaves (Key Cloner)</td><td>De unos 20,000 a más de 30,000 dólares por auto en buen estado</td><td>Son unos 20 autos de gama alta (las guías dan entre 16 y 22). Las pistas de cada uno aparecen en la app de recordatorios del teléfono.</td></tr>
     <tr><td>Bancos pequeños y prestamistas</td><td>Misión "Credit Check"</td><td>Miles de dólares en billetes marcados</td><td>Necesitas el Dye Pack Jammer para que la tinta no arruine el dinero.</td></tr>
   </tbody>
 </table></div>
@@ -2218,6 +2220,86 @@ garajes = f"""
 <p>¿Ya tienes dónde guardar los autos? Ahora llénalos de <a href="armas-gta-6.html">armas</a> y sal a por <a href="dinero-rapido-gta-6.html">dinero</a>.</p>
 {AFF}"""
 
+autos = f"""
+<span class="mile">Guía</span>
+<h1>Autos raros de GTA 6: ubicaciones, horas y cómo quedártelos</h1>
+{UPD}
+<p class="lede">En Leonida hay autos que no salen por la calle cualquier día: superdeportivos con rastreador, autos dorados escondidos en garajes de mansiones y los encargos de Randy. Aquí tienes dónde está cada uno, a qué hora aparece, qué necesitas para robarlo y cómo quedártelo sin que te lo quite la policía.</p>
+<div class="note"><strong>Ojo:</strong> solo ponemos las ubicaciones que coinciden en al menos dos guías publicadas tras el lanzamiento. Rockstar no ha publicado una lista oficial, y las guías todavía no se ponen de acuerdo en cuántos autos raros hay ni en algunos precios. Los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Lo básico: cerraduras, rastreadores y quién te compra el auto</h2>
+<ul>
+  <li><strong>Escanea antes de robar.</strong> El escáner del teléfono te dice si el auto está cerrado, si tiene alarma o rastreador, cuánto pagan por él y cuánto cuesta registrarlo.</li>
+  <li><strong>Ganzúa y clonador de llaves.</strong> Los autos viejos se abren con ganzúa. Los modernos y de lujo piden el <strong>clonador de llaves (Key Cloner)</strong>, que consigues en el Capítulo 3 con el primer encargo de Randy.</li>
+  <li><strong>Rastreadores.</strong> Si el auto tiene rastreador y vas despacio, avisa a la policía. Sin rastreador, se lo puedes llevar a <strong>Moses</strong> desde el Capítulo 2. Con rastreador normal, a un <strong>Pay 'n' Spray</strong> desde el Capítulo 3 o a Randy. Con rastreador avanzado, al principio solo te lo acepta <strong>Randy</strong>.</li>
+  <li><strong>Para quedártelo hay que registrarlo</strong>, y eso cuesta dinero y necesita una plaza libre. Si no tienes sitio, compra un garaje (precios en la guía de <a href="casas-seguras-garajes-gta-6.html">casas seguras y garajes</a>).</li>
+  <li><strong>Los daños bajan el pago.</strong> Un auto que llega sin un rasguño paga bastante más, así que conduce con calma una vez despistada la policía.</li>
+  <li><strong>¿No es la hora?</strong> Duerme en la casa segura para pasar el tiempo hasta la hora en que sale el auto.</li>
+</ul>
+{AD}
+
+<h2>La lista de deseos de Randy</h2>
+<p>Randy es un "fence" de autos de lujo que conoces en el Capítulo 3. Su primer encargo es robar un <strong>Zorrusso</strong>, y con él consigues el clonador de llaves y se abre su lista de deseos: superdeportivos concretos repartidos por el mapa, con las pistas en la app de recordatorios del teléfono.</p>
+<ul>
+  <li><strong>Cuántos son:</strong> las guías no coinciden; dan entre 16 y 22 autos.</li>
+  <li><strong>Cuánto paga:</strong> de unos 20,000 a más de 30,000 dólares por auto, según el modelo, y más si llega sin daños. Es de lo mejor para ganar dinero en el Capítulo 3 (lo tienes en la guía de <a href="dinero-rapido-gta-6.html">dinero rápido</a>).</li>
+  <li><strong>Trofeo:</strong> terminar la última misión de Randy da el bronce <strong>Supply &amp; Demand</strong>.</li>
+</ul>
+
+<h2>Dónde están los autos de la lista</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Auto</th><th>Dónde</th><th>Cuándo</th><th>Qué saber</th></tr></thead>
+  <tbody>
+    <tr><td>Infernus</td><td>Estacionamiento de la comisaría de Crosstown, planta 7 (NW 9th Street), Vice City</td><td>Cualquier hora</td><td>Clonador de llaves y rastreador. Para salir sin cruzarte con la policía, usa el salto de la última planta.</td></tr>
+    <tr><td>Gauntlet Hellfire</td><td>Desguace M7, al este del Boone Speedway, en Hamlet</td><td>Cualquier hora</td><td>Abre primero los portones del desguace para poder sacarlo.</td></tr>
+    <tr><td>Toros</td><td>Frente a Pegassi Residences, Tequesta Retreat</td><td>De 18:30 a 19:30</td><td>Solo aparece en esa franja.</td></tr>
+    <tr><td>Paragon</td><td>Frente al bar Banana Hole, Shore Drive, Ocean Beach</td><td>Hacia las 18:00</td><td>Tiene rastreador.</td></tr>
+    <tr><td>Banshee</td><td>Frente al Sweet Bay Inn, Capri</td><td>De 3:00 a 4:00</td><td>Clonador de llaves.</td></tr>
+    <tr><td>Tempesta</td><td>NE 3rd Street, Vice City</td><td>Hacia las 13:00</td><td>Sale en un evento con una grúa: hay que soltarlo de la grúa antes de llevártelo.</td></tr>
+    <tr><td>Growler</td><td>Última planta del estacionamiento de Fig Street, Ocean Beach</td><td>Hacia las 17:00</td><td>Algunas guías también lo han visto por Shore Drive y Capri.</td></tr>
+    <tr><td>Mamba GT</td><td>Mansión de Leaf Links, Vice Beach</td><td>Con su misión</td><td>Se añade con un encargo de la historia de Randy.</td></tr>
+  </tbody>
+</table></div>
+<p>Las guías no se ponen de acuerdo con el resto de la lista (Furia, Vitello, Vacca, Itali RSX y otros): cada una los coloca en un sitio distinto. Los añadiremos cuando coincidan.</p>
+{AD}
+
+<h2>Otros autos raros que vale la pena buscar</h2>
+<p>Fuera de la lista de Randy hay autos únicos, con colores o piezas especiales, aparcados siempre en el mismo sitio. Muchos están en garajes de mansiones de Vice Beach.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Auto</th><th>Dónde</th><th>Qué saber</th></tr></thead>
+  <tbody>
+    <tr><td>Superdeportivo dorado</td><td>Bajo el hotel Crimson Palms, Washington Island</td><td>Uno de los autos más llamativos del juego.</td></tr>
+    <tr><td>SUV dorado (matrícula CASH TALKS)</td><td>Garaje de una mansión en Casanova Island</td><td>Entero de oro, matrícula incluida.</td></tr>
+    <tr><td>Royal Ruby Emerus</td><td>Mansión de Vespucci Island, junto a Neptune Circle</td><td>Se vende por unos 33,000 dólares.</td></tr>
+    <tr><td>Thrax</td><td>Garaje de una mansión en Starfish Island</td><td>Registrarlo cuesta unos 70,000 dólares, de los más caros del juego.</td></tr>
+    <tr><td>Charred Toros</td><td>Frente a una casa de La Perle, Vice City</td><td>Está abierto y sin rastreador. Registrarlo cuesta unos 8,950 dólares, así que es un superauto barato para quedarte pronto.</td></tr>
+    <tr><td>Penumbra FF verde</td><td>Garaje de una villa en Vespucci Island</td><td>Un clásico de los 90, sin rastreador según las guías.</td></tr>
+  </tbody>
+</table></div>
+<div class="note"><strong>Consejo:</strong> si no tienes plaza libre, no lo registres todavía. Véndelo o déjalo en el garaje y vuelve cuando tengas sitio: un auto único que destrozas o abandonas sin registrar puede desaparecer.</div>
+
+<h2>Autos gratis de las ediciones y GTA+</h2>
+<ul>
+  <li><strong>GTA+:</strong> el <strong>Venturas BLVD Elegy</strong>, desde el Capítulo 3.</li>
+  <li><strong>Edición Ultimate:</strong> trae, entre otros, los clásicos que restaura <strong>Wyman</strong>. Qué incluye cada edición está en <a href="fecha-precio-ediciones.html">fecha, precio y ediciones</a>.</li>
+  <li><strong>Vehículos militares:</strong> los tanques y aviones de la base aérea de Mile Zero se pueden robar, pero según las guías no te los puedes quedar.</li>
+</ul>
+
+<h2>Trofeos de vehículos</h2>
+<p>Además de Supply &amp; Demand, descubrir 100 vehículos da <strong>Whip It Good</strong>, y hay otro por registrar 10 vehículos. La lista completa, en la guía de <a href="trofeos-logros-gta-6.html">trofeos y logros</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Dónde está el Infernus en GTA 6?</dt><dd>En la planta 7 del estacionamiento de la comisaría de Crosstown, en NW 9th Street, Vice City. Necesitas el clonador de llaves y tiene rastreador.</dd>
+  <dt>¿Cómo se consigue el clonador de llaves?</dt><dd>En el Capítulo 3, con el primer encargo de Randy, el robo del Zorrusso.</dd>
+  <dt>¿Cómo me quedo un auto con rastreador?</dt><dd>Con rastreador normal, regístralo en un Pay 'n' Spray a partir del Capítulo 3. Los de rastreador avanzado, al principio, solo te los acepta Randy.</dd>
+  <dt>¿Cuántos autos tiene la lista de Randy?</dt><dd>Las guías dan entre 16 y 22. Rockstar no ha dado una cifra.</dd>
+  <dt>¿Dónde está el auto dorado de GTA 6?</dt><dd>Hay dos famosos: un superdeportivo dorado bajo el hotel Crimson Palms, en Washington Island, y un SUV dorado con matrícula CASH TALKS en un garaje de Casanova Island.</dd>
+  <dt>¿Por qué no aparece el auto que busco?</dt><dd>Varios solo salen a una hora concreta. Duerme en la casa segura hasta esa hora y vuelve.</dd>
+</dl>
+<p>¿Ya tienes el auto? Guárdalo en un <a href="casas-seguras-garajes-gta-6.html">garaje</a> y sal a por el siguiente <a href="robos-atracos-gta-6.html">golpe</a>.</p>
+{AFF}"""
+
 misiones = f"""
 <span class="mile">Guía</span>
 <h1>Misiones de GTA 6: lista completa de los 5 capítulos en orden</h1>
@@ -2296,6 +2378,7 @@ misiones = f"""
 {AFF}"""
 
 pages = {
+    "autos-raros-gta-6.html": (autos, "Autos raros de GTA 6: ubicaciones, horas y lista de Randy | Leonida Global 305", "Dónde encontrar los autos raros de GTA 6: Infernus, Gauntlet Hellfire, Toros, el auto dorado y la lista de Randy, a qué hora salen y cómo registrarlos.", True),
     "misiones-gta-6.html": (misiones, "Misiones de GTA 6: lista completa de los 5 capítulos | Leonida Global 305", "Las 91 misiones de la historia de GTA 6 en orden, capítulo a capítulo: cuáles son de Jason o Lucia, puntos sin retorno y secundarias que se pierden.", True),
     "casas-seguras-garajes-gta-6.html": (garajes, "Casas seguras y garajes de GTA 6: ubicaciones y precios | Leonida Global 305", "Las casas seguras de GTA 6 en cada capítulo, los ocho garajes que se compran con sus precios, los garajes gratis, el trofeo Little Boxes y cuántos autos puedes tener.", True),
     "armas-gta-6.html": (armas, "Armas de GTA 6: Ammu-Nation, armas únicas y casilleros | Leonida Global 305", "Cómo funcionan las armas en GTA 6: tipos y modelos, cómo comprar en Ammu-Nation, el casillero y el maletero, y qué son las más de cien armas únicas de icono amarillo.", True),
@@ -2321,6 +2404,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "autos-raros-gta-6.html": ["Macetes GTA 6", "GTABay", "Leonida Players", "Prodigy Gamers", "GTA Culture", "Gameta", "PowerPyx", "GTA BOOM"],
     "misiones-gta-6.html": ["PC Gamer", "Game Rant", "KeenGamer", "PowerPyx", "Beebom"],
     "casas-seguras-garajes-gta-6.html": ["GTABase", "Game Rant", "Timesaver", "FinalBoss", "BoostBase", "GTA BOOM", "Insider Gaming", "GTA Wiki"],
     "armas-gta-6.html": ["Insider Gaming", "PowerPyx", "Dexerto", "GTABase", "GamesRadar+", "AllGTAWorld"],
@@ -2331,7 +2415,7 @@ CREDITOS = {
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
     "notas-resenas-gta-6.html": ["Metacritic", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7"],
-    "fecha-precio-ediciones.html": ["Rockstar Games", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
+    "fecha-precio-ediciones.html": ["Rockstar Games", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
     "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com"],
