@@ -164,12 +164,12 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
 import json as _jsonld, datetime as _dt
-PUBLICADO = {"autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
+PUBLICADO = {"policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
 def jsonld(slug, title, desc):
     url = f"{DOMAIN}/{'' if slug == 'index.html' else slug}"
     hoy = _dt.date.today().isoformat()
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 28 de noviembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 29 de noviembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="policia-estrellas-gta-6.html"><span class="mile">Nuevo</span><h3>Cómo perder a la policía en GTA 6</h3><p>Qué significa cada estrella, los iconos de heat y cómo escapar sin perder tu dinero.</p></a></li>
   <li><a href="autos-raros-gta-6.html"><span class="mile">Nuevo</span><h3>Autos raros de GTA 6</h3><p>Dónde están el Infernus, el Hellfire, el Toros dorado y los autos de Randy, a qué hora salen y cómo quedártelos.</p></a></li>
   <li><a href="misiones-gta-6.html"><span class="mile">Nuevo</span><h3>Misiones de GTA 6</h3><p>Las 91 misiones de los 5 capítulos en orden, cuáles son de Jason o Lucia y las secundarias que se pierden.</p></a></li>
   <li><a href="casas-seguras-garajes-gta-6.html"><span class="mile">Nuevo</span><h3>Casas seguras y garajes de GTA 6</h3><p>Dónde viven Jason y Lucia en cada capítulo, los ocho garajes con sus precios y el trofeo Little Boxes.</p></a></li>
@@ -2220,6 +2221,88 @@ garajes = f"""
 <p>¿Ya tienes dónde guardar los autos? Ahora llénalos de <a href="armas-gta-6.html">armas</a> y sal a por <a href="dinero-rapido-gta-6.html">dinero</a>.</p>
 {AFF}"""
 
+policia = f"""
+<span class="mile">Guía</span>
+<h1>Cómo perder a la policía en GTA 6: estrellas, heat y trucos para escapar</h1>
+{UPD}
+<p class="lede">En GTA VI la policía ya no aparece por arte de magia en cuanto rompes algo: alguien tiene que verte o tiene que saltar una alarma. Pero cuando te buscan, se acuerdan de tu cara, tu ropa, tu auto y tu arma. Aquí tienes qué significa cada estrella, qué son los iconos de "heat" y cómo quitártelos de encima sin perder tu dinero.</p>
+<div class="note"><strong>Ojo:</strong> todo lo de esta guía coincide en varias guías publicadas tras el lanzamiento y en lo que Rockstar mostró antes de la salida. Rockstar no da tiempos exactos de cuánto tarda en enfriarse una zona, así que no los ponemos. Los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Lo básico: sin testigos no hay estrellas</h2>
+<ul>
+  <li><strong>Hay seis estrellas</strong>, una más que en GTA V.</li>
+  <li><strong>Un crimen solo cuenta si se reporta:</strong> un testigo que llama, una alarma que salta en un robo o un auto con rastreador que avisa de que lo están robando. Si nadie te ve, no pasa nada.</li>
+  <li><strong>Las patrullas no salen en el minimapa.</strong> Para ver dónde están, usa el <strong>Focus</strong>, que resalta a los policías cercanos.</li>
+  <li><strong>Matar policías lo empeora todo:</strong> sube el nivel y la respuesta es más agresiva. Herir o dejar fuera de combate no es lo mismo que matar.</li>
+  <li><strong>Con seis estrellas</strong>, la zona de búsqueda puede cubrir todo el mapa.</li>
+</ul>
+{AD}
+
+<h2>Qué significa cada estrella</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Cómo se ven</th><th>Qué pasa</th><th>Qué hacer</th></tr></thead>
+  <tbody>
+    <tr><td>Huecas</td><td>Te han reportado, pero la policía todavía no sabe quién eres. Va de camino.</td><td>Vete antes de que lleguen. Si no te encuentran, investigan sin ir a por ti.</td></tr>
+    <tr><td>Blancas sólidas</td><td>Te están viendo y te persiguen.</td><td>Rompe la línea de visión: callejones, calles estrechas, detrás de edificios.</td></tr>
+    <tr><td>Parpadeando</td><td>Te han perdido de vista y buscan alrededor de donde te vieron por última vez.</td><td>Escóndete o sal de la zona de búsqueda sin que te vean.</td></tr>
+    <tr><td>Rojas</td><td>Escapaste, pero la zona sigue "caliente" (heat) y está marcada en el mapa.</td><td>No vuelvas a esa zona con la misma ropa, auto o arma, ni cometas otro crimen ahí, o la persecución vuelve.</td></tr>
+  </tbody>
+</table></div>
+<p>Cuantas más estrellas, más grande es la zona marcada. A partir de tres estrellas, escapar en un auto normal es muy difícil: hace falta algo muy rápido, como un superdeportivo o una moto deportiva.</p>
+
+<h2>Los iconos de heat: lo que la policía sabe de ti</h2>
+<p>Debajo de las estrellas salen iconos con lo que tiene el reporte policial. Cada uno se quita de una forma:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Icono</th><th>Qué saben</th><th>Cómo quitarlo</th></tr></thead>
+  <tbody>
+    <tr><td>Cara o persona</td><td>Tu apariencia</td><td>Ponte o quítate una gorra, gafas o máscara, o cámbiate el peinado en una peluquería.</td></tr>
+    <tr><td>Percha</td><td>Tu ropa</td><td>Cámbiate de ropa entera en una tienda o con la ropa de repuesto que lleves en el maletero.</td></tr>
+    <tr><td>Auto</td><td>El auto en el que huiste</td><td>Cambia de auto o píntalo en un Pay 'n' Spray.</td></tr>
+    <tr><td>Arma</td><td>Que vas armado y con qué</td><td>Guarda el arma. Las pistolas se pueden esconder encima; las armas largas no, así que déjalas en el maletero o suéltalas.</td></tr>
+    <tr><td>Dos personas</td><td>Que buscan a una pareja</td><td>Separa a Jason y Lucia.</td></tr>
+    <tr><td>Cámara</td><td>Te grabó una cámara de seguridad</td><td>Evita las cámaras, ponte la máscara antes del crimen o destruye la grabación antes de irte cuando el juego te deja.</td></tr>
+  </tbody>
+</table></div>
+{AD}
+
+<h2>Cómo perder a la policía, paso a paso</h2>
+<ol>
+  <li><strong>Rompe la línea de visión.</strong> Métete por callejones, calles estrechas o vallas. En el campo, el bosque y los arbustos te tapan.</li>
+  <li><strong>Sal del círculo de búsqueda</strong> que marca el mapa. Fuera de él, las estrellas parpadean y acaban pasando a rojo.</li>
+  <li><strong>Cambia lo que te delata:</strong> ropa, cara, auto y arma, según los iconos que tengas.</li>
+  <li><strong>Sepárate de tu pareja.</strong> Buscan a dos personas juntas; varias guías dicen que separarse puede bajarte una estrella.</li>
+  <li><strong>Espera tranquilo</strong> fuera de la zona caliente hasta que todo se enfríe. Con pocas estrellas, basta con esconderte un rato.</li>
+</ol>
+<div class="note"><strong>Cuidado con los perros:</strong> con varias estrellas aparecen unidades K9 que te siguen el rastro y te pueden derribar, y la policía pone bandas de clavos. Si oyes perros, no te quedes escondido en el mismo sitio.</div>
+
+<h2>Antes del golpe: prepárate para no tener que huir</h2>
+<ul>
+  <li><strong>Ponte la máscara antes</strong> del robo y quítatela cuando nadie te vea. Así la descripción de tu cara no sirve.</li>
+  <li><strong>Lleva ropa de repuesto en el maletero</strong> de tu auto personal: te cambias al lado del auto sin buscar una tienda.</li>
+  <li><strong>No uses tu auto registrado para huir.</strong> Si lo abandonas después de un crimen, la policía lo puede incautar. Mejor un auto robado que puedas dejar tirado.</li>
+  <li><strong>Mira si hay testigos y cámaras</strong> antes de sacar el arma. Si alguien llama, vete ya.</li>
+  <li><strong>Escanea el auto antes de robarlo:</strong> los que tienen rastreador avisan a la policía si vas despacio. Lo tienes explicado en la guía de <a href="autos-raros-gta-6.html">autos raros</a>.</li>
+</ul>
+
+<h2>Si te arrestan o te matan</h2>
+<p>Pierdes el <strong>efectivo que llevas encima</strong>. Lo que tengas depositado en BuckMe está a salvo, así que pasa por un cajero antes de meterte en líos. Más consejos para no perder dinero, en la guía <a href="guia-principiantes-gta-6.html">para empezar</a>.</p>
+
+<h2>¿Hay un truco para quitar las estrellas?</h2>
+<p>No. Los trucos que se conocen solo sirven para <strong>subir</strong> el nivel de búsqueda y el heat, y se desbloquean al terminar la historia y escapar muchas veces de tres estrellas. Los códigos están en la guía de <a href="trucos-gta-6.html">trucos</a>.</p>
+{AD}
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Cuántas estrellas tiene GTA 6?</dt><dd>Seis, una más que GTA V.</dd>
+  <dt>¿Qué significan las estrellas rojas en GTA 6?</dt><dd>Que escapaste, pero la zona sigue caliente. Si vuelves con la misma ropa, el mismo auto o el arma a la vista, o cometes otro crimen ahí, la persecución empieza otra vez.</dd>
+  <dt>¿Por qué no veo a la policía en el minimapa?</dt><dd>Porque en GTA 6 las patrullas no salen en el minimapa. Usa el Focus para ver a los policías cercanos.</dd>
+  <dt>¿Sirve Pay 'n' Spray para perder a la policía?</dt><dd>Sí, cambiar el color del auto quita el icono de auto. También puedes cambiar de auto.</dd>
+  <dt>¿Separar a Jason y Lucia ayuda?</dt><dd>Sí. La policía busca a una pareja, y si se separan se quita ese dato del reporte.</dd>
+  <dt>¿Qué pierdo si me arrestan?</dt><dd>El efectivo que llevas encima. El dinero de BuckMe no se pierde.</dd>
+</dl>
+<p>¿Listo para el siguiente golpe? Mira la guía de <a href="robos-atracos-gta-6.html">robos y atracos</a> y planéalo bien.</p>
+{AFF}"""
+
 autos = f"""
 <span class="mile">Guía</span>
 <h1>Autos raros de GTA 6: ubicaciones, horas y cómo quedártelos</h1>
@@ -2378,6 +2461,7 @@ misiones = f"""
 {AFF}"""
 
 pages = {
+    "policia-estrellas-gta-6.html": (policia, "Cómo perder a la policía en GTA 6: estrellas y heat | Leonida Global 305", "Cómo funcionan las seis estrellas de GTA 6, qué son los iconos de heat y cómo perder a la policía: ropa, máscaras, Pay 'n' Spray, separarse y qué pierdes si te arrestan.", True),
     "autos-raros-gta-6.html": (autos, "Autos raros de GTA 6: ubicaciones, horas y lista de Randy | Leonida Global 305", "Dónde encontrar los autos raros de GTA 6: Infernus, Gauntlet Hellfire, Toros, el auto dorado y la lista de Randy, a qué hora salen y cómo registrarlos.", True),
     "misiones-gta-6.html": (misiones, "Misiones de GTA 6: lista completa de los 5 capítulos | Leonida Global 305", "Las 91 misiones de la historia de GTA 6 en orden, capítulo a capítulo: cuáles son de Jason o Lucia, puntos sin retorno y secundarias que se pierden.", True),
     "casas-seguras-garajes-gta-6.html": (garajes, "Casas seguras y garajes de GTA 6: ubicaciones y precios | Leonida Global 305", "Las casas seguras de GTA 6 en cada capítulo, los ocho garajes que se compran con sus precios, los garajes gratis, el trofeo Little Boxes y cuántos autos puedes tener.", True),
@@ -2404,6 +2488,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "policia-estrellas-gta-6.html": ["GTABase", "KeenGamer", "Red Bull", "Dexerto", "Beebom", "Mobalytics"],
     "autos-raros-gta-6.html": ["Macetes GTA 6", "GTABay", "Leonida Players", "Prodigy Gamers", "GTA Culture", "Gameta", "PowerPyx", "GTA BOOM"],
     "misiones-gta-6.html": ["PC Gamer", "Game Rant", "KeenGamer", "PowerPyx", "Beebom"],
     "casas-seguras-garajes-gta-6.html": ["GTABase", "Game Rant", "Timesaver", "FinalBoss", "BoostBase", "GTA BOOM", "Insider Gaming", "GTA Wiki"],
