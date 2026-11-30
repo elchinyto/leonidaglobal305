@@ -164,12 +164,12 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
 import json as _jsonld, datetime as _dt
-PUBLICADO = {"policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
+PUBLICADO = {"actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
 def jsonld(slug, title, desc):
     url = f"{DOMAIN}/{'' if slug == 'index.html' else slug}"
     hoy = _dt.date.today().isoformat()
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 29 de noviembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 30 de noviembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 30 de noviembre: misiones atascadas, clima, cierres y los FPS de Xbox.</p></a></li>
   <li><a href="policia-estrellas-gta-6.html"><span class="mile">Nuevo</span><h3>Cómo perder a la policía en GTA 6</h3><p>Qué significa cada estrella, los iconos de heat y cómo escapar sin perder tu dinero.</p></a></li>
   <li><a href="autos-raros-gta-6.html"><span class="mile">Nuevo</span><h3>Autos raros de GTA 6</h3><p>Dónde están el Infernus, el Hellfire, el Toros dorado y los autos de Randy, a qué hora salen y cómo quedártelos.</p></a></li>
   <li><a href="misiones-gta-6.html"><span class="mile">Nuevo</span><h3>Misiones de GTA 6</h3><p>Las 91 misiones de los 5 capítulos en orden, cuáles son de Jason o Lucia y las secundarias que se pierden.</p></a></li>
@@ -1296,6 +1297,7 @@ hora = f"""
   <li><strong>Espacio:</strong> Rockstar confirmó que la precarga ocupa hasta 212 GB, según la consola. Déjalo libre antes del 10 de noviembre.</li>
   <li><strong>Primer parche (reportado):</strong> desde el 13 de noviembre se está descargando la <strong>actualización 1.002.000</strong>, de alrededor de 1 GB en PS5 según usuarios que siguen las descargas. Llega por tandas, así que puede que aún no te salga. Rockstar no publicó notas del parche ni explicó qué cambia. Deja la consola encendida o en reposo con internet para tenerla lista antes del 19.</li>
   <li><strong>Primera actualización tras el lanzamiento:</strong> el 23 de noviembre empezó a llegar la <strong>1.002.002</strong>, de unos 604 MB en PS5 y 1.6 GB en Xbox. Es la tercera desde el 13 de noviembre (la 1.002.001 salió el 16) y la primera con notas, publicadas en la web de soporte de Rockstar. Arregla: varios cierres del juego, el clima que se quedaba sin cambiar durante mucho tiempo, el <strong>autoguardado que no funcionaba bien</strong>, llamadas que no saltaban (incluidas las que hacen avanzar la historia o abren misiones), no poder perder el nivel de búsqueda, la barra de peso muerto del gimnasio y que tu pareja no te pasara las bolsas para venderlas al perista. Si se te atascó la historia porque no llegaba una llamada, actualiza y prueba de nuevo.</li>
+  <li><strong>Actualización del 30 de noviembre:</strong> llegó la <strong>1.003.000</strong>, con arreglos para misiones que no aparecían en todos los capítulos, el clima, cierres, pantallas negras y la tasa de fotogramas de Xbox al volver del reposo. <a href="actualizaciones-gta-6.html">Notas completas de cada parche</a></li>
 </ul>
 
 <h2>Directo de 24 horas en YouTube</h2>
@@ -2460,7 +2462,96 @@ misiones = f"""
 <p>¿Buscas el platino? Mira la <a href="trofeos-logros-gta-6.html">lista de trofeos</a>, porque varios se ganan al terminar misiones de la historia.</p>
 {AFF}"""
 
+actualizaciones = f"""
+<span class="mile">Guía</span>
+<h1>Actualizaciones de GTA 6: notas de cada parche</h1>
+{UPD}
+<p class="lede">Rockstar ya lleva cuatro actualizaciones de GTA VI en PS5 y Xbox Series X|S: dos durante la precarga y dos después del lanzamiento. La más grande llegó el <strong>30 de noviembre</strong> y arregla misiones que no aparecían en todos los capítulos, el clima atascado, cierres, pantallas negras y los 60 FPS de Xbox al volver del modo reposo. Aquí tienes qué cambia en cada una.</p>
+<div class="note"><strong>Ojo:</strong> las listas de arreglos son las de las notas que Rockstar publica en su web de soporte. Los números de versión que ves en la consola y los tamaños de descarga los reportan usuarios que siguen las descargas, no Rockstar, y pueden variar.</div>
+
+<h2>Todas las actualizaciones</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Versión en consola</th><th>Fecha</th><th>Tamaño (reportado)</th><th>Notas de Rockstar</th></tr></thead>
+  <tbody>
+    <tr><td>1.002.000</td><td>13 de noviembre</td><td>~1 GB en PS5, ~2.2 GB en Xbox</td><td>No (era la precarga)</td></tr>
+    <tr><td>1.002.001</td><td>16 de noviembre</td><td>~600 MB en PS5, ~1.6 GB en Xbox</td><td>No (era la precarga)</td></tr>
+    <tr><td>1.002.002</td><td>23 de noviembre</td><td>~604 MB en PS5, ~1.6 GB en Xbox</td><td>Sí</td></tr>
+    <tr><td>1.003.000</td><td>30 de noviembre</td><td>Sin dato fiable</td><td>Sí (Title Update 930.087.001)</td></tr>
+  </tbody>
+</table></div>
+<p>En PS5 las actualizaciones llegan por tandas durante varias horas, así que puede que tarde un rato en salirte. Si no aparece, en la biblioteca pulsa Opciones sobre el juego y elige "Buscar actualizaciones".</p>
+{AD}
+
+<h2>Actualización del 30 de noviembre (1.003.000)</h2>
+<p>Es la segunda con notas y la más larga hasta ahora. Rockstar la llama Title Update 930.087.001 en su web de soporte; en PS5 los jugadores la ven como versión 1.003.000. Esto es lo que arregla:</p>
+<h3>Misiones e historia</h3>
+<ul>
+  <li><strong>Bloqueos de progreso en todos los capítulos:</strong> misiones de la historia que no aparecían y secundarias que se quedaban atascadas.</li>
+  <li><strong>"Missing Tourists" (Capítulo 3):</strong> el fallo al cambiar entre Jason y Lucia que impedía seguir.</li>
+  <li><strong>"It's a Date":</strong> vuelve a salir su marcador en el mapa.</li>
+  <li><strong>El camión de catering que salía dos veces:</strong> según Rockstar, después de instalar la actualización tienes que <strong>cerrar el juego del todo y volver a abrirlo</strong> para que se arregle.</li>
+  <li><strong>El reloj atascado en el Capítulo 2</strong> vuelve a avanzar.</li>
+  <li>Un salto acrobático que no se registraba.</li>
+</ul>
+<h3>Jason, Lucia y la policía</h3>
+<ul>
+  <li>Cambios de personaje forzados o bloqueados, y muertes al cambiar de personaje.</li>
+  <li>La pareja que se teletransportaba, no entraba en combate o no se cubría.</li>
+  <li>Jason perdía la bolsa con la ropa de Lucia.</li>
+  <li><strong>Te ponían en búsqueda sin testigos</strong>, y el nivel de búsqueda subía, bajaba o dejaba de funcionar cuando no tocaba.</li>
+  <li>NPC que no reaccionaban a los robos y enemigos que ignoraban los silbidos.</li>
+</ul>
+<h3>Dinero, ropa y actividades</h3>
+<ul>
+  <li><strong>BuckMe no pagaba los intereses.</strong></li>
+  <li>Ropa comprada que desaparecía del armario.</li>
+  <li>Algunos objetos de la Ultimate Edition que no salían en las tiendas.</li>
+  <li>Problemas al apuntar en el billar y el minigolf, un fallo de pesca que te tiraba del barco y el oxígeno que se acababa con el equipo de buceo.</li>
+</ul>
+<h3>Rendimiento, gráficos y teléfono</h3>
+<ul>
+  <li>Muchos cierres del juego, pantallas negras y audio que faltaba o iba desincronizado.</li>
+  <li>Avisos de autoguardado que salían por error.</li>
+  <li>El clima que se quedaba fijo o cambiaba demasiado rápido.</li>
+  <li><strong>Xbox Series X|S:</strong> la tasa de fotogramas incorrecta al volver al juego desde el reposo.</li>
+  <li>Fallos de texturas, reflejos, sombras que parpadeaban, iluminación, césped, agua y carreteras borrosas.</li>
+  <li>Vehículos que desaparecían y rutas del GPS que no salían.</li>
+  <li>El teléfono que te dejaba atascado en primera persona y las apps que salían todas como no disponibles.</li>
+</ul>
+{AD}
+
+<h2>Actualización del 23 de noviembre (1.002.002)</h2>
+<p>La primera tras el lanzamiento y la primera con notas. Arregla:</p>
+<ul>
+  <li>Varios cierres del juego.</li>
+  <li>El clima que no cambiaba durante mucho tiempo.</li>
+  <li>El <strong>autoguardado</strong> que no funcionaba bien.</li>
+  <li>Llamadas que no saltaban, incluidas las que hacen avanzar la historia o abren misiones.</li>
+  <li>No poder perder el nivel de búsqueda.</li>
+  <li>La barra de peso muerto del gimnasio.</li>
+  <li>Que tu pareja no te pasara las bolsas para venderlas al perista.</li>
+</ul>
+
+<h2>Si se te atascó una misión</h2>
+<ol>
+  <li>Instala la última actualización.</li>
+  <li>Cierra el juego por completo (no lo dejes en reposo) y vuelve a abrirlo.</li>
+  <li>Si una misión sigue sin salir, prueba a cargar un guardado anterior.</li>
+</ol>
+<p>Para el orden de las misiones, mira la <a href="misiones-gta-6.html">lista de misiones</a>, y si el problema es la policía, la <a href="policia-estrellas-gta-6.html">guía de estrellas y heat</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Cuál es la última actualización de GTA 6?</dt><dd>La del 30 de noviembre de 2026, versión 1.003.000 en PS5 (Title Update 930.087.001 según Rockstar), para PS5 y Xbox Series X|S.</dd>
+  <dt>¿Arregla los 60 FPS de Xbox?</dt><dd>Arregla la tasa de fotogramas incorrecta que aparecía en Xbox Series X|S al volver al juego después del modo reposo.</dd>
+  <dt>¿Por qué no me sale la actualización?</dt><dd>En PS5 llega por tandas durante varias horas. Busca actualizaciones a mano desde las opciones del juego o espera un poco.</dd>
+  <dt>¿Hay versión de PC?</dt><dd>No. Rockstar no anunció versión de PC; las actualizaciones son solo para PS5 y Xbox Series X|S.</dd>
+</dl>
+{AFF}
+"""
+
 pages = {
+    "actualizaciones-gta-6.html": (actualizaciones, "Actualizaciones de GTA 6: notas del parche 1.003.000 | Leonida Global 305", "Todas las actualizaciones de GTA 6 y sus notas: el parche del 30 de noviembre arregla misiones atascadas, el clima, cierres y los FPS de Xbox.", True),
     "policia-estrellas-gta-6.html": (policia, "Cómo perder a la policía en GTA 6: estrellas y heat | Leonida Global 305", "Cómo funcionan las seis estrellas de GTA 6, qué son los iconos de heat y cómo perder a la policía: ropa, máscaras, Pay 'n' Spray, separarse y qué pierdes si te arrestan.", True),
     "autos-raros-gta-6.html": (autos, "Autos raros de GTA 6: ubicaciones, horas y lista de Randy | Leonida Global 305", "Dónde encontrar los autos raros de GTA 6: Infernus, Gauntlet Hellfire, Toros, el auto dorado y la lista de Randy, a qué hora salen y cómo registrarlos.", True),
     "misiones-gta-6.html": (misiones, "Misiones de GTA 6: lista completa de los 5 capítulos | Leonida Global 305", "Las 91 misiones de la historia de GTA 6 en orden, capítulo a capítulo: cuáles son de Jason o Lucia, puntos sin retorno y secundarias que se pierden.", True),
@@ -2488,6 +2579,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
     "policia-estrellas-gta-6.html": ["GTABase", "KeenGamer", "Red Bull", "Dexerto", "Beebom", "Mobalytics"],
     "autos-raros-gta-6.html": ["Macetes GTA 6", "GTABay", "Leonida Players", "Prodigy Gamers", "GTA Culture", "Gameta", "PowerPyx", "GTA BOOM"],
     "misiones-gta-6.html": ["PC Gamer", "Game Rant", "KeenGamer", "PowerPyx", "Beebom"],
