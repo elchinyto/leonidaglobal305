@@ -164,12 +164,12 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
 import json as _jsonld, datetime as _dt
-PUBLICADO = {"actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
+PUBLICADO = {"pesca-caza-gta-6.html": "2026-12-01", "actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
 def jsonld(slug, title, desc):
     url = f"{DOMAIN}/{'' if slug == 'index.html' else slug}"
     hoy = _dt.date.today().isoformat()
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 30 de noviembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 1 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="pesca-caza-gta-6.html"><span class="mile">Nuevo</span><h3>Pesca y caza en GTA 6</h3><p>La caña gratis, controles, el reto de Cal y dónde están los animales únicos de Bret.</p></a></li>
   <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 30 de noviembre: misiones atascadas, clima, cierres y los FPS de Xbox.</p></a></li>
   <li><a href="policia-estrellas-gta-6.html"><span class="mile">Nuevo</span><h3>Cómo perder a la policía en GTA 6</h3><p>Qué significa cada estrella, los iconos de heat y cómo escapar sin perder tu dinero.</p></a></li>
   <li><a href="autos-raros-gta-6.html"><span class="mile">Nuevo</span><h3>Autos raros de GTA 6</h3><p>Dónde están el Infernus, el Hellfire, el Toros dorado y los autos de Randy, a qué hora salen y cómo quedártelos.</p></a></li>
@@ -2550,7 +2551,108 @@ actualizaciones = f"""
 {AFF}
 """
 
+pesca = f"""
+<span class="mile">Guía</span>
+<h1>Pesca y caza en GTA 6: cómo pescar, el reto de Cal y los animales únicos de Bret</h1>
+{UPD}
+<p class="lede">GTA VI tiene pesca y caza de verdad, al estilo de Red Dead Redemption 2. La caña la tienes desde el Capítulo 1 en el muelle de Jason, y más adelante Bret te manda a cazar animales únicos que pagan miles de dólares. Aquí tienes los controles, los cebos, el reto de pesca de Cal y dónde está cada animal único.</p>
+<div class="note"><strong>Ojo:</strong> en esta guía solo ponemos lo que coincide en varias guías publicadas tras el lanzamiento. Rockstar no publicó una lista oficial de peces ni de animales. Los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Pesca: dónde conseguir la caña</h2>
+<ul>
+  <li><strong>Es gratis y está desde el principio:</strong> hay cañas en el muelle de madera junto a la casa de Jason en Key Lento y en su barco, amarrado ahí mismo. También aparecen en otros muelles y barcas de Leonida.</li>
+  <li><strong>El tutorial es la misión Recalibration</strong>, en la que Jason sale a pescar con Cal. Pero puedes pescar antes de llegar a ella.</li>
+  <li><strong>No hace falta licencia</strong> ni comprar nada para empezar.</li>
+</ul>
+
+<h2>Controles de pesca en PS5 y Xbox</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Acción</th><th>PS5</th><th>Xbox Series X|S</th></tr></thead>
+  <tbody>
+    <tr><td>Equipar la caña</td><td>Mantén L1 y elige la caña en Equipo</td><td>Mantén LB y elige la caña en Equipo</td></tr>
+    <tr><td>Sacar la caña</td><td>Mantén L2</td><td>Mantén LT</td></tr>
+    <tr><td>Lanzar</td><td>Mantén y suelta R2 (más tiempo, más lejos)</td><td>Mantén y suelta RT</td></tr>
+    <tr><td>Clavar el anzuelo</td><td>R2 cuando el mando vibre fuerte</td><td>RT cuando el mando vibre fuerte</td></tr>
+    <tr><td>Cansar al pez</td><td>Stick izquierdo en dirección contraria al tirón</td><td>Stick izquierdo en dirección contraria</td></tr>
+    <tr><td>Recoger hilo</td><td>Gira el stick derecho</td><td>Gira el stick derecho</td></tr>
+    <tr><td>Volver a lanzar o cortar el hilo</td><td>Círculo</td><td>B</td></tr>
+    <tr><td>Focus</td><td>L3 + R3</td><td>LS + RS</td></tr>
+  </tbody>
+</table></div>
+<p>Si girar el stick te cansa, en <strong>Ajustes &gt; Juego &gt; Pesca</strong> puedes cambiarlo para recoger manteniendo un botón.</p>
+{AD}
+
+<h2>Cebos: cuál usar y dónde comprarlos</h2>
+<ul>
+  <li><strong>Empiezas con dos:</strong> un cebo pequeño de agua salada (Small Saltwater Lure) y uno pequeño de agua dulce (Small Freshwater Lure).</li>
+  <li><strong>Agua dulce</strong> para lagos y ríos; <strong>agua salada</strong> para muelles, la costa y el mar abierto.</li>
+  <li><strong>Los cebos medianos y grandes</strong>, para peces más grandes, se compran en los Ammu-Nation que venden pesca. El más cómodo al principio es <strong>Chuck's Tackle &amp; Shot</strong>, en Key Lento, cerca de la casa de Jason.</li>
+</ul>
+
+<h2>Cómo pescar sin que se te escape el pez</h2>
+<ol>
+  <li>Activa el <strong>Focus</strong> para ver dónde hay peces y lanza un poco más allá de la zona resaltada.</li>
+  <li>Recoge <strong>despacio</strong> para que el cebo pase por delante del pez, no encima.</li>
+  <li>La primera vibración suave es solo un mordisco. <strong>Espera la vibración fuerte</strong> y el aviso en pantalla para clavar.</li>
+  <li>Cansa al pez con el stick izquierdo contra el tirón y recoge cuando afloje. Si tiras sin parar, se suelta.</li>
+  <li>Para peces grandes, sal en barco a aguas profundas y <strong>echa el ancla</strong> desde el menú del vehículo.</li>
+</ol>
+
+<h2>¿Se pueden vender los peces?</h2>
+<p>No. La pesca de GTA 6 es de <strong>captura y suelta</strong>: cada pez te muestra especie, peso y tu récord, y luego lo sueltas. No da dinero; lo que ganas es Focus, récords y un trofeo. Las guías cuentan <strong>35 especies</strong> entre agua dulce y salada. Si buscas dinero, mira la guía de <a href="dinero-rapido-gta-6.html">dinero rápido</a> o los animales de Bret, más abajo.</p>
+
+<h2>El reto de pesca de Cal (trofeo Baited My Tackle)</h2>
+<p>Después de la misión <strong>Feng Shui</strong>, en el Capítulo 1, Cal te escribe con un reto. Esto es lo que pide:</p>
+<ul>
+  <li>Pescar un <strong>Stoplight Parrotfish (pez loro) de más de 2 libras</strong> en la zona morada que te marca en el mapa.</li>
+  <li>Usa el <strong>cebo pequeño de agua salada</strong>, llega en barco y echa el ancla dentro del círculo.</li>
+  <li>Cuando lo pesques, mándale el resultado a Cal desde la pantalla de captura.</li>
+  <li>Te da más Focus y el trofeo o logro <strong>Baited My Tackle</strong> (bronce). La lista completa está en <a href="trofeos-logros-gta-6.html">trofeos y logros</a>.</li>
+</ul>
+{AD}
+
+<h2>Caza: los animales únicos de Bret</h2>
+<p>Bret es un cazador de Leonida que le da trabajos de caza a Jason. Después de sus encargos, te va mandando mensajes con <strong>pistas de animales únicos</strong>: más grandes y raros que los normales, y mucho mejor pagados. Si no te ha llegado la pista, el animal no aparece.</p>
+<ul>
+  <li><strong>Arma:</strong> un rifle con mira. Las guías recomiendan el <strong>Mediator</strong> o el <strong>Shrewsbury SM-69</strong>. Apunta a la cabeza o al corazón: cuantos menos tiros, mejor queda el animal y más paga.</li>
+  <li><strong>Rastreo:</strong> usa el Focus para seguir el rastro y ver al animal resaltado.</li>
+  <li><strong>Entrega:</strong> los grandes, como caimanes y cocodrilos, no se pueden cargar; le mandas una foto con el Snapmatic a Bret y él pasa a recogerlos. Los más pequeños los llevas tú en un vehículo a su negocio.</li>
+  <li><strong>Cuidado:</strong> la pantera ataca si te acercas demasiado, y el jabalí embiste si lo asustas. Dispara de lejos.</li>
+</ul>
+
+<h2>Dónde está cada animal único</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Animal</th><th>Dónde está</th><th>Pago aproximado</th></tr></thead>
+  <tbody>
+    <tr><td>Pantera única</td><td>Belpoint Island, al oeste de Capri. Hace falta barco o helicóptero.</td><td>Sin dato fiable</td></tr>
+    <tr><td>Oso negro único</td><td>Al sur de Hamlet.</td><td>$6,800–$12,000</td></tr>
+    <tr><td>Cocodrilo único</td><td>Una isla del pantano entre Wetman Bay y Cottonmouth Lake. Hace falta barco.</td><td>Sin dato fiable</td></tr>
+    <tr><td>Cocodrilo del campo de golf</td><td>Leaf Links, junto al obstáculo de agua del campo. Llega temprano y vete antes de que venga la policía.</td><td>Sin dato fiable</td></tr>
+    <tr><td>Caimán de pantano único</td><td>En las islas del interior de Buckskin Swamp.</td><td>$7,900–$13,750</td></tr>
+    <tr><td>Coyote único</td><td>Las granjas al norte de Belville.</td><td>Sin dato fiable</td></tr>
+    <tr><td>Zorro blanco único</td><td>Cerca de la granja Howe Dairy, en Emerald Springs.</td><td>Sin dato fiable</td></tr>
+    <tr><td>Jabalí único</td><td>Wild Hog Point, junto al aeródromo cerca de Port Gellhorn.</td><td>$10,500–$18,250</td></tr>
+    <tr><td>Ciervo único</td><td>En la costa al noreste de Grayson.</td><td>$6,400–$11,250</td></tr>
+  </tbody>
+</table></div>
+<p>El pago va en un rango porque depende del estado en que quede el animal. Solo ponemos las cifras en las que coinciden varias guías.</p>
+<div class="note"><strong>¿8, 9 u 11 animales?</strong> La mayoría de guías cuentan <strong>nueve</strong>, como en la tabla. Alguna deja fuera el cocodrilo del campo de golf y se queda en ocho, y las listas de once añaden animales que nadie más ha encontrado. Cuando haya una cifra clara, la actualizamos.</div>
+<p>Cazar un animal único para Bret desbloquea el trofeo <strong>Fair Game</strong> (bronce).</p>
+{AD}
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Dónde se consigue la caña de pescar en GTA 6?</dt><dd>En el muelle junto a la casa de Jason en Key Lento, o en su barco. Es gratis y está desde el Capítulo 1.</dd>
+  <dt>¿Se puede ganar dinero pescando en GTA 6?</dt><dd>No. Los peces se sueltan y no se venden. La caza de animales únicos para Bret sí paga.</dd>
+  <dt>¿Qué pez pide Cal?</dt><dd>Un Stoplight Parrotfish de más de 2 libras en la zona que marca en el mapa. Usa el cebo pequeño de agua salada.</dd>
+  <dt>¿Cuántos animales únicos hay en GTA 6?</dt><dd>La mayoría de guías cuentan nueve: pantera, oso negro, dos cocodrilos, caimán de pantano, coyote, zorro blanco, jabalí y ciervo.</dd>
+</dl>
+<p>Más actividades y secretos en la <a href="coleccionables-gta-6.html">guía de coleccionables</a> y la <a href="guia-principiantes-gta-6.html">guía para empezar</a>.</p>
+{AFF}
+"""
+
 pages = {
+    "pesca-caza-gta-6.html": (pesca, "Pesca y caza en GTA 6: reto de Cal y animales únicos | Leonida Global 305", "Cómo pescar en GTA 6: caña gratis, controles, cebos y el reto de Cal. Y dónde están los nueve animales únicos de Bret y cuánto pagan.", True),
     "actualizaciones-gta-6.html": (actualizaciones, "Actualizaciones de GTA 6: notas del parche 1.003.000 | Leonida Global 305", "Todas las actualizaciones de GTA 6 y sus notas: el parche del 30 de noviembre arregla misiones atascadas, el clima, cierres y los FPS de Xbox.", True),
     "policia-estrellas-gta-6.html": (policia, "Cómo perder a la policía en GTA 6: estrellas y heat | Leonida Global 305", "Cómo funcionan las seis estrellas de GTA 6, qué son los iconos de heat y cómo perder a la policía: ropa, máscaras, Pay 'n' Spray, separarse y qué pierdes si te arrestan.", True),
     "autos-raros-gta-6.html": (autos, "Autos raros de GTA 6: ubicaciones, horas y lista de Randy | Leonida Global 305", "Dónde encontrar los autos raros de GTA 6: Infernus, Gauntlet Hellfire, Toros, el auto dorado y la lista de Randy, a qué hora salen y cómo registrarlos.", True),
@@ -2579,6 +2681,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "pesca-caza-gta-6.html": ["GTABase", "KeenGamer", "GameBoost", "VGC", "PowerPyx", "GTA Culture"],
     "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
     "policia-estrellas-gta-6.html": ["GTABase", "KeenGamer", "Red Bull", "Dexerto", "Beebom", "Mobalytics"],
     "autos-raros-gta-6.html": ["Macetes GTA 6", "GTABay", "Leonida Players", "Prodigy Gamers", "GTA Culture", "Gameta", "PowerPyx", "GTA BOOM"],
