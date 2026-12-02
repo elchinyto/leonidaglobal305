@@ -164,12 +164,12 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
 import json as _jsonld, datetime as _dt
-PUBLICADO = {"pesca-caza-gta-6.html": "2026-12-01", "actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
+PUBLICADO = {"telefono-apps-gta-6.html": "2026-12-02", "pesca-caza-gta-6.html": "2026-12-01", "actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
 def jsonld(slug, title, desc):
     url = f"{DOMAIN}/{'' if slug == 'index.html' else slug}"
     hoy = _dt.date.today().isoformat()
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 1 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 2 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="telefono-apps-gta-6.html"><span class="mile">Nuevo</span><h3>El teléfono de GTA 6</h3><p>Todas las apps, cuándo se desbloquea cada una y para qué sirven BuckMe, RydeMe, WAiNK y Scooter Bros.</p></a></li>
   <li><a href="pesca-caza-gta-6.html"><span class="mile">Nuevo</span><h3>Pesca y caza en GTA 6</h3><p>La caña gratis, controles, el reto de Cal y dónde están los animales únicos de Bret.</p></a></li>
   <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 30 de noviembre: misiones atascadas, clima, cierres y los FPS de Xbox.</p></a></li>
   <li><a href="policia-estrellas-gta-6.html"><span class="mile">Nuevo</span><h3>Cómo perder a la policía en GTA 6</h3><p>Qué significa cada estrella, los iconos de heat y cómo escapar sin perder tu dinero.</p></a></li>
@@ -1497,6 +1498,8 @@ resenas = f"""
 
 <h2>Nominado a Juego del Año en The Game Awards</h2>
 <p>Las nominaciones de The Game Awards 2026 se anunciaron el 17 de noviembre, antes de que el juego saliera, y GTA VI está entre los candidatos a <strong>Juego del Año</strong>. Según PC Gamer y Tom's Guide, suma <strong>8 nominaciones</strong> en total. La gala es el <strong>10 de diciembre</strong> en Los Ángeles, y el público puede votar hasta el 9 de diciembre.</p>
+<p>Sus 8 candidaturas, según Push Square: <strong>Juego del Año, Mejor Dirección, Mejor Narrativa, Mejor Dirección de Arte, Mejor Banda Sonora y Música, Mejor Diseño de Audio, Mejor Interpretación</strong> (Manni L. Perez como Lucia) y <strong>Mejor Juego de Acción y Aventura</strong>. Compite por Juego del Año con 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem y The Legend of Zelda: Ocarina of Time.</p>
+<p>Además está en el <strong>Players' Voice</strong>, el premio que vota el público. Rockstar lo celebró en X el 30 de noviembre. La primera ronda, con 30 juegos, cerró el 1 de diciembre; luego quedan 10, después 5, y el ganador se anuncia en la gala.</p>
 
 <dl class="faq">
   <dt>¿Qué nota tiene GTA 6 en Metacritic?</dt><dd>99 sobre 100, la más alta de la página, empatada con Ocarina of Time. La media puede variar un poco mientras se suman reseñas.</dd>
@@ -2651,7 +2654,101 @@ pesca = f"""
 {AFF}
 """
 
+telefono = f"""
+<span class="mile">Guía</span>
+<h1>El teléfono de GTA 6: todas las apps y para qué sirve cada una</h1>
+{UPD}
+<p class="lede">En GTA VI el teléfono es un objeto que Jason y Lucia sacan de verdad, y casi todo pasa por él: el banco, los viajes, escanear autos, comprar garajes, pedir que te traigan el coche y los trucos. Aquí tienes cada app, cuándo aparece y para qué te sirve.</p>
+<div class="note"><strong>Ojo:</strong> en esta guía solo ponemos lo que coincide en varias guías publicadas tras el lanzamiento. Rockstar no publicó una lista oficial de apps. Las guías cuentan entre 13 y 15 iconos según el punto de la historia, y los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Cómo sacar el teléfono</h2>
+<ul>
+  <li>Pulsa <strong>arriba en la cruceta</strong>, a pie o conduciendo. Te mueves entre apps con la cruceta.</li>
+  <li><strong>Atajo de WAiNK:</strong> mantén arriba en la cruceta para abrir directamente el escáner de autos.</li>
+  <li><strong>Trucos:</strong> con el teléfono fuera, mantén L1 y pulsa R1 en PS5 (LB y RB en Xbox) y mete el código. Todos están en la guía de <a href="trucos-gta-6.html">trucos</a>.</li>
+  <li><strong>Teléfono en primera persona:</strong> si prefieres verlo de cerca, ve a Ajustes &gt; Cámara y cambia la opción <strong>Phone Display</strong> a primera persona.</li>
+</ul>
+
+<h2>Las apps que tienes desde el principio</h2>
+<div class="tbl"><table>
+  <thead><tr><th>App</th><th>Para qué sirve</th></tr></thead>
+  <tbody>
+    <tr><td>WhatUp</td><td>Los mensajes. Aquí te escriben los personajes para empezar misiones, y Jason y Lucia se escriben entre ellos.</td></tr>
+    <tr><td>Contacts</td><td>Los números de la gente que vas conociendo. Puedes llamarlos; a veces contestan y a veces salta el buzón de voz.</td></tr>
+    <tr><td>Camera</td><td>Fotos y selfis, con poses, expresiones, filtros, zoom, linterna y cuadrícula.</td></tr>
+    <tr><td>Gallery</td><td>Donde se guardan las fotos que haces.</td></tr>
+    <tr><td>Snapmatic</td><td>La red social del juego: ves publicaciones y sigues cuentas, pero no puedes subir tus propias fotos.</td></tr>
+    <tr><td>Fitness</td><td>Sigue el entrenamiento que sube las estadísticas del personaje, como fuerza y resistencia.</td></tr>
+    <tr><td>News y Weather</td><td>Noticias de Leonida, algunas sobre lo que tú haces, y la previsión del tiempo.</td></tr>
+    <tr><td>Settings</td><td>Fondo de pantalla y tono de llamada. Más adelante se le añaden complementos (abajo).</td></tr>
+  </tbody>
+</table></div>
+{AD}
+
+<h2>Las apps que se desbloquean con la historia</h2>
+<h3>BuckMe: el banco</h3>
+<ul>
+  <li>Se desbloquea en la misión <strong>Buck Me</strong>, la 12 del Capítulo 1.</li>
+  <li>Es la cuenta de Jason y Lucia. El dinero que está aquí no se pierde si mueres o te arrestan; el efectivo que llevas encima, sí.</li>
+  <li>No puedes meter efectivo desde el teléfono: hay que ir a un cajero. La app te enseña el más cercano.</li>
+  <li><strong>Cuidado con el final del Capítulo 1:</strong> según varias guías, solo pasa al Capítulo 2 lo que tengas en el ahorro familiar (Family Savings). Lo explicamos en la guía de <a href="dinero-rapido-gta-6.html">dinero</a>.</li>
+</ul>
+<h3>RydeMe: taxis y viaje rápido</h3>
+<ul>
+  <li>Llega poco después de Buck Me; alguna guía dice que puede tardar unas misiones más.</li>
+  <li>Pides un auto y puedes ir sentado hablando con el conductor o <strong>saltarte el trayecto pagando 100 dólares</strong> extra. Es lo más parecido al viaje rápido que tiene GTA VI.</li>
+  <li>A veces el viaje es compartido con desconocidos.</li>
+</ul>
+<h3>WAiNK: el escáner</h3>
+<ul>
+  <li>Apuntas a un auto y te dice su nombre, si está cerrado, si tiene alarma o rastreador, cuánto vale y cuánto cuesta registrarlo. Úsalo siempre antes de robar uno para venderlo.</li>
+  <li>También sirve para hacer <strong>WAiNK It</strong> en los 108 lugares escaneables del mapa: el trofeo You WAiNKer! pide 100. Están en la guía de <a href="coleccionables-gta-6.html">coleccionables</a>.</li>
+  <li>Las guías no se ponen de acuerdo en cuándo aparece: unas lo tienen desde el principio y otras desde los encargos de Moses en el Capítulo 2.</li>
+</ul>
+<h3>Scooter Bros: que te traigan el auto</h3>
+<ul>
+  <li>Se desbloquea con los encargos de <strong>Moses en el Capítulo 2</strong>.</li>
+  <li>Te entrega donde estés cualquiera de tus autos registrados, a cambio de una tarifa que sale de BuckMe. Si guardas armas en el maletero, llegan con el auto.</li>
+  <li>Registrar 10 vehículos en la app da el trofeo <strong>On the Spot</strong> (bronce).</li>
+</ul>
+<h3>Vice City Real Estate: los garajes</h3>
+<ul>
+  <li>Aparece al terminar <strong>Daily Driver</strong>, el encargo de Moses del Capítulo 2, que además te regala tu primer garaje.</li>
+  <li>Desde ahí ves en el mapa los garajes en venta, sus precios y cuáles tienes llenos. Precios y ubicaciones, en la guía de <a href="casas-seguras-garajes-gta-6.html">casas seguras y garajes</a>.</li>
+</ul>
+<h3>Recordatorios</h3>
+<p>Junta los mensajes que tienes que contestar, las llamadas pendientes y las pistas de algunos encargos, como los autos de la lista de Randy (en la guía de <a href="autos-raros-gta-6.html">autos raros</a>).</p>
+{AD}
+
+<h2>Complementos: clonador de llaves y escáner de policía</h2>
+<p>Con la historia, Cal y otros personajes le instalan herramientas al teléfono que aparecen en Settings. Las más útiles, según las guías:</p>
+<ul>
+  <li><strong>Key Cloner (clonador de llaves):</strong> llega en el Capítulo 3 y te deja abrir autos de gama alta, como los de la lista de Randy.</li>
+  <li><strong>Escáner de policía (Cop Scanner):</strong> te ayuda a ver por dónde anda la policía. Para escapar, mira la guía de <a href="policia-estrellas-gta-6.html">policía y estrellas</a>.</li>
+</ul>
+
+<h2>Consejos rápidos</h2>
+<ul>
+  <li><strong>Contesta los mensajes de WhatUp.</strong> Las guías dicen que las respuestas cuentan para la relación entre Jason y Lucia.</li>
+  <li><strong>Escanea antes de robar.</strong> Un auto con rastreador no te lo compra nadie.</li>
+  <li><strong>Deposita en BuckMe después de cada golpe.</strong> Así no pierdes nada si te arrestan.</li>
+  <li><strong>Para cazar animales grandes para Bret,</strong> le mandas una foto en vez de cargarlos. Está en la guía de <a href="pesca-caza-gta-6.html">pesca y caza</a>.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Cómo se saca el teléfono en GTA 6?</dt><dd>Con arriba en la cruceta, en PS5 y en Xbox Series X|S. Si lo mantienes, se abre directamente WAiNK.</dd>
+  <dt>¿Cuántas apps tiene el teléfono de GTA 6?</dt><dd>Las guías cuentan entre 13 y 15, según lo avanzada que esté la historia. Varias se desbloquean en los capítulos 1 y 2.</dd>
+  <dt>¿Se pueden subir fotos a Snapmatic?</dt><dd>No. Puedes ver publicaciones y seguir cuentas, pero Jason y Lucia no publican.</dd>
+  <dt>¿Cómo pido que me traigan el auto?</dt><dd>Con la app Scooter Bros, que se desbloquea con Moses en el Capítulo 2. Solo trae autos que hayas registrado.</dd>
+  <dt>¿Hay viaje rápido en GTA 6?</dt><dd>Con RydeMe: pides un auto y pagas 100 dólares extra para saltarte el trayecto.</dd>
+</dl>
+<p>Si acabas de empezar, sigue con la <a href="guia-principiantes-gta-6.html">guía para empezar</a>.</p>
+{AFF}
+"""
+
 pages = {
+    "telefono-apps-gta-6.html": (telefono, "Teléfono de GTA 6: todas las apps y cómo se desbloquean | Leonida Global 305", "Todas las apps del teléfono de GTA 6: BuckMe, RydeMe, WAiNK, Scooter Bros, Vice City Real Estate y más. Para qué sirve cada una y cuándo se desbloquea.", True),
     "pesca-caza-gta-6.html": (pesca, "Pesca y caza en GTA 6: reto de Cal y animales únicos | Leonida Global 305", "Cómo pescar en GTA 6: caña gratis, controles, cebos y el reto de Cal. Y dónde están los nueve animales únicos de Bret y cuánto pagan.", True),
     "actualizaciones-gta-6.html": (actualizaciones, "Actualizaciones de GTA 6: notas del parche 1.003.000 | Leonida Global 305", "Todas las actualizaciones de GTA 6 y sus notas: el parche del 30 de noviembre arregla misiones atascadas, el clima, cierres y los FPS de Xbox.", True),
     "policia-estrellas-gta-6.html": (policia, "Cómo perder a la policía en GTA 6: estrellas y heat | Leonida Global 305", "Cómo funcionan las seis estrellas de GTA 6, qué son los iconos de heat y cómo perder a la policía: ropa, máscaras, Pay 'n' Spray, separarse y qué pierdes si te arrestan.", True),
@@ -2681,6 +2778,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "telefono-apps-gta-6.html": ["Beebom", "BoostBase", "WikiGTAVI"],
     "pesca-caza-gta-6.html": ["GTABase", "KeenGamer", "GameBoost", "VGC", "PowerPyx", "GTA Culture"],
     "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
     "policia-estrellas-gta-6.html": ["GTABase", "KeenGamer", "Red Bull", "Dexerto", "Beebom", "Mobalytics"],
@@ -2694,7 +2792,7 @@ CREDITOS = {
     "trucos-gta-6.html": ["VICE", "Red Bull", "Beebom", "SVG", "Gamer Tweak", "KeenGamer", "MeowDB", "Game Checklists"],
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
-    "notas-resenas-gta-6.html": ["Metacritic", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7"],
+    "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7"],
     "fecha-precio-ediciones.html": ["Rockstar Games", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
