@@ -164,12 +164,12 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
 import json as _jsonld, datetime as _dt
-PUBLICADO = {"telefono-apps-gta-6.html": "2026-12-02", "pesca-caza-gta-6.html": "2026-12-01", "actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
+PUBLICADO = {"ropa-tatuajes-gimnasio-gta-6.html": "2026-12-03", "telefono-apps-gta-6.html": "2026-12-02", "pesca-caza-gta-6.html": "2026-12-01", "actualizaciones-gta-6.html": "2026-11-30", "policia-estrellas-gta-6.html": "2026-11-29", "autos-raros-gta-6.html": "2026-11-28", "misiones-gta-6.html": "2026-11-27", "casas-seguras-garajes-gta-6.html": "2026-11-26", "armas-gta-6.html": "2026-11-25", "coleccionables-gta-6.html": "2026-11-24", "dinero-rapido-gta-6.html": "2026-11-23", "robos-atracos-gta-6.html": "2026-11-22", "guia-principiantes-gta-6.html": "2026-11-20", "trofeos-logros-gta-6.html": "2026-11-19", "notas-resenas-gta-6.html": "2026-11-18", "revistas-gta-6.html": "2026-10-25", "trailers-gta-6.html": "2026-10-24", "hora-de-salida-gta-6.html": "2026-10-25"}
 def jsonld(slug, title, desc):
     url = f"{DOMAIN}/{'' if slug == 'index.html' else slug}"
     hoy = _dt.date.today().isoformat()
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 2 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 3 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="ropa-tatuajes-gimnasio-gta-6.html"><span class="mile">Nuevo</span><h3>Ropa, tatuajes y gimnasio en GTA 6</h3><p>Las 67 tiendas de ropa, los 11 estudios de tatuaje, las tiendas de la Ultimate y cómo engordar o ponerte fuerte.</p></a></li>
   <li><a href="telefono-apps-gta-6.html"><span class="mile">Nuevo</span><h3>El teléfono de GTA 6</h3><p>Todas las apps, cuándo se desbloquea cada una y para qué sirven BuckMe, RydeMe, WAiNK y Scooter Bros.</p></a></li>
   <li><a href="pesca-caza-gta-6.html"><span class="mile">Nuevo</span><h3>Pesca y caza en GTA 6</h3><p>La caña gratis, controles, el reto de Cal y dónde están los animales únicos de Bret.</p></a></li>
   <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 30 de noviembre: misiones atascadas, clima, cierres y los FPS de Xbox.</p></a></li>
@@ -2747,7 +2748,113 @@ telefono = f"""
 {AFF}
 """
 
+ropa = f"""
+<span class="mile">Guía</span>
+<h1>Ropa, tatuajes, peluquerías y gimnasio en GTA 6: dónde está cada tienda</h1>
+{UPD}
+<p class="lede">En GTA VI puedes cambiarles la ropa, el pelo y los tatuajes a Jason y Lucia, y su cuerpo cambia según lo que comen y cuánto entrenan. Hay 67 tiendas de ropa, 17 zapaterías y 11 estudios de tatuaje repartidos por Leonida. Aquí tienes cuáles son, cuáles solo abren con la edición Ultimate y cómo funciona el gimnasio.</p>
+<div class="note"><strong>Ojo:</strong> en esta guía solo ponemos lo que coincide en varias guías publicadas tras el lanzamiento. Rockstar no publicó una lista oficial de tiendas. Los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Cómo encontrar las tiendas en el mapa</h2>
+<ul>
+  <li><strong>Abre el mapa y entra en la categoría Style</strong> (el icono de la camiseta). Ahí puedes filtrar por ropa, zapatos, peluquerías o tatuajes, y abajo a la izquierda ves cuántas llevas descubiertas.</li>
+  <li><strong>Las tiendas de ropa salen con una camiseta naranja</strong> y los estudios de tatuaje con un <strong>corazón naranja</strong>. Aparecen a medida que vas destapando el mapa.</li>
+  <li><strong>Algunos Ammu-Nation y talleres también venden ropa.</strong> Lo verás en sus detalles del mapa.</li>
+</ul>
+
+<h2>Tiendas de ropa: los 5 tipos</h2>
+<p>Las guías cuentan <strong>67 tiendas de ropa</strong>, divididas en cinco tipos. Muchas son cadenas con varias sucursales.</p>
+<div class="tbl"><table>
+  <tr><th>Tipo</th><th class="num">Tiendas</th><th>Marcas que vas a ver</th></tr>
+  <tr><td>Casual y calle</td><td class="num">17</td><td>Slinger, Suburban, Urban Legendz, Drip Drops, This / That, Mid y Stock 305 (solo Ultimate)</td></tr>
+  <tr><td>Deportiva</td><td class="num">11</td><td>Alpha Sports, Endzone y Eris</td></tr>
+  <tr><td>Formal</td><td class="num">10</td><td>Nola (ropa de fiesta y colorida) y Ferruccio Tucci (la de lujo)</td></tr>
+  <tr><td>Recuerdos y baño</td><td class="num">24</td><td>Tiendas de playa y de regalos, como The Wonder Whale, Billie's Key Lento Gift Shop o Key Lento Kahuna</td></tr>
+  <tr><td>Segunda mano</td><td class="num">5</td><td>Nifty Threads Island Wear, Hamlet Thrift, Aline's Thrift Store, Dr Froogal y Bargain World</td></tr>
+</table></div>
+<p>Aparte hay <strong>17 zapaterías</strong>, que en el mapa van en su propia categoría.</p>
+<p><strong>Consejo:</strong> al principio tira de las tiendas de segunda mano y de recuerdos, que son las baratas. Ferruccio Tucci déjala para cuando tengas dinero de los <a href="robos-atracos-gta-6.html">robos</a>.</p>
+
+<h2>Guardarropa, conjuntos y ropa en el maletero</h2>
+<ul>
+  <li><strong>Lo que compras se queda en tu guardarropa,</strong> así que no tienes que volver a pagarlo. Puedes mezclar partes de arriba, de abajo, zapatos y accesorios.</li>
+  <li><strong>Te cambias en el armario de tu casa segura</strong> o en los probadores que tienen la mayoría de tiendas.</li>
+  <li><strong>Puedes guardar conjuntos favoritos</strong> en el menú de conjuntos (Saved Outfits) para ponértelos de un toque.</li>
+  <li><strong>Lleva ropa de cambio en el maletero de tu auto.</strong> Desde Saved Outfits añades un conjunto al maletero y luego lo sacas de ahí. Sirve para cambiar de aspecto en plena calle.</li>
+</ul>
+<div class="note"><strong>Para la policía:</strong> los agentes se acuerdan de tu ropa. Si te buscan, cambiarte de conjunto ayuda a que no te reconozcan. Lo explicamos en la guía de <a href="policia-estrellas-gta-6.html">cómo perder a la policía</a>.</div>
+{AD}
+
+<h2>Los 11 estudios de tatuaje</h2>
+<p>Hay <strong>11 estudios</strong>, cada uno con su estilo y sus diseños propios. Diez están abiertos para todos y Electric Fang Tattoo solo con la Ultimate.</p>
+<div class="tbl"><table>
+  <tr><th>Estudio</th><th>Dónde</th><th>Estilo</th></tr>
+  <tr><td>The Inked Mermaid</td><td>Mariana County (los Cayos)</td><td>American Traditional</td></tr>
+  <tr><td>Layin' Ink</td><td>Vice-Dale County</td><td>Blanco y negro</td></tr>
+  <tr><td>Dominion Ink</td><td>Vice City</td><td>Anime</td></tr>
+  <tr><td>Hyper Ink</td><td>Vice-Dale County</td><td>Ilustrativo</td></tr>
+  <tr><td>Cross My Heart Tattoos</td><td>Vice City</td><td>New School</td></tr>
+  <tr><td>Inkomplete Tattoo Co.</td><td>Vice-Dale County</td><td>Old School</td></tr>
+  <tr><td>Twa Ponya Tattoo</td><td>Vice-Dale County</td><td>Neotradicional</td></tr>
+  <tr><td>Electric Fang Tattoo</td><td>Stockyard (solo Ultimate)</td><td>New School, con más de 50 diseños del colectivo FAILE</td></tr>
+  <tr><td>Black Spot Tattoo</td><td>Vice-Dale County, en la zona de playa</td><td>Geométrico y blackwork</td></tr>
+  <tr><td>Blood Sugar Tattoo</td><td>Ambrosia (Kelly County)</td><td>Lettering</td></tr>
+  <tr><td>Freedom Tattoo</td><td>Kelly County</td><td>Stick and poke</td></tr>
+</table></div>
+<p>Ocho de los once están en Vice-Dale County, donde está Vice City. Si quieres un estudio desde el primer momento, el de los Cayos te queda a mano cuando juegas con Jason.</p>
+
+<h2>Peluquerías, barba y maquillaje</h2>
+<ul>
+  <li><strong>Hay peluquerías y barberías por todo el mapa.</strong> Cada una tiene cortes normales y algunos propios. Las guías no se ponen de acuerdo en cuántas hay, así que no damos cifra.</li>
+  <li><strong>Fabiola's Unisex Salon</strong> es una de las que salen en todas las listas.</li>
+  <li><strong>Sara's Unisex Salon</strong> es de la edición Ultimate: ahí Jason se arregla la barba y Lucia cambia maquillaje y uñas.</li>
+</ul>
+
+<h2>Tiendas que solo abren con la edición Ultimate</h2>
+<p>La edición estándar cuesta $79.99 y la Ultimate unos $100 (precios en EE.UU.). Estas cinco tiendas solo funcionan con la Ultimate:</p>
+<ul>
+  <li><strong>Stock 305</strong> (Stockyard): ropa de calle de gama alta.</li>
+  <li><strong>Electric Fang Tattoo</strong> (Stockyard): tatuajes del colectivo FAILE.</li>
+  <li><strong>Sara's Unisex Salon</strong>: barba, maquillaje y uñas.</li>
+  <li><strong>Rideout Customs</strong>: taller para modificar autos.</li>
+  <li><strong>One-Eyed Willie's</strong> (Lake Leonida): taller de mejoras todoterreno.</li>
+</ul>
+<p>Qué más trae cada edición está en <a href="fecha-precio-ediciones.html">fecha, precio y ediciones</a>.</p>
+{AD}
+
+<h2>Gimnasio y cuerpo: cómo engordar, adelgazar o ponerte fuerte</h2>
+<p>Jason y Lucia tienen estadísticas físicas que suben entrenando. Cada uno va por su lado: lo que entrena uno no le sirve al otro.</p>
+<div class="tbl"><table>
+  <tr><th>Estadística</th><th>Cómo se sube</th><th>Para qué sirve</th></tr>
+  <tr><td>Fuerza</td><td>Pesas, press de banca, sentadillas, peso muerto, dominadas</td><td>Más salud máxima y más músculo visible</td></tr>
+  <tr><td>Cardio</td><td>Saco de boxeo, cinta, bici estática, correr, nadar, kayak</td><td>Más resistencia para correr y nadar</td></tr>
+  <tr><td>Focus</td><td>Actividades tranquilas como golf, billar o pesca</td><td>Más tiempo de cámara lenta al apuntar</td></tr>
+</table></div>
+<ul>
+  <li><strong>Empieza gratis en casa de Jason.</strong> En la casa de Key Lento hay pesas al aire libre desde el Capítulo 1. Más adelante hay gimnasios por el mapa que piden una membresía que se paga una vez.</li>
+  <li><strong>No te saltes los entrenamientos.</strong> El juego te marca ventanas para entrenar; si las dejas pasar, pierdes lo ganado y con el tiempo puedes bajar de nivel.</li>
+  <li><strong>Come y duerme antes de entrenar.</strong> Rindes más descansado y con el estómago lleno. Dormir en la casa segura ayuda a recuperarse, y los batidos o barras de proteína después de entrenar acortan la recuperación.</li>
+  <li><strong>El peso depende de la comida.</strong> Comer de más o comida rápida engorda, comer equilibrado lo mantiene y comer poco adelgaza. La app Fitness del <a href="telefono-apps-gta-6.html">teléfono</a> te enseña si vas con exceso o déficit de calorías.</li>
+  <li><strong>Entrenar en pareja.</strong> Más adelante Jason y Lucia pueden entrenar juntos en la misma visita al gimnasio, y eso además sube la relación entre ellos.</li>
+</ul>
+<div class="note"><strong>¿Cuánto tarda en notarse?</strong> Ninguna guía da un número de días fiable. Lo que sí coinciden es en que hace falta constancia: una sola visita no cambia el cuerpo.</div>
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Cuántas tiendas de ropa hay en GTA 6?</dt><dd>67, en cinco tipos: casual y calle, deportiva, formal, recuerdos y baño, y segunda mano. Además hay 17 zapaterías.</dd>
+  <dt>¿Cuántos estudios de tatuaje hay en GTA 6?</dt><dd>Once. Diez están abiertos para todos y Electric Fang Tattoo, en Stockyard, solo con la edición Ultimate.</dd>
+  <dt>¿Se puede engordar en GTA 6?</dt><dd>Sí. Si comes de más, Jason o Lucia ganan peso, y si entrenas fuerza ganan músculo. La app Fitness del teléfono te enseña cómo vas.</dd>
+  <dt>¿Dónde está el gimnasio en GTA 6?</dt><dd>El primero lo tienes gratis: las pesas de la casa de Jason en Key Lento. Luego hay gimnasios de pago por el mapa con una sola membresía para los dos.</dd>
+  <dt>¿Qué tiendas son exclusivas de la edición Ultimate?</dt><dd>Stock 305, Electric Fang Tattoo, Sara's Unisex Salon, Rideout Customs y One-Eyed Willie's.</dd>
+  <dt>¿Se pueden guardar conjuntos de ropa?</dt><dd>Sí, en Saved Outfits. Y puedes meter algunos en el maletero del auto para cambiarte fuera de casa.</dd>
+</dl>
+<p>Más para empezar con buen pie en la <a href="guia-principiantes-gta-6.html">guía para empezar</a> y el <a href="dinero-rapido-gta-6.html">dinero rápido</a> para pagarte todo esto.</p>
+{AFF}
+"""
+
+
 pages = {
+    "ropa-tatuajes-gimnasio-gta-6.html": (ropa, "Ropa, tatuajes y gimnasio en GTA 6: todas las tiendas | Leonida Global 305", "Dónde comprar ropa y tatuajes en GTA 6: las 67 tiendas, los 11 estudios de tatuaje, las tiendas exclusivas de la Ultimate y cómo funciona el gimnasio.", True),
     "telefono-apps-gta-6.html": (telefono, "Teléfono de GTA 6: todas las apps y cómo se desbloquean | Leonida Global 305", "Todas las apps del teléfono de GTA 6: BuckMe, RydeMe, WAiNK, Scooter Bros, Vice City Real Estate y más. Para qué sirve cada una y cuándo se desbloquea.", True),
     "pesca-caza-gta-6.html": (pesca, "Pesca y caza en GTA 6: reto de Cal y animales únicos | Leonida Global 305", "Cómo pescar en GTA 6: caña gratis, controles, cebos y el reto de Cal. Y dónde están los nueve animales únicos de Bret y cuánto pagan.", True),
     "actualizaciones-gta-6.html": (actualizaciones, "Actualizaciones de GTA 6: notas del parche 1.003.000 | Leonida Global 305", "Todas las actualizaciones de GTA 6 y sus notas: el parche del 30 de noviembre arregla misiones atascadas, el clima, cierres y los FPS de Xbox.", True),
@@ -2778,6 +2885,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "ropa-tatuajes-gimnasio-gta-6.html": ["PowerPyx", "KeenGamer", "Dexerto", "The Tab", "Insider Gaming", "Shacknews", "All Things How", "Timesaver"],
     "telefono-apps-gta-6.html": ["Beebom", "BoostBase", "WikiGTAVI"],
     "pesca-caza-gta-6.html": ["GTABase", "KeenGamer", "GameBoost", "VGC", "PowerPyx", "GTA Culture"],
     "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
