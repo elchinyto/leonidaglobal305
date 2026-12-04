@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 3 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 4 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -369,7 +369,7 @@ index = f"""
   <li><a href="fecha-precio-ediciones.html"><span class="mile">Lanzamiento</span><h3>Fecha, precio y ediciones</h3><p>Cuánto cuesta, qué trae cada edición y cuándo se puede precargar.</p></a></li>
   <li><a href="hora-de-salida-gta-6.html"><span class="mile">Nuevo</span><h3>Hora de salida por país</h3><p>A qué hora se desbloquea GTA 6 en tu país según la PlayStation Store.</p></a></li>
   <li><a href="mapa-leonida.html"><span class="mile">Mapa</span><h3>Mapa de Leonida</h3><p>Las seis regiones confirmadas y su versión real en Florida.</p></a></li>
-  <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE y Bloomberg.</p></a></li>
+  <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE, Bloomberg y The Washington Post, como sus 33,000 NPC únicos.</p></a></li>
   <li><a href="trailers-gta-6.html"><span class="mile">Videos</span><h3>Todos los tráilers</h3><p>Los tres tráilers oficiales y el Extended Look.</p></a></li>
   <li><a href="revistas-gta-6.html"><span class="mile">Revistas</span><h3>Las revistas de GTA 6</h3><p>Edge, Game Informer, Dazed, TROISCOULEURS y LOVE: qué trae cada una y cómo conseguirlas.</p></a></li>
   <li><a href="musica-radios-gta-6.html"><span class="mile">Nuevo</span><h3>Radios y GTA VI: The Album</h3><p>Las emisoras con Bad Bunny, Lana Del Rey y Morgan Wallen, la lista oficial de The Album con sus 57 canciones de la Deluxe y el Original Score de Justice.</p></a></li>
@@ -567,7 +567,7 @@ conf = f"""
 <span class="mile">Entrevistas y prensa</span>
 <h1>GTA 6: todo lo confirmado por Rockstar</h1>
 {UPD}
-<p class="lede">Todo lo que Rockstar ha contado a IGN, Famitsu, Kinda Funny, Game Informer, Edge, Dazed, LOVE y Bloomberg, más lo que se vio en el Extended Look y el tráiler de lanzamiento, ordenado por tema.</p>
+<p class="lede">Todo lo que Rockstar ha contado a IGN, Famitsu, Kinda Funny, Game Informer, Edge, Dazed, LOVE, Bloomberg y The Washington Post, más lo que se vio en el Extended Look y el tráiler de lanzamiento, ordenado por tema.</p>
 <div class="note"><strong>Cómo leer esta guía.</strong> Todo lo que aparece aquí lo dijo Rockstar o se vio en el Extended Look del 27 de agosto. Lo que solo contaron creadores que vieron demos sin jugar va aparte, al final, marcado como reportado.</div>
 
 <h2>La historia y la pareja</h2>
@@ -796,6 +796,19 @@ conf = f"""
   <li><strong>Miembros de GTA+</strong> en PS5 y Xbox Series X|S: acceso gratis a NBA 2K27 edición estándar durante la temporada, 20 % de descuento en una compra y un paquete de objetos.</li>
   <li>No se puede jugar nada de GTA VI dentro de NBA 2K27: es contenido de ropa, canchas y eventos.</li>
 </ul>
+
+<h2>33,000 NPC, más de 1,000 edificios y más de 100 bares (3 de diciembre)</h2>
+<p>Rob Nelson, uno de los jefes de desarrollo de Rockstar, dio a The Washington Post las primeras cifras oficiales del tamaño del mundo de Leonida:</p>
+<ul>
+  <li><strong>Más de 33,000 NPC únicos.</strong> Muchos pueden empezar una interacción contigo por su cuenta. Según Nelson, no hay personajes de relleno: cada uno es protagonista de su propia historia.</li>
+  <li><strong>Más de 1,000 edificios en los que se puede entrar.</strong> No todos tienen misiones propias.</li>
+  <li><strong>Más de 100 bares</strong>, cada uno pensado para un tipo de público distinto y basado en sitios reales.</li>
+  <li>El equipo empezó a investigar Miami en 2015 e hizo varios viajes para ver cómo se comporta la gente en bares y discotecas.</li>
+  <li>Alrededor de un año antes del lanzamiento dejaron de añadir lugares nuevos y se dedicaron a pulir el juego.</li>
+  <li>Las misiones tranquilas, sin tiros, fueron de las que más costó hacer, más que las de acción.</li>
+  <li>La persecución policial del final del Capítulo 1 no tiene un camino fijo: puedes escapar como quieras, incluso nadando.</li>
+</ul>
+<p>Si quieres recorrer esos interiores, empieza por la <a href="mapa-leonida.html">guía del mapa de Leonida</a>.</p>
 
 <h2>Reportado por creadores (sin confirmación oficial)</h2>
 <p>Rockstar invitó a TGG, elrubius, Davy Jones y Mike ShowSha a ver gameplay en Edimburgo sin jugarlo. Estos detalles salen de lo que contaron ellos:</p>
@@ -2904,7 +2917,7 @@ CREDITOS = {
     "fecha-precio-ediciones.html": ["Rockstar Games", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
-    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com"],
+    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo"],
     "leaks-cyberleek.html": ["Dexerto", "iGeeksBlog", "Tech Insider", "BBC"],
     "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC"],
     "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag"],
