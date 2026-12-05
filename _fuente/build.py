@@ -164,7 +164,7 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"), ("misiones-secundarias-gta-6.html", "Desconocidos"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 4 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 5 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="misiones-secundarias-gta-6.html"><span class="mile">Nuevo</span><h3>Desconocidos y misiones secundarias</h3><p>Kirk, Kyle, Yago, Pilot Pete y el resto: dónde empieza cada uno y cuáles cuentan para el trofeo Strangers &amp; Freaks.</p></a></li>
   <li><a href="ropa-tatuajes-gimnasio-gta-6.html"><span class="mile">Nuevo</span><h3>Ropa, tatuajes y gimnasio en GTA 6</h3><p>Las 67 tiendas de ropa, los 11 estudios de tatuaje, las tiendas de la Ultimate y cómo engordar o ponerte fuerte.</p></a></li>
   <li><a href="telefono-apps-gta-6.html"><span class="mile">Nuevo</span><h3>El teléfono de GTA 6</h3><p>Todas las apps, cuándo se desbloquea cada una y para qué sirven BuckMe, RydeMe, WAiNK y Scooter Bros.</p></a></li>
   <li><a href="pesca-caza-gta-6.html"><span class="mile">Nuevo</span><h3>Pesca y caza en GTA 6</h3><p>La caña gratis, controles, el reto de Cal y dónde están los animales únicos de Bret.</p></a></li>
@@ -423,7 +424,7 @@ fecha = f"""
     <tr><td>Sony: más de 39 millones de jugadores en PS5 en cuatro días</td><td class="num">23 nov 2026</td><td><span class="tag ok">Confirmado</span></td></tr>
     <tr><td>Cartas coleccionables físicas de Panini (<a href="#panini">ver abajo</a>)</td><td class="num">Diciembre de 2026</td><td><span class="tag ok">Confirmado</span></td></tr>
     <tr><td>Xbox Cloud Gaming en Xbox One y Xbox Series X|S (1:00 a.&nbsp;m. hora de Miami)</td><td class="num">19 nov 2026</td><td><span class="tag ok">Confirmado</span></td></tr>
-    <tr><td>Versión de PC</td><td class="num">Sin fecha (reportado: primer trimestre de 2027)</td><td><span class="tag no">No anunciado</span></td></tr>
+    <tr><td>Versión de PC (<a href="#pc">ver abajo</a>)</td><td class="num">Sin fecha (reportado: primer trimestre de 2027)</td><td><span class="tag no">No anunciado</span></td></tr>
     <tr><td>Nuevo GTA Online</td><td class="num">Sin fecha</td><td><span class="tag no">No anunciado</span></td></tr>
   </tbody>
 </table></div>
@@ -470,6 +471,14 @@ fecha = f"""
   <li>Sam Houser, fundador de Rockstar, dijo que el estudio entra en "un nuevo capítulo" con GTA VI y que están "muy agradecidos" por la respuesta de los jugadores.</li>
   <li>No hubo cifras de jugadores ni ventas en unidades del día del lanzamiento.</li>
 </ul>
+<h2 id="pc">GTA 6 en PC: lo que dice Take-Two (3 de diciembre)</h2>
+<p>Take-Two presentó en GitHub una petición de retirada por derechos de autor (DMCA) contra proyectos que intentan crear una versión no oficial de GTA VI para PC a partir de copias filtradas de las versiones de consola.</p>
+<ul>
+  <li>En el texto, Take-Two dice que esos proyectos buscan una versión de PC funcional <strong>"antes del lanzamiento comercial de Take-Two"</strong>. Es lo más cerca que ha estado la editora de mencionar una versión de PC.</li>
+  <li><strong>No es un anuncio.</strong> Ni Rockstar ni Take-Two han confirmado la versión de PC, su fecha ni las tiendas donde saldría. Algunos medios lo leen como una confirmación y otros como lenguaje legal habitual.</li>
+  <li>Lo único con fecha sigue siendo un reporte: GamesBeat apuntó al primer trimestre de 2027, sin confirmar. Como referencia, GTA V llegó a PC 19 meses después que a consolas y Red Dead Redemption 2, 13 meses después.</li>
+  <li>Las versiones de PC no oficiales que circulan salen de material filtrado. Aparte de ser ilegales, Take-Two las está retirando.</li>
+</ul>
 <h2>Lo que dijo Take-Two (9 de noviembre)</h2>
 <p>En su último informe de resultados antes del estreno, Take-Two volvió a confirmar el 19 de noviembre y dejó varios datos:</p>
 <ul>
@@ -497,7 +506,7 @@ fecha = f"""
   <dt>¿Cuántas reservas tiene GTA 6?</dt><dd>Take-Two confirmó 32.5 millones de unidades vendidas antes del lanzamiento. Sony y Microsoft confirmaron que es el juego más reservado de la historia en la PlayStation Store y en la Microsoft Store, pero no dieron cifras. Sensor Tower estima unos 14.94 millones de reservas digitales entre las dos plataformas al 16 de noviembre, por unos 1,450 millones de dólares. Es una estimación, no una cifra oficial.</dd>
   <dt>¿A qué hora se desbloquea?</dt><dd>Según las fichas de la PlayStation Store, a medianoche del 19 de noviembre en la hora de cada tienda: en Miami y Nueva York a las 00:00, en España a las 00:00 y en México a las 00:00. Rockstar no lo ha anunciado de forma oficial. Tienes la tabla completa en <a href="hora-de-salida-gta-6.html">hora de salida por país</a>.</dd>
   <dt>¿Qué es el Vintage Vice City Pack?</dt><dd>Un paquete de objetos con estética del Vice City clásico. Lo recibe cualquiera que reserve o compre el juego antes del 20 de noviembre.</dd>
-  <dt>¿Cuándo sale GTA 6 en PC?</dt><dd>Rockstar no lo ha anunciado. GamesBeat reportó, citando fuentes propias, que la versión de PC llegaría en el primer trimestre de 2027, pero no está confirmado.</dd>
+  <dt>¿Cuándo sale GTA 6 en PC?</dt><dd>Rockstar no lo ha anunciado. En una petición de retirada del 3 de diciembre, Take-Two habló de su "lanzamiento comercial" en PC, pero sin fecha. GamesBeat reportó, citando fuentes propias, que llegaría en el primer trimestre de 2027, pero no está confirmado.</dd>
   <dt>¿Ya hay reseñas de GTA 6?</dt><dd>Sí. Las reseñas de la prensa salieron el 18 de noviembre, un día antes del lanzamiento, y el juego tiene un 99 en Metacritic. Tienes las notas de cada medio en <a href="notas-resenas-gta-6.html">reseñas y notas de GTA 6</a>.</dd>
   <dt>¿Cuánto espacio necesito para GTA 6?</dt><dd>Rockstar dice que hasta 212 GB, según la consola. El 6 de noviembre, la base de datos de la tienda de Microsoft se actualizó y lista la versión de Xbox Series X|S en 209.86 GiB, que son unos 225 GB en la unidad que usan las consolas. Esa cifra no la dio Rockstar y puede cambiar con un parche del primer día, así que lo prudente es dejar libres unos 230 GB.</dd>
   <dt>¿Viene GTA Online incluido?</dt><dd>Rockstar no ha anunciado un modo online para el día del lanzamiento. El lanzamiento confirmado es de un jugador.</dd>
@@ -2477,6 +2486,7 @@ misiones = f"""
   <dt>¿Cuándo se puede cambiar entre Jason y Lucia?</dt><dd>Desde el Capítulo 3, al llegar a Vice City.</dd>
   <dt>¿Me puedo perder misiones?</dt><dd>Solo algunas secundarias con reloj de arena. Las principales no se pierden.</dd>
 </dl>
+<p>Las cadenas de los desconocidos, con quién empieza cada una y cuáles cuentan para Strangers &amp; Freaks, están en la guía de <a href="misiones-secundarias-gta-6.html">misiones secundarias</a>.</p>
 <p>¿Buscas el platino? Mira la <a href="trofeos-logros-gta-6.html">lista de trofeos</a>, porque varios se ganan al terminar misiones de la historia.</p>
 {AFF}"""
 
@@ -2865,8 +2875,84 @@ ropa = f"""
 {AFF}
 """
 
+secundarias = f"""
+<span class="mile">Guía</span>
+<h1>Desconocidos y misiones secundarias de GTA 6: Strangers &amp; Freaks</h1>
+{UPD}
+<p class="lede">Por Leonida te vas a cruzar con gente rara que te pide favores: un cazador del Skunk Ape, un granjero que busca piloto, un corredor callejero o un aviador retirado. Son los <strong>desconocidos</strong> de GTA VI, y terminar <strong>8 de sus cadenas de misiones</strong> da el trofeo de plata <strong>Strangers &amp; Freaks</strong>. Aquí tienes quién es cada uno, en qué capítulo aparece, con qué personaje se juega y cuáles cuentan para el trofeo.</p>
+<div class="note"><strong>Ojo:</strong> Rockstar no ha publicado la lista de desconocidos ni dice dentro del juego qué cadenas cuentan para el trofeo. Aquí solo ponemos lo que coincide en varias guías publicadas tras el lanzamiento, y marcamos lo que todavía no está claro. Los nombres de misiones van en inglés, como salen en el juego.</div>
+
+<h2>Cómo funciona el trofeo Strangers &amp; Freaks</h2>
+<ul>
+  <li>Es de <strong>plata</strong> y pide <strong>completar 8 cadenas</strong> de misiones de desconocidos.</li>
+  <li><strong>Hay que terminar la cadena entera.</strong> Hacer solo el primer encargo de un desconocido no suma.</li>
+  <li><strong>No todos los desconocidos cuentan.</strong> Varios personajes con misiones propias, como Billy, Andy o Tyrone, tienen su propio trofeo y no entran en este.</li>
+  <li>Muchos te escriben o te llaman días después de conoceros. Revisa el <a href="telefono-apps-gta-6.html">teléfono</a> a menudo.</li>
+</ul>
+
+<h2>Cadenas que cuentan para el trofeo</h2>
+<p>Las cuatro primeras aparecen en todas las guías. Las tres siguientes, en la mayoría. La octava todavía no está clara.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Desconocido</th><th>Capítulo</th><th>Dónde empieza</th><th>Misiones</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Kirk</strong> (el Skunk Ape)</td><td class="num">1</td><td>Un cartel del Skunk Ape (la mayoría de guías lo sitúan en Key Lento). Llamas a Kirk y quedáis de noche en los pantanos de Pelican Valley.</td><td>Search for the Skunk Ape, Search for Tree Effigies, Help Kirk Find Mr. Mangrove</td></tr>
+    <tr><td><strong>Kyle</strong> (la granja McKittrick)</td><td class="num">2</td><td>Un cartel que busca piloto en el Starlet Motel de Port Gellhorn.</td><td>Check Out McKittrick Farm, Collect Chemicals for Kyle, Buddy?</td></tr>
+    <tr><td><strong>Yago</strong> (carreras callejeras)</td><td class="num">3</td><td>Tras un mensaje de Manuel se abren las carreras de Salton, en Vice City.</td><td>Join a Street Race, Bumper to Bumper, Race Against Yago, Brother to Brother</td></tr>
+    <tr><td><strong>Pilot Pete</strong> (solo Jason)</td><td class="num">4</td><td>Sundown Airfield, en Leonard County.</td><td>The Last Mile: Passing the Torch, The Last Mile: Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen &amp; Co., Deliver Packages</td></tr>
+    <tr><td><strong>Freddie</strong> (el búnker)</td><td>Cualquiera</td><td>Un recinto en la orilla norte de Lake Leonida.</td><td>Retest Freddie's Defenses</td></tr>
+    <tr><td><strong>Turistas desaparecidos</strong> (Alvan West)</td><td class="num">2</td><td>Los carteles de personas desaparecidas de Port Gellhorn.</td><td>Sigues las pistas hasta dar con los cuerpos y con el responsable.</td></tr>
+    <tr><td><strong>Dr. Merle</strong> (No Flushers)</td><td>Cualquiera</td><td>Un cartel de No Flushers.</td><td>The Final Flush</td></tr>
+  </tbody>
+</table></div>
+<p><strong>¿Y la octava?</strong> Una de las guías la da por buena con <strong>Papa Audacity</strong>, el doble de riesgo de Ocean Beach del Capítulo 3, pero las demás no lo confirman. Mientras no se aclare, lo más seguro es terminar todas las cadenas que puedas, incluidas las de Kenton, Bret, Randy y Dunk, que ninguna guía ha confirmado ni descartado.</p>
+{AD}
+
+<h2>Desconocidos que no cuentan (pero tienen premio)</h2>
+<p>Estos personajes tienen misiones propias, pero según las guías no suman para Strangers &amp; Freaks. Muchos dan otro trofeo o desbloquean formas de ganar dinero.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Personaje</th><th>Capítulo</th><th>Qué hace</th><th>Premio o trofeo</th></tr></thead>
+  <tbody>
+    <tr><td>Shirley</td><td class="num">1</td><td>La vecina de Jason en Key Lento: Get Shirley's Rum y Steal the Scooter.</td><td>Se pierden si avanzas la historia</td></tr>
+    <tr><td>Kenton</td><td class="num">1</td><td>Buceo de tesoros desde Island Dreams, en Key Lento.</td><td>This Was No Boat Accident (ver <a href="coleccionables-gta-6.html">coleccionables</a>)</td></tr>
+    <tr><td>Cal</td><td class="num">1</td><td>Su reto de pesca.</td><td>Baited My Tackle (ver <a href="pesca-caza-gta-6.html">pesca y caza</a>)</td></tr>
+    <tr><td>Moses</td><td class="num">2</td><td>Compra autos robados en su taller de Port Gellhorn.</td><td>Dinero y tu primer garaje (ver <a href="dinero-rapido-gta-6.html">dinero rápido</a>)</td></tr>
+    <tr><td>Bret Vogel (solo Jason)</td><td class="num">2</td><td>Caza en Lummox County: Veteran Hunted y sus animales únicos.</td><td>Fair Game</td></tr>
+    <tr><td>Billy</td><td class="num">2</td><td>El Thrillbilly Mud Club de Kelly County: Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler y Hometown Heroes.</td><td>The Lone Rider</td></tr>
+    <tr><td>Andy (solo Lucia)</td><td class="num">3</td><td>Su negocio Cellerica: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label y Puff Puff Pass.</td><td>Road to Rehabilitation</td></tr>
+    <tr><td>Yasmani</td><td class="num">3</td><td>Joyerías, cajeros, Payday Loans y bancos.</td><td>Los robos más rentables (ver <a href="robos-atracos-gta-6.html">robos</a>)</td></tr>
+    <tr><td>Randy</td><td class="num">3</td><td>Su lista de deseos de autos de lujo.</td><td>Supply &amp; Demand (ver <a href="autos-raros-gta-6.html">autos raros</a>)</td></tr>
+    <tr><td>Tyrone (solo Jason)</td><td class="num">3</td><td>Acabar con los laboratorios de Kitty Litter: Take Out Kitty Litter y Spin On This.</td><td>Spin On This!</td></tr>
+    <tr><td>Eddie Acosta</td><td class="num">4</td><td>Te invita a su fiesta: Attend Eddie Acosta's Party.</td><td>Ninguno conocido</td></tr>
+    <tr><td>Shayna (solo Lucia)</td><td class="num">4</td><td>This Is a Free Call From…: recoger a Shayna a la salida de la cárcel.</td><td>Se pierde si no la haces a tiempo</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Consejos para no perderte ninguna</h2>
+<ul>
+  <li><strong>Guarda antes de Race Against Yago.</strong> Es una carrera con tiempo límite y, si la dejas pasar, desaparece.</li>
+  <li><strong>Atento al reloj de arena.</strong> Las misiones opcionales con ese icono en el mapa desaparecen si avanzas la historia o dejas pasar días. Tienes la lista en la guía de <a href="misiones-gta-6.html">misiones</a>.</li>
+  <li><strong>Haz lo de Shirley antes de Tourist Trap.</strong> Sus encargos solo existen en el Capítulo 1.</li>
+  <li><strong>Algunas cadenas piden un personaje concreto.</strong> Pilot Pete, Bret y Tyrone son de Jason. Andy y Shayna, de Lucia. Desde el Capítulo 3 puedes cambiar entre los dos.</li>
+  <li><strong>Las de Kirk son de noche.</strong> Si no te sale el encuentro, espera a que oscurezca.</li>
+  <li><strong>Mira el contador del trofeo al terminar cada cadena.</strong> Así sabrás cuáles han sumado sin depender de ninguna lista.</li>
+</ul>
+{AD}
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Cuántos desconocidos hay que completar en GTA 6?</dt><dd>8 cadenas completas para el trofeo de plata Strangers &amp; Freaks.</dd>
+  <dt>¿Qué desconocidos cuentan para Strangers &amp; Freaks?</dt><dd>Todas las guías incluyen a Kirk, Kyle, Yago y Pilot Pete. La mayoría suma también a Freddie, los turistas desaparecidos de Port Gellhorn y Dr. Merle. La octava no está confirmada.</dd>
+  <dt>¿Cuenta Billy o Andy para el trofeo?</dt><dd>No. Billy, Andy, Tyrone, Yasmani, Moses, Shirley y Eddie Acosta no suman. Varios de ellos dan su propio trofeo.</dd>
+  <dt>¿Se pueden perder misiones de desconocidos?</dt><dd>Sí, algunas: Race Against Yago, los encargos de Shirley y la misión de Shayna desaparecen si no las haces a tiempo.</dd>
+  <dt>¿Dónde está Kirk y el Skunk Ape?</dt><dd>Lo conoces por un cartel del Skunk Ape, que la mayoría de guías sitúa en Key Lento, y su búsqueda es en los pantanos de Pelican Valley, de noche, desde el Capítulo 1.</dd>
+</dl>
+<p>Estos trofeos y el resto los tienes en la <a href="trofeos-logros-gta-6.html">lista de trofeos y logros</a>.</p>
+{AFF}
+"""
+
 
 pages = {
+    "misiones-secundarias-gta-6.html": (secundarias, "Misiones secundarias de GTA 6: desconocidos y Strangers & Freaks | Leonida Global 305", "Todos los desconocidos de GTA 6: Kirk, Kyle, Yago, Pilot Pete y más. En qué capítulo aparecen, con qué personaje se juegan y cuáles cuentan para el trofeo Strangers & Freaks.", True),
     "ropa-tatuajes-gimnasio-gta-6.html": (ropa, "Ropa, tatuajes y gimnasio en GTA 6: todas las tiendas | Leonida Global 305", "Dónde comprar ropa y tatuajes en GTA 6: las 67 tiendas, los 11 estudios de tatuaje, las tiendas exclusivas de la Ultimate y cómo funciona el gimnasio.", True),
     "telefono-apps-gta-6.html": (telefono, "Teléfono de GTA 6: todas las apps y cómo se desbloquean | Leonida Global 305", "Todas las apps del teléfono de GTA 6: BuckMe, RydeMe, WAiNK, Scooter Bros, Vice City Real Estate y más. Para qué sirve cada una y cuándo se desbloquea.", True),
     "pesca-caza-gta-6.html": (pesca, "Pesca y caza en GTA 6: reto de Cal y animales únicos | Leonida Global 305", "Cómo pescar en GTA 6: caña gratis, controles, cebos y el reto de Cal. Y dónde están los nueve animales únicos de Bret y cuánto pagan.", True),
@@ -2898,6 +2984,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "misiones-secundarias-gta-6.html": ["FinalBoss", "KeenGamer", "GameLeap", "Checkpoint Magazine", "HeistAtlas", "Gamertag Mythras"],
     "ropa-tatuajes-gimnasio-gta-6.html": ["PowerPyx", "KeenGamer", "Dexerto", "The Tab", "Insider Gaming", "Shacknews", "All Things How", "Timesaver"],
     "telefono-apps-gta-6.html": ["Beebom", "BoostBase", "WikiGTAVI"],
     "pesca-caza-gta-6.html": ["GTABase", "KeenGamer", "GameBoost", "VGC", "PowerPyx", "GTA Culture"],
@@ -2914,7 +3001,7 @@ CREDITOS = {
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
     "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7"],
-    "fecha-precio-ediciones.html": ["Rockstar Games", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
+    "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
     "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo"],
