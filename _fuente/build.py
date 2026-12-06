@@ -164,7 +164,7 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"), ("misiones-secundarias-gta-6.html", "Desconocidos"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"), ("misiones-secundarias-gta-6.html", "Desconocidos"), ("secretos-easter-eggs-gta-6.html", "Secretos"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 5 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 6 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="secretos-easter-eggs-gta-6.html"><span class="mile">Nuevo</span><h3>Secretos y easter eggs de GTA 6</h3><p>El ovni, el alien, el cangrejo gigante, el portal a Vice City 2002 y los guiños a Scarface y Dexter. Qué dan y dónde están.</p></a></li>
   <li><a href="misiones-secundarias-gta-6.html"><span class="mile">Nuevo</span><h3>Desconocidos y misiones secundarias</h3><p>Kirk, Kyle, Yago, Pilot Pete y el resto: dónde empieza cada uno y cuáles cuentan para el trofeo Strangers &amp; Freaks.</p></a></li>
   <li><a href="ropa-tatuajes-gimnasio-gta-6.html"><span class="mile">Nuevo</span><h3>Ropa, tatuajes y gimnasio en GTA 6</h3><p>Las 67 tiendas de ropa, los 11 estudios de tatuaje, las tiendas de la Ultimate y cómo engordar o ponerte fuerte.</p></a></li>
   <li><a href="telefono-apps-gta-6.html"><span class="mile">Nuevo</span><h3>El teléfono de GTA 6</h3><p>Todas las apps, cuándo se desbloquea cada una y para qué sirven BuckMe, RydeMe, WAiNK y Scooter Bros.</p></a></li>
@@ -2951,7 +2952,88 @@ secundarias = f"""
 """
 
 
+secretos = f"""
+<span class="mile">Guía</span>
+<h1>Secretos y easter eggs de GTA 6: ovnis, el cangrejo gigante y más</h1>
+{UPD}
+<p class="lede">Leonida está llena de cosas raras que el juego no te explica: un ovni que te abduce, un cangrejo gigante en Pelican Valley, un portal al Vice City de 2002 y guiños a Red Dead, Scarface o Dexter. Algunos solo son curiosidades, pero otros dan <strong>armas únicas, dinero y mejoras permanentes</strong> de salud, resistencia o foco. Aquí tienes los secretos que más guías publicadas confirman, dónde están y qué dan.</p>
+<div class="note"><strong>Ojo:</strong> Rockstar no ha publicado ninguna lista de secretos. Todo lo de esta página lo han encontrado los jugadores, y solo ponemos lo que coincide en varias guías. Cuando las guías no se ponen de acuerdo en un detalle (una hora, un código, un premio), lo decimos o lo dejamos fuera. Los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Secretos con premio</h2>
+<p>Estos son los que más vale la pena buscar, porque dan algo que no se consigue de otra forma.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Secreto</th><th>Dónde</th><th>Cómo se activa</th><th>Premio</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Abducción ovni</strong></td><td>Carretera rural cerca del Starlet Motel, en Port Gellhorn (Kelly County)</td><td>De noche, hacia las 2:00, desde el Capítulo 2 según la mayoría de guías. Sigues el rastro de un auto abandonado, liberas a una mujer y te abducen durante tres días.</td><td>Trofeo The Truth Is Out There</td></tr>
+    <tr><td><strong>Rescate del alien</strong></td><td>Un laboratorio en el sur del mapa</td><td>Después de la abducción, sigue durmiendo: en un sueño ves un código de 4 dígitos. La mayoría de guías dice que el código cambia en cada partida, así que apúntate el tuyo. Dentro resuelves un puzle de luces y botellas de leche y sacas al alien.</td><td>Mejora permanente de salud, resistencia y foco</td></tr>
+    <tr><td><strong>El cangrejo gigante</strong></td><td>Pelican Valley</td><td>Devuelves la luz al lugar y lees el diario; entonces ataca el cangrejo. La contraseña del ordenador es CLEAVES, la caja fuerte se abre con 0072 y dentro está el código 0212 del cobertizo de botes.</td><td>Subfusil Crabshack VF5</td></tr>
+    <tr><td><strong>Portal al Vice City de 2002</strong></td><td>Empieza en la torre de Badger R&amp;D, en Key Lento</td><td>Activa las 12 subestaciones de LPL en menos de 24 horas del juego (sus letras forman LIFEISPASSINGMEBY) y entra al Reactor 2 entre las 19:00 y las 6:00.</td><td>La camisa de Tommy Vercetti y el Malibu Zombie Bobber</td></tr>
+    <tr><td><strong>La habitación del ritual</strong></td><td>Evergreen Cabin, orilla oeste de Lake Tallaloko</td><td>Desde el Capítulo 2, necesitas dos correos (uno en unas instalaciones hundidas de Burg y otro en la tienda Poppers de Watson Bay). La puerta se abre con 7304.</td><td>Caja con $67,200 y el cuchillo Tallaloko Knife</td></tr>
+    <tr><td><strong>Los Círculos del Infierno</strong></td><td>Norte de Port Gellhorn</td><td>De noche. Las guías dan ventanas distintas, pero entre la medianoche y las 4:00 sirve en todas.</td><td>Escopeta Hellspawn Comshot 12, un tatuaje y salud máxima</td></tr>
+    <tr><td><strong>The Final Flush</strong> (Dr. Merle)</td><td>Un baño en Corsair Key</td><td>Escanea el cartel de No Flushers con la app WAiNK, responde TRUTH y sigue a Dr. Merle.</td><td>Resistencia máxima permanente</td></tr>
+    <tr><td><strong>El contenedor de setas</strong></td><td>Lake Tallaloko</td><td>Come de la caja marcada con "???" y sal del laberinto estilo Backrooms.</td><td>Resistencia máxima permanente</td></tr>
+    <tr><td><strong>El búnker presidencial</strong> (Project Rumba)</td><td>Empieza con Jose Bermudez en el memorial Friends of Freedom</td><td>Una cadena de pistas con varios códigos de teclado.</td><td>Según la mayoría de guías: la pistola de Russo, el rifle Cold War 556, un tanque y una mejora de foco</td></tr>
+  </tbody>
+</table></div>
+<p>La búsqueda del <strong>Skunk Ape</strong> con Kirk también entra en esta lista, pero es una cadena de misiones: la tienes en la guía de <a href="misiones-secundarias-gta-6.html">desconocidos y misiones secundarias</a>, igual que The Final Flush y los turistas desaparecidos de Port Gellhorn.</p>
+{AD}
+
+<h2>Misterios sin premio</h2>
+<p>No dan nada, pero son de lo mejor que tiene el mapa para explorar.</p>
+<ul>
+  <li><strong>El monumento de Manifest Canyon.</strong> El Monument of Leonidan Supremacy hace vibrar el mando y suena algo parecido al código Morse. Los jugadores todavía no lo han resuelto del todo.</li>
+  <li><strong>La Llorona.</strong> En una carretera de Lummox County, al norte de Killtelligence Provisions, entre la 1:00 y las 4:00, si conduces solo.</li>
+  <li><strong>El hombre inmortal.</strong> Un tipo en lo alto de una torre al que las balas no le hacen nada. Solo cae a puñetazos o por un borde, y lleva unos $2,000. Hay guías que dudan de si es un secreto o un fallo.</li>
+  <li><strong>El Kraken.</strong> Bajo el agua frente a Gloriana Key. Necesitas equipo de buceo.</li>
+  <li><strong>Christine.</strong> Un Albany Driveshaft Devanity rojo, inspirado en el auto de la novela de Stephen King, guardado en el garaje de una granja de North Leonard County. Matrícula P05 ESD.</li>
+  <li><strong>El árbol Old Goliath.</strong> En Ambrosia. Si vas con Jason y Lucia y tallas "J+L" con un cuchillo, sube su relación.</li>
+  <li><strong>El huevo de la torre de radio.</strong> Tras unos 6 o 7 minutos de subida hay un nido. Tirar el huevo lanza una escena.</li>
+</ul>
+
+<h2>Guiños a otros juegos de Rockstar</h2>
+<ul>
+  <li><strong>Vice City:</strong> el trofeo In The Beginning, una pegatina de Love Fist y la papelera del hipopótamo morado.</li>
+  <li><strong>Red Dead Redemption:</strong> una novela de Red Dead en Jacob's Tavern y un sombrero como el de Arthur Morgan en las tiendas.</li>
+  <li><strong>GTA V:</strong> vuelve Fabien LaRouche y hay charlas sobre los jetpacks del Mount Chiliad. Lo del barco de Michael lo dan algunas guías, pero otras no lo confirman.</li>
+  <li><strong>Lethal by Design:</strong> unas memorias en la casa de Jason. Solo se ven en el Capítulo 1, así que si te interesa, búscalas pronto.</li>
+</ul>
+
+<h2>Guiños a películas y series</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Guiño</th><th>Dónde</th><th>Qué hay</th></tr></thead>
+  <tbody>
+    <tr><td>Scarface</td><td>Apartamento 3C, Ocean Beach</td><td>La habitación de la motosierra y el subfusil Little Friend W-10</td></tr>
+    <tr><td>Dexter</td><td>Washington Island</td><td>El apartamento de Dexter Morgan y un barco parecido al suyo en el embarcadero</td></tr>
+    <tr><td>The Fast and the Furious</td><td>Vespucci Island</td><td>El Eclipse de Paul Walker, que puedes registrar por $6,750</td></tr>
+    <tr><td>Cool Dog</td><td>Una isla en mar abierto frente a Gambit Bay</td><td>Una cartera con unos $1,200 y unas gafas de sol</td></tr>
+    <tr><td>Cómics y bromas</td><td>Por todo el mapa</td><td>El cómic RX-Men y la matrícula ASS MAN</td></tr>
+  </tbody>
+</table></div>
+{AD}
+
+<h2>Consejos para cazar secretos</h2>
+<ul>
+  <li><strong>Mira la hora.</strong> Muchos solo aparecen de noche. Dormir en una <a href="casas-seguras-garajes-gta-6.html">casa segura</a> es la forma rápida de cambiar la hora.</li>
+  <li><strong>Apunta los códigos de tu partida.</strong> Algunos, como el del laboratorio del alien, pueden ser distintos a los de las guías.</li>
+  <li><strong>Lleva buceo, linterna y un cuchillo.</strong> Varios secretos están bajo el agua, en sitios oscuros o necesitan cortar algo.</li>
+  <li><strong>Usa WAiNK.</strong> La app del <a href="telefono-apps-gta-6.html">teléfono</a> sirve para escanear carteles que abren algunos misterios.</li>
+  <li><strong>Guarda antes.</strong> El cangrejo, el infierno y el búnker terminan en peleas difíciles.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Hay ovnis en GTA 6?</dt><dd>Sí. Cerca del Starlet Motel, en Port Gellhorn, de noche y desde el Capítulo 2 según la mayoría de guías, puedes acabar abducido. Da el trofeo The Truth Is Out There y abre el rescate del alien.</dd>
+  <dt>¿Cómo se consigue el Crabshack VF5?</dt><dd>Es el premio del cangrejo gigante de Pelican Valley: contraseña CLEAVES, caja fuerte 0072 y código 0212 para el cobertizo de botes.</dd>
+  <dt>¿Qué secretos dan mejoras permanentes?</dt><dd>Según las guías, el rescate del alien (salud, resistencia y foco), los Círculos del Infierno (salud), The Final Flush y el contenedor de setas de Lake Tallaloko (resistencia) y el búnker presidencial (foco).</dd>
+  <dt>¿Está Tommy Vercetti en GTA 6?</dt><dd>No como personaje. Lo que hay es un portal al Vice City de 2002 que empieza en Key Lento y da su camisa.</dd>
+  <dt>¿Rockstar ha confirmado estos secretos?</dt><dd>No. Todos los han encontrado jugadores y los recogen guías publicadas tras el lanzamiento.</dd>
+</dl>
+<p>¿Buscas más? Mira los <a href="coleccionables-gta-6.html">coleccionables</a>, los <a href="autos-raros-gta-6.html">autos raros</a> y la <a href="trofeos-logros-gta-6.html">lista de trofeos</a>.</p>
+{AFF}
+"""
+
 pages = {
+    "secretos-easter-eggs-gta-6.html": (secretos, "Secretos y easter eggs de GTA 6: ovnis, cangrejo gigante y más | Leonida Global 305", "Los secretos de GTA 6: abducción ovni, rescate del alien, cangrejo gigante y Crabshack VF5, portal a Vice City 2002, La Llorona y guiños a Scarface, Dexter y Red Dead.", True),
     "misiones-secundarias-gta-6.html": (secundarias, "Misiones secundarias de GTA 6: desconocidos y Strangers & Freaks | Leonida Global 305", "Todos los desconocidos de GTA 6: Kirk, Kyle, Yago, Pilot Pete y más. En qué capítulo aparecen, con qué personaje se juegan y cuáles cuentan para el trofeo Strangers & Freaks.", True),
     "ropa-tatuajes-gimnasio-gta-6.html": (ropa, "Ropa, tatuajes y gimnasio en GTA 6: todas las tiendas | Leonida Global 305", "Dónde comprar ropa y tatuajes en GTA 6: las 67 tiendas, los 11 estudios de tatuaje, las tiendas exclusivas de la Ultimate y cómo funciona el gimnasio.", True),
     "telefono-apps-gta-6.html": (telefono, "Teléfono de GTA 6: todas las apps y cómo se desbloquean | Leonida Global 305", "Todas las apps del teléfono de GTA 6: BuckMe, RydeMe, WAiNK, Scooter Bros, Vice City Real Estate y más. Para qué sirve cada una y cuándo se desbloquea.", True),
@@ -2984,6 +3066,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "secretos-easter-eggs-gta-6.html": ["Red Bull", "Fextralife", "GTA Scoop", "GTASide", "PlayStation LifeStyle", "Dread Central"],
     "misiones-secundarias-gta-6.html": ["FinalBoss", "KeenGamer", "GameLeap", "Checkpoint Magazine", "HeistAtlas", "Gamertag Mythras"],
     "ropa-tatuajes-gimnasio-gta-6.html": ["PowerPyx", "KeenGamer", "Dexerto", "The Tab", "Insider Gaming", "Shacknews", "All Things How", "Timesaver"],
     "telefono-apps-gta-6.html": ["Beebom", "BoostBase", "WikiGTAVI"],
