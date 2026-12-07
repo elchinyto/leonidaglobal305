@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 6 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 7 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -371,10 +371,10 @@ index = f"""
   <li><a href="fecha-precio-ediciones.html"><span class="mile">Lanzamiento</span><h3>Fecha, precio y ediciones</h3><p>Cuánto cuesta, qué trae cada edición y cuándo se puede precargar.</p></a></li>
   <li><a href="hora-de-salida-gta-6.html"><span class="mile">Nuevo</span><h3>Hora de salida por país</h3><p>A qué hora se desbloquea GTA 6 en tu país según la PlayStation Store.</p></a></li>
   <li><a href="mapa-leonida.html"><span class="mile">Mapa</span><h3>Mapa de Leonida</h3><p>Las seis regiones confirmadas y su versión real en Florida.</p></a></li>
-  <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE, Bloomberg y The Washington Post, como sus 33,000 NPC únicos.</p></a></li>
+  <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE, Bloomberg y The Washington Post, como sus 33,000 NPC únicos, y la donación de sus archivos a la Biblioteca Nacional de Francia.</p></a></li>
   <li><a href="trailers-gta-6.html"><span class="mile">Videos</span><h3>Todos los tráilers</h3><p>Los tres tráilers oficiales y el Extended Look.</p></a></li>
   <li><a href="revistas-gta-6.html"><span class="mile">Revistas</span><h3>Las revistas de GTA 6</h3><p>Edge, Game Informer, Dazed, TROISCOULEURS y LOVE: qué trae cada una y cómo conseguirlas.</p></a></li>
-  <li><a href="musica-radios-gta-6.html"><span class="mile">Nuevo</span><h3>Radios y GTA VI: The Album</h3><p>Las emisoras con Bad Bunny, Lana Del Rey y Morgan Wallen, la lista oficial de The Album con sus 57 canciones de la Deluxe y el Original Score de Justice.</p></a></li>
+  <li><a href="musica-radios-gta-6.html"><span class="mile">Nuevo</span><h3>Radios y GTA VI: The Album</h3><p>Las emisoras con Bad Bunny, Lana Del Rey y Morgan Wallen, la lista oficial de The Album con sus 57 canciones de la Deluxe, el Original Score de Justice y Vice City Dreamin', el disco de CircoLoco para marzo de 2027.</p></a></li>
   <li><a href="mapa-miami-real.html"><span class="mile">Miami real</span><h3>Vice City en el Miami real</h3><p>Mapa interactivo con los lugares reales del juego y el marketing de GTA 6 en la ciudad.</p></a></li>
   <li><a href="leaks-cyberleek.html"><span class="mile">Leaks</span><h3>Los leaks de CyberLeek</h3><p>Qué filtraron, qué ya confirmó Rockstar y cómo terminó.</p></a></li>
   <li><a href="equipo-gta-6.html"><span class="mile">Equipo</span><h3>Equipo para GTA 6</h3><p>Teles, monitores y SSD económicos y de gama alta.</p></a></li>
@@ -820,6 +820,15 @@ conf = f"""
 </ul>
 <p>Si quieres recorrer esos interiores, empieza por la <a href="mapa-leonida.html">guía del mapa de Leonida</a>.</p>
 
+<h2>GTA VI entra en la Biblioteca Nacional de Francia (3 de diciembre)</h2>
+<p>Rockstar donó a la Biblioteca Nacional de Francia (BnF) una colección de archivos de desarrollo de GTA VI que nunca se habían publicado. La entrega fue el jueves 3 de diciembre en la sede François-Mitterrand de París.</p>
+<ul>
+  <li><strong>Qué hay:</strong> un disco duro con bocetos, versiones de trabajo del juego, documentos de la historia, diseños de personajes y material de cómo se creó el mundo de Leonida.</li>
+  <li><strong>Quién lo puede ver:</strong> solo investigadores con autorización, y a partir de principios de 2027. No es una exposición abierta al público.</li>
+  <li>Xavier de Rosnay, de <strong>Justice</strong>, estuvo en el acto para depositar también la música del juego. Su <a href="musica-radios-gta-6.html">Original Score</a> sale el 11 de diciembre.</li>
+  <li>Según la propia BnF, es la primera vez que un estudio como Rockstar le entrega a la vez el juego y el rastro de cómo se diseñó. La biblioteca guarda videojuegos desde 1992 por la ley francesa de depósito legal.</li>
+</ul>
+
 <h2>Reportado por creadores (sin confirmación oficial)</h2>
 <p>Rockstar invitó a TGG, elrubius, Davy Jones y Mike ShowSha a ver gameplay en Edimburgo sin jugarlo. Estos detalles salen de lo que contaron ellos:</p>
 <ul>
@@ -1236,6 +1245,15 @@ musica = f"""
 </div>
 <p class="credito-img">Imágenes: Rockstar Games.</p>
 
+<h2>Vice City Dreamin', el álbum de CircoLoco Records Radio (marzo de 2027)</h2>
+<p>El 4 de diciembre Rockstar anunció un tercer disco ligado al juego: <strong>Vice City Dreamin'</strong>, de CircoLoco Records, el sello de música electrónica que Rockstar comparte con las fiestas CircoLoco desde 2021.</p>
+<ul>
+  <li>Reúne <strong>todas las canciones de CircoLoco Records Radio</strong>, la emisora de música house y electrónica del juego.</li>
+  <li><strong>Sale en marzo de 2027</strong>, sin día concreto todavía, y ya se puede reservar en las plataformas de streaming.</li>
+  <li>Trae temas de DJ y productores como <strong>Skream, Prospa, ANOTR, Jimi Jules, PAWSA y Jamback</strong>. Rockstar no ha publicado la lista completa de canciones.</li>
+  <li>Prospa y Skream ya tocaron juntos en GTA VI: The Festival de Miami.</li>
+</ul>
+
 <h2>GTA VI: The Festival (21 de noviembre, Miami)</h2>
 <p>Rockstar Games y PlayStation organizaron un festival de música en vivo para celebrar el lanzamiento, dos días después de la salida del juego. Fue un evento real, no dentro del juego, y ya se celebró.</p>
 <ul>
@@ -1257,6 +1275,7 @@ musica = f"""
   <dt>¿Quién hace la música original de GTA 6?</dt><dd>El dúo electrónico Justice compuso la banda sonora original. Rockstar lo dio a conocer con el tráiler de lanzamiento.</dd>
   <dt>¿Cuándo sale el Original Score de GTA 6?</dt><dd>El 11 de diciembre de 2026, en streaming, CD y vinilo. El tema "Pusher", con Gesaffelstein, ya se puede escuchar.</dd>
   <dt>¿Qué diferencia hay entre The Album y el Original Score?</dt><dd>The Album trae 34 canciones de artistas como Travis Scott o Rauw Alejandro (57 con la Deluxe Edition) y ya está en streaming. El Original Score es la música instrumental del juego hecha por Justice y sale el 11 de diciembre.</dd>
+  <dt>¿Qué es Vice City Dreamin'?</dt><dd>Un álbum de CircoLoco Records con todas las canciones de la emisora CircoLoco Records Radio del juego. Sale en marzo de 2027.</dd>
 </dl>
 {AFF}"""
 
@@ -3087,10 +3106,10 @@ CREDITOS = {
     "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
-    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo"],
+    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer"],
     "leaks-cyberleek.html": ["Dexerto", "iGeeksBlog", "Tech Insider", "BBC"],
     "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC"],
-    "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag"],
+    "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag", "3DMGame", "Vandal", "Euronews"],
     "trailers-gta-6.html": ["Rockstar Games", "Insider Gaming", "Pure Xbox", "VICE", "Wikipedia", "VideoGamer"],
     "hora-de-salida-gta-6.html": ["HappyGamer", "Beebom", "LibertyCity", "PlayStation Store", "GTA BOOM", "Inven Global", "MP1st", "All Things How", "Kotaku", "Insider Gaming", "Xbox Wire", "YouTube", "Notebookcheck", "Streams Charts", "VICE", "tbreak", "VGTimes", "SourceVI", "Game Rant"],
     "revistas-gta-6.html": ["Edge", "GamesRadar+", "Game Informer", "Dazed", "TROISCOULEURS", "mk2", "LOVE", "GTA Intel", "Beebom", "GTAVice.net"],
