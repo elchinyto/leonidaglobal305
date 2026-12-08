@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 7 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 8 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -355,7 +355,7 @@ index = f"""
   <li><a href="ropa-tatuajes-gimnasio-gta-6.html"><span class="mile">Nuevo</span><h3>Ropa, tatuajes y gimnasio en GTA 6</h3><p>Las 67 tiendas de ropa, los 11 estudios de tatuaje, las tiendas de la Ultimate y cómo engordar o ponerte fuerte.</p></a></li>
   <li><a href="telefono-apps-gta-6.html"><span class="mile">Nuevo</span><h3>El teléfono de GTA 6</h3><p>Todas las apps, cuándo se desbloquea cada una y para qué sirven BuckMe, RydeMe, WAiNK y Scooter Bros.</p></a></li>
   <li><a href="pesca-caza-gta-6.html"><span class="mile">Nuevo</span><h3>Pesca y caza en GTA 6</h3><p>La caña gratis, controles, el reto de Cal y dónde están los animales únicos de Bret.</p></a></li>
-  <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 30 de noviembre: misiones atascadas, clima, cierres y los FPS de Xbox.</p></a></li>
+  <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 8 de diciembre: Fully Catered, Power Play, The Cartel Heist y el autoguardado.</p></a></li>
   <li><a href="policia-estrellas-gta-6.html"><span class="mile">Nuevo</span><h3>Cómo perder a la policía en GTA 6</h3><p>Qué significa cada estrella, los iconos de heat y cómo escapar sin perder tu dinero.</p></a></li>
   <li><a href="autos-raros-gta-6.html"><span class="mile">Nuevo</span><h3>Autos raros de GTA 6</h3><p>Dónde están el Infernus, el Hellfire, el Toros dorado y los autos de Randy, a qué hora salen y cómo quedártelos.</p></a></li>
   <li><a href="misiones-gta-6.html"><span class="mile">Nuevo</span><h3>Misiones de GTA 6</h3><p>Las 91 misiones de los 5 capítulos en orden, cuáles son de Jason o Lucia y las secundarias que se pierden.</p></a></li>
@@ -1343,6 +1343,7 @@ hora = f"""
   <li><strong>Primer parche (reportado):</strong> desde el 13 de noviembre se está descargando la <strong>actualización 1.002.000</strong>, de alrededor de 1 GB en PS5 según usuarios que siguen las descargas. Llega por tandas, así que puede que aún no te salga. Rockstar no publicó notas del parche ni explicó qué cambia. Deja la consola encendida o en reposo con internet para tenerla lista antes del 19.</li>
   <li><strong>Primera actualización tras el lanzamiento:</strong> el 23 de noviembre empezó a llegar la <strong>1.002.002</strong>, de unos 604 MB en PS5 y 1.6 GB en Xbox. Es la tercera desde el 13 de noviembre (la 1.002.001 salió el 16) y la primera con notas, publicadas en la web de soporte de Rockstar. Arregla: varios cierres del juego, el clima que se quedaba sin cambiar durante mucho tiempo, el <strong>autoguardado que no funcionaba bien</strong>, llamadas que no saltaban (incluidas las que hacen avanzar la historia o abren misiones), no poder perder el nivel de búsqueda, la barra de peso muerto del gimnasio y que tu pareja no te pasara las bolsas para venderlas al perista. Si se te atascó la historia porque no llegaba una llamada, actualiza y prueba de nuevo.</li>
   <li><strong>Actualización del 30 de noviembre:</strong> llegó la <strong>1.003.000</strong>, con arreglos para misiones que no aparecían en todos los capítulos, el clima, cierres, pantallas negras y la tasa de fotogramas de Xbox al volver del reposo. <a href="actualizaciones-gta-6.html">Notas completas de cada parche</a></li>
+  <li><strong>Actualización del 8 de diciembre:</strong> llegó la <strong>1.003.001</strong> (1.0.3.1 en Xbox), que arregla las misiones Fully Catered, Power Play y The Cartel Heist, mejora el autoguardado y corrige fallos con el nivel de búsqueda.</li>
 </ul>
 
 <h2>Directo de 24 horas en YouTube</h2>
@@ -2514,7 +2515,7 @@ actualizaciones = f"""
 <span class="mile">Guía</span>
 <h1>Actualizaciones de GTA 6: notas de cada parche</h1>
 {UPD}
-<p class="lede">Rockstar ya lleva cuatro actualizaciones de GTA VI en PS5 y Xbox Series X|S: dos durante la precarga y dos después del lanzamiento. La más grande llegó el <strong>30 de noviembre</strong> y arregla misiones que no aparecían en todos los capítulos, el clima atascado, cierres, pantallas negras y los 60 FPS de Xbox al volver del modo reposo. Aquí tienes qué cambia en cada una.</p>
+<p class="lede">Rockstar ya lleva cinco actualizaciones de GTA VI en PS5 y Xbox Series X|S: dos durante la precarga y tres después del lanzamiento. La última llegó el <strong>8 de diciembre</strong> y arregla tres misiones que podían dejarte atascado (Fully Catered, Power Play y The Cartel Heist), mejora el autoguardado y corrige el nivel de búsqueda. La más grande sigue siendo la del <strong>30 de noviembre</strong>. Aquí tienes qué cambia en cada una.</p>
 <div class="note"><strong>Ojo:</strong> las listas de arreglos son las de las notas que Rockstar publica en su web de soporte. Los números de versión que ves en la consola y los tamaños de descarga los reportan usuarios que siguen las descargas, no Rockstar, y pueden variar.</div>
 
 <h2>Todas las actualizaciones</h2>
@@ -2524,11 +2525,33 @@ actualizaciones = f"""
     <tr><td>1.002.000</td><td>13 de noviembre</td><td>~1 GB en PS5, ~2.2 GB en Xbox</td><td>No (era la precarga)</td></tr>
     <tr><td>1.002.001</td><td>16 de noviembre</td><td>~600 MB en PS5, ~1.6 GB en Xbox</td><td>No (era la precarga)</td></tr>
     <tr><td>1.002.002</td><td>23 de noviembre</td><td>~604 MB en PS5, ~1.6 GB en Xbox</td><td>Sí</td></tr>
-    <tr><td>1.003.000</td><td>30 de noviembre</td><td>Sin dato fiable</td><td>Sí (Title Update 930.087.001)</td></tr>
+    <tr><td>1.003.000</td><td>30 de noviembre</td><td>~1.2 GB en PS5, ~2.3 GB en Xbox</td><td>Sí (Title Update 930.087.001)</td></tr>
+    <tr><td>1.003.001 (1.0.3.1 en Xbox)</td><td>8 de diciembre</td><td>~612 MB en PS5, ~1.8 GB en Xbox</td><td>Sí</td></tr>
   </tbody>
 </table></div>
 <p>En PS5 las actualizaciones llegan por tandas durante varias horas, así que puede que tarde un rato en salirte. Si no aparece, en la biblioteca pulsa Opciones sobre el juego y elige "Buscar actualizaciones".</p>
 {AD}
+
+<h2>Actualización del 8 de diciembre (1.003.001)</h2>
+<p>Es más pequeña que la anterior y se centra en tres misiones de la historia que podían bloquear el progreso. En PS5 sale como versión 1.003.001 y en Xbox Series X|S como 1.0.3.1. Esto es lo que arregla según las notas de Rockstar:</p>
+<h3>Misiones</h3>
+<ul>
+  <li><strong>Fully Catered:</strong> la misión podía salir dos veces en la lista y cerrar el juego al completarla. Con este parche ya no hace falta el truco de reiniciar el juego que proponía la actualización anterior.</li>
+  <li><strong>Power Play:</strong> no se podían fotografiar los objetos que pide la misión ni girar la pizarra, así que te quedabas atascado.</li>
+  <li><strong>The Cartel Heist:</strong> las bolsas con explosivos podían desaparecer de la furgoneta si morías durante la misión.</li>
+</ul>
+<h3>General</h3>
+<ul>
+  <li>Mejoras en el <strong>autoguardado</strong>, que a veces no funcionaba como debía. Rockstar habla de "mejorar", no de arreglo total, así que sigue siendo buena idea guardar a mano en una casa segura.</li>
+  <li>El <strong>nivel de búsqueda</strong> que no se aplicaba bien.</li>
+  <li>Personajes que se veían fusionados o invisibles.</li>
+  <li>Quedarte atrapado dentro del taller Joey's Mod Shop.</li>
+  <li>Atravesar el mapa al usar el teléfono.</li>
+  <li>Un fallo gráfico con el efecto de calima por calor.</li>
+  <li>Objetos que aparecían de golpe al cambiar el nivel de detalle.</li>
+  <li>Enlaces incorrectos en las casillas de la tienda.</li>
+  <li>Errores de texto en los distintos idiomas del juego.</li>
+</ul>
 
 <h2>Actualización del 30 de noviembre (1.003.000)</h2>
 <p>Es la segunda con notas y la más larga hasta ahora. Rockstar la llama Title Update 930.087.001 en su web de soporte; en PS5 los jugadores la ven como versión 1.003.000. Esto es lo que arregla:</p>
@@ -2590,7 +2613,8 @@ actualizaciones = f"""
 
 <h2>Preguntas frecuentes</h2>
 <dl class="faq">
-  <dt>¿Cuál es la última actualización de GTA 6?</dt><dd>La del 30 de noviembre de 2026, versión 1.003.000 en PS5 (Title Update 930.087.001 según Rockstar), para PS5 y Xbox Series X|S.</dd>
+  <dt>¿Cuál es la última actualización de GTA 6?</dt><dd>La del 8 de diciembre de 2026, versión 1.003.001 en PS5 y 1.0.3.1 en Xbox Series X|S. Arregla Fully Catered, Power Play y The Cartel Heist.</dd>
+  <dt>¿Cómo arreglo Fully Catered si se me cierra el juego?</dt><dd>Instala la actualización del 8 de diciembre (1.003.001). Arregla que la misión saliera dos veces y que el juego se cerrara al terminarla.</dd>
   <dt>¿Arregla los 60 FPS de Xbox?</dt><dd>Arregla la tasa de fotogramas incorrecta que aparecía en Xbox Series X|S al volver al juego después del modo reposo.</dd>
   <dt>¿Por qué no me sale la actualización?</dt><dd>En PS5 llega por tandas durante varias horas. Busca actualizaciones a mano desde las opciones del juego o espera un poco.</dd>
   <dt>¿Hay versión de PC?</dt><dd>No. Rockstar no anunció versión de PC; las actualizaciones son solo para PS5 y Xbox Series X|S.</dd>
@@ -3057,7 +3081,7 @@ pages = {
     "ropa-tatuajes-gimnasio-gta-6.html": (ropa, "Ropa, tatuajes y gimnasio en GTA 6: todas las tiendas | Leonida Global 305", "Dónde comprar ropa y tatuajes en GTA 6: las 67 tiendas, los 11 estudios de tatuaje, las tiendas exclusivas de la Ultimate y cómo funciona el gimnasio.", True),
     "telefono-apps-gta-6.html": (telefono, "Teléfono de GTA 6: todas las apps y cómo se desbloquean | Leonida Global 305", "Todas las apps del teléfono de GTA 6: BuckMe, RydeMe, WAiNK, Scooter Bros, Vice City Real Estate y más. Para qué sirve cada una y cuándo se desbloquea.", True),
     "pesca-caza-gta-6.html": (pesca, "Pesca y caza en GTA 6: reto de Cal y animales únicos | Leonida Global 305", "Cómo pescar en GTA 6: caña gratis, controles, cebos y el reto de Cal. Y dónde están los nueve animales únicos de Bret y cuánto pagan.", True),
-    "actualizaciones-gta-6.html": (actualizaciones, "Actualizaciones de GTA 6: notas del parche 1.003.000 | Leonida Global 305", "Todas las actualizaciones de GTA 6 y sus notas: el parche del 30 de noviembre arregla misiones atascadas, el clima, cierres y los FPS de Xbox.", True),
+    "actualizaciones-gta-6.html": (actualizaciones, "Actualizaciones de GTA 6: notas del parche 1.003.001 | Leonida Global 305", "Todas las actualizaciones de GTA 6 y sus notas: el parche del 8 de diciembre arregla Fully Catered, Power Play, The Cartel Heist y el autoguardado.", True),
     "policia-estrellas-gta-6.html": (policia, "Cómo perder a la policía en GTA 6: estrellas y heat | Leonida Global 305", "Cómo funcionan las seis estrellas de GTA 6, qué son los iconos de heat y cómo perder a la policía: ropa, máscaras, Pay 'n' Spray, separarse y qué pierdes si te arrestan.", True),
     "autos-raros-gta-6.html": (autos, "Autos raros de GTA 6: ubicaciones, horas y lista de Randy | Leonida Global 305", "Dónde encontrar los autos raros de GTA 6: Infernus, Gauntlet Hellfire, Toros, el auto dorado y la lista de Randy, a qué hora salen y cómo registrarlos.", True),
     "misiones-gta-6.html": (misiones, "Misiones de GTA 6: lista completa de los 5 capítulos | Leonida Global 305", "Las 91 misiones de la historia de GTA 6 en orden, capítulo a capítulo: cuáles son de Jason o Lucia, puntos sin retorno y secundarias que se pierden.", True),
@@ -3090,7 +3114,7 @@ CREDITOS = {
     "ropa-tatuajes-gimnasio-gta-6.html": ["PowerPyx", "KeenGamer", "Dexerto", "The Tab", "Insider Gaming", "Shacknews", "All Things How", "Timesaver"],
     "telefono-apps-gta-6.html": ["Beebom", "BoostBase", "WikiGTAVI"],
     "pesca-caza-gta-6.html": ["GTABase", "KeenGamer", "GameBoost", "VGC", "PowerPyx", "GTA Culture"],
-    "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
+    "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "Pure Xbox", "Insider Gaming", "GTA VI News", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
     "policia-estrellas-gta-6.html": ["GTABase", "KeenGamer", "Red Bull", "Dexerto", "Beebom", "Mobalytics"],
     "autos-raros-gta-6.html": ["Macetes GTA 6", "GTABay", "Leonida Players", "Prodigy Gamers", "GTA Culture", "Gameta", "PowerPyx", "GTA BOOM"],
     "misiones-gta-6.html": ["PC Gamer", "Game Rant", "KeenGamer", "PowerPyx", "Beebom"],
