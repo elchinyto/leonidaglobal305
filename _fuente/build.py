@@ -164,7 +164,7 @@ body{top:0!important}
 .disclosure{font-size:.85rem;color:var(--muted)}
 """
 
-NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"), ("misiones-secundarias-gta-6.html", "Desconocidos"), ("secretos-easter-eggs-gta-6.html", "Secretos"),
+NAV = [("index.html", "Inicio"), ("fecha-precio-ediciones.html", "Fecha y precio"), ("hora-de-salida-gta-6.html", "Hora de salida"), ("notas-resenas-gta-6.html", "Reseñas"), ("guia-principiantes-gta-6.html", "Para empezar"), ("misiones-gta-6.html", "Misiones"), ("trofeos-logros-gta-6.html", "Trofeos"), ("trucos-gta-6.html", "Trucos"), ("robos-atracos-gta-6.html", "Robos"), ("dinero-rapido-gta-6.html", "Dinero"), ("coleccionables-gta-6.html", "Coleccionables"), ("armas-gta-6.html", "Armas"), ("casas-seguras-garajes-gta-6.html", "Garajes"), ("autos-raros-gta-6.html", "Autos"), ("policia-estrellas-gta-6.html", "Policía"), ("actualizaciones-gta-6.html", "Parches"), ("pesca-caza-gta-6.html", "Pesca y caza"), ("telefono-apps-gta-6.html", "Teléfono"), ("ropa-tatuajes-gimnasio-gta-6.html", "Ropa y tatuajes"), ("misiones-secundarias-gta-6.html", "Desconocidos"), ("secretos-easter-eggs-gta-6.html", "Secretos"), ("codigos-cajas-fuertes-gta-6.html", "Cajas fuertes"),
        ("mapa-leonida.html", "Mapa"), ("personajes.html", "Personajes"), ("todo-lo-confirmado.html", "Lo confirmado"), ("leaks-cyberleek.html", "Leaks"), ("mapa-miami-real.html", "Miami real"), ("trailers-gta-6.html", "Tráilers"), ("revistas-gta-6.html", "Revistas"), ("musica-radios-gta-6.html", "Música"), ("equipo-gta-6.html", "Equipo")]
 
 # Datos estructurados para Google (JSON-LD)
@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 8 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 9 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -350,6 +350,7 @@ index = f"""
 {YT_JS}
 <h2>Guías disponibles</h2>
 <ul class="guides">
+  <li><a href="codigos-cajas-fuertes-gta-6.html"><span class="mile">Nuevo</span><h3>Códigos de cajas fuertes de GTA 6</h3><p>Los códigos fijos de escondites de bandas, misiones, Yasmani y secretos, y cómo abrir las cajas que cambian en cada robo.</p></a></li>
   <li><a href="secretos-easter-eggs-gta-6.html"><span class="mile">Nuevo</span><h3>Secretos y easter eggs de GTA 6</h3><p>El ovni, el alien, el cangrejo gigante, el portal a Vice City 2002 y los guiños a Scarface y Dexter. Qué dan y dónde están.</p></a></li>
   <li><a href="misiones-secundarias-gta-6.html"><span class="mile">Nuevo</span><h3>Desconocidos y misiones secundarias</h3><p>Kirk, Kyle, Yago, Pilot Pete y el resto: dónde empieza cada uno y cuáles cuentan para el trofeo Strangers &amp; Freaks.</p></a></li>
   <li><a href="ropa-tatuajes-gimnasio-gta-6.html"><span class="mile">Nuevo</span><h3>Ropa, tatuajes y gimnasio en GTA 6</h3><p>Las 67 tiendas de ropa, los 11 estudios de tatuaje, las tiendas de la Ultimate y cómo engordar o ponerte fuerte.</p></a></li>
@@ -1885,7 +1886,7 @@ robos = f"""
 
 <h2>Cajas fuertes, botín y dónde venderlo</h2>
 <ul>
-  <li><strong>No te fíes de las listas de códigos.</strong> En la mayoría de tiendas y bancos la combinación de la caja fuerte cambia en cada partida, así que una lista de internet no te sirve. Si no tienes el código, puedes forzarla, pero parte del botín sale dañado.</li>
+  <li><strong>No te fíes de las listas de códigos.</strong> En la mayoría de tiendas y bancos la combinación de la caja fuerte cambia en cada partida, así que una lista de internet no te sirve. Si no tienes el código, puedes forzarla, pero parte del botín sale dañado. Las cajas con código fijo (escondites de bandas, misiones y secretos) están en la lista de <a href="codigos-cajas-fuertes-gta-6.html">códigos de cajas fuertes</a>.</li>
   <li><strong>Snap Gun:</strong> se consigue en el Capítulo 3 y abre cerraduras sin que salte la alarma, así que puedes entrar por la puerta de atrás.</li>
   <li><strong>Billetes marcados:</strong> el dinero de los bancos puede traer paquetes de tinta. El <strong>Dye Pack Jammer</strong>, que se consigue en la misión "Credit Check" del Capítulo 3, sirve para no perder ese dinero.</li>
   <li><strong>El botín no es dinero todavía.</strong> Las joyas y los objetos van en una bolsa que puedes guardar en el maletero, y se convierten en efectivo al venderlos a un comprador ("fence"). Si te atrapan, puedes perder la bolsa.</li>
@@ -3075,7 +3076,111 @@ secretos = f"""
 {AFF}
 """
 
+cajas = f"""
+<span class="mile">Guía</span>
+<h1>Códigos de cajas fuertes y puertas de GTA 6: lista completa</h1>
+{UPD}
+<p class="lede">En Leonida hay decenas de cajas fuertes y puertas con teclado. Algunas tienen <strong>un código fijo, igual para todos los jugadores</strong>: las de los escondites de bandas, las de varias misiones de la historia y las de los secretos del mapa. Otras, como las de tiendas, casas de empeño y bancos que robas por tu cuenta, <strong>cambian de código en cada robo</strong>. Aquí tienes los códigos fijos que coinciden en varias guías publicadas y cómo sacar el resto.</p>
+<div class="note"><strong>Ojo:</strong> Rockstar no ha publicado ninguna lista de códigos. Todos los han encontrado los jugadores. Solo ponemos los que aparecen en al menos dos guías, y avisamos cuando una guía da un número distinto. Si en tu partida el código no funciona, busca la pista en el propio lugar (una nota, un mapa, un correo) y usa la tuya. Los nombres van en inglés, como salen en el juego.</div>
+
+<h2>Cómo funcionan las cajas fuertes</h2>
+<ul>
+  <li><strong>Códigos fijos:</strong> escondites de bandas, misiones de la historia, trabajos de Yasmani y secretos. La pista casi siempre está cerca: una nota, un mapa en la pared, un correo en un ordenador.</li>
+  <li><strong>Códigos aleatorios:</strong> tiendas, licorerías, gasolineras, casas de empeño, joyerías y bancos en mundo abierto. Cambian cada vez, así que una lista de internet no te sirve.</li>
+  <li><strong>Cómo sacar un código aleatorio:</strong> amenaza a un empleado con el arma y elige la opción de pedirle el código, o busca una nota adhesiva cerca de la caja o del teléfono.</li>
+  <li><strong>Si no tienes el código:</strong> puedes forzar la caja o volarla con una bomba lapa, pero parte del botín sale dañado. Más detalles en la guía de <a href="robos-atracos-gta-6.html">robos y atracos</a>.</li>
+</ul>
+{AD}
+
+<h2>Escondites de bandas</h2>
+<p>Son las operaciones ilegales que aparecen en el mapa. Sus cajas suelen tener dinero y el código es el mismo para todos.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Lugar</th><th>Zona y banda</th><th>Código</th><th>Dónde está la pista</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Brooks Boatworks</strong></td><td>Norte de Port Gellhorn (Kolt &amp; Associates)</td><td><strong>6823</strong></td><td>Mapa en la pared de la oficina de arriba, en el edificio del lado este. Ese mapa da también los códigos de Kingpin y La Cascara.</td></tr>
+    <tr><td><strong>Kingpin Bowling</strong></td><td>Sur de Port Gellhorn (Kolt &amp; Associates)</td><td><strong>0300</strong></td><td>El mapa de Brooks Boatworks. La caja está en la oficina del noreste. Una guía publica 0330, pero las demás coinciden en 0300.</td></tr>
+    <tr><td><strong>La Cascara Motel</strong></td><td>Oeste de Port Gellhorn (Kolt &amp; Associates)</td><td><strong>6969</strong></td><td>El mapa de Brooks Boatworks. La caja está en la habitación con reja del último piso.</td></tr>
+    <tr><td><strong>Sunrise RV Park</strong></td><td>Cottonmouth Lake, Grassrivers (Kingfishers)</td><td><strong>6769</strong></td><td>Una nota en la caseta del campamento. La caja está en el almacén del muelle.</td></tr>
+    <tr><td><strong>Nova Auto Junkyard</strong></td><td>Hamlet (M7)</td><td><strong>7777</strong></td><td>Escrito en la pared frente a la caja.</td></tr>
+    <tr><td><strong>Farm Fix</strong> (laboratorio de metanfetamina)</td><td>Cerca de Belville (Final Chapter)</td><td><strong>2121</strong></td><td>Una libreta abajo. La caja está en la oficina de arriba.</td></tr>
+    <tr><td><strong>The Thirsty Wolf</strong> (bar de moteros)</td><td>Al este de Ambrosia (Final Chapter)</td><td><strong>1982</strong></td><td>La bandera negra de la banda junto a la salida trasera.</td></tr>
+    <tr><td><strong>Janjak's Garage</strong></td><td>La Perle (San4San)</td><td><strong>4444</strong></td><td>Nota adhesiva en la nevera de la oficina. La caja está en el cuarto de al lado.</td></tr>
+    <tr><td><strong>Illegal Sneaker Trade</strong></td><td>La Perle, enfrente de Drip Drops (San4San)</td><td><strong>4124</strong></td><td>Una nota en la tienda. La caja está en el apartamento de arriba, al otro lado del callejón.</td></tr>
+    <tr><td><strong>Casa Guardia</strong></td><td>Little Cuba (Guardia Brothers)</td><td><strong>1965</strong></td><td>Una nota con los tres códigos de los Guardia.</td></tr>
+    <tr><td><strong>Saber Shipping Facility</strong></td><td>Vice City (Guardia Brothers)</td><td><strong>1122</strong></td><td>La misma nota, marcada como "Oficina".</td></tr>
+    <tr><td><strong>Saber Shipping Yard</strong></td><td>Little Cuba (Guardia Brothers)</td><td><strong>8046</strong></td><td>La misma nota, marcada como "Botas".</td></tr>
+    <tr><td><strong>Watson Bay Safehouse</strong></td><td>Watson Bay (La Polilla Negra)</td><td><strong>1819</strong></td><td>Un correo en el ordenador de la cocina. La caja está en la cocina.</td></tr>
+    <tr><td><strong>Palmer Fishing Warehouse</strong></td><td>Bobcat Key, junto a Watson Bay (La Polilla Negra)</td><td><strong>1886</strong></td><td>Un correo en el ordenador de abajo. Una guía da también 1887 como alternativa.</td></tr>
+    <tr><td><strong>Leonida Carrier Warehouse</strong></td><td>Balsero, Vice City</td><td><strong>9256</strong></td><td>La caja está en la oficina del fondo, entrando por la trampilla del techo.</td></tr>
+    <tr><td><strong>Chatfield Storage &amp; Logistics</strong></td><td>Waxman Island</td><td><strong>5800</strong></td><td>Un correo en un portátil dentro de un contenedor. Una guía avisa de que puede variar.</td></tr>
+    <tr><td><strong>Black Eagle Warehouse</strong></td><td>Balsero, Vice City</td><td><strong>031462</strong></td><td>La puerta de la oficina se abre con <strong>789987</strong>.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Códigos de misiones de la historia</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Misión</th><th>Qué abre</th><th>Código</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Lab Fees</strong> (Capítulo 1)</td><td>Puerta del cuarto trasero de Moonstone Boutique, Key Lento</td><td><strong>0420</strong></td></tr>
+    <tr><td><strong>Lab Fees</strong> (Capítulo 1)</td><td>Puerta del trastero de Brian, Key Lento</td><td><strong>7700</strong></td></tr>
+    <tr><td><strong>Afternoon Delight</strong> (Capítulo 2)</td><td>Caja fuerte de la oficina de Frankie en Delights, Port Gellhorn. Te lo da Vicki.</td><td><strong>2008</strong></td></tr>
+    <tr><td><strong>Passing the Torch</strong> (Capítulo 4)</td><td>Cuarto trasero del hangar de Pete en Sundown Private Airfield</td><td><strong>3718</strong></td></tr>
+    <tr><td>Trabajos de autos de Moses</td><td>Garaje con el Vamos del 74 (el de la lista de Randy)</td><td><strong>2727</strong></td></tr>
+    <tr><td><strong>Hit Avery Pawn</strong></td><td>Caja de la casa de empeño de Port Gellhorn</td><td>Cambia en cada partida: amenaza al empleado y pídele el código</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Trabajos de joyería de Yasmani</h2>
+<p>En los encargos de Yasmani el código viene ligado al trabajo, así que es el mismo para todos. Si robas esas mismas tiendas por tu cuenta, el código cambia.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Tienda</th><th>Objetivo</th><th>Código</th></tr></thead>
+  <tbody>
+    <tr><td>Casa de Empeño (Ocean Beach)</td><td>Collar con calavera de búfalo</td><td><strong>1680</strong></td></tr>
+    <tr><td>Richardson Jewelry &amp; Diamonds (Downtown)</td><td>Anillo de diamantes</td><td><strong>6815</strong></td></tr>
+    <tr><td>Donovan Banks &amp; Co. (Peacock Bay)</td><td>Collar de amatista</td><td><strong>0104</strong></td></tr>
+    <tr><td>Legendary Custom Jewelry (centro comercial de Ocean Beach), trabajo Mall Rats</td><td>Caja del cuarto trasero</td><td><strong>4207</strong> (una guía avisa de que puede variar)</td></tr>
+  </tbody>
+</table></div>
+<p>Cuánto se gana con estos golpes está en la guía de <a href="dinero-rapido-gta-6.html">dinero rápido</a>.</p>
+{AD}
+
+<h2>Cajas y puertas secretas del mapa</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Lugar</th><th>Zona</th><th>Código</th><th>Pista</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Tráiler de Cottonmouth Lake</strong></td><td>Sur de Grassrivers, al sur de Hamlet</td><td><strong>44017</strong></td><td>Fotos y postales en la pared del dormitorio. La caja está bajo el microondas.</td></tr>
+    <tr><td><strong>Puesto de investigación del cangrejo</strong></td><td>Pelican Valley</td><td>Caja <strong>0072</strong>, cobertizo <strong>0212</strong></td><td>Contraseña del ordenador: CLEAVES. Lleva al Crabshack VF5 (está en <a href="secretos-easter-eggs-gta-6.html">secretos</a>).</td></tr>
+    <tr><td><strong>Marbelle Hotel</strong></td><td>Hotel abandonado de Crosstown, Vice City</td><td><strong>955214</strong></td><td>Una nota vieja; las guías no se ponen de acuerdo en si está en la azotea o dentro.</td></tr>
+    <tr><td><strong>Cuarto trasero de Stormy</strong></td><td>Vice City</td><td><strong>7869</strong></td><td>Un correo que dice el código.</td></tr>
+    <tr><td><strong>Lavandería abandonada</strong></td><td>Belville</td><td><strong>62412</strong></td><td>Se entra por el techo.</td></tr>
+    <tr><td><strong>Búnker presidencial</strong></td><td>Sharktooth Island</td><td>Puerta <strong>010317</strong>, caja <strong>2975</strong></td><td>Final de la cadena de Project Rumba, que empieza con Jose Bermudez.</td></tr>
+    <tr><td><strong>Caseta de Mount Kalaga</strong></td><td>Mount Kalaga National Park</td><td><strong>69185</strong></td><td>Una guía publica 691865.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Consejos</h2>
+<ul>
+  <li><strong>Mete todos los dígitos.</strong> En códigos como 0300 o 0072 hay que poner también el cero del principio.</li>
+  <li><strong>Haz zoom en los mapas y notas.</strong> Muchas pistas son un número pequeño en un papel o en un mapa de la pared.</li>
+  <li><strong>Lee los correos.</strong> En Watson Bay, Palmer Fishing, Chatfield o Stormy el código está en un ordenador.</li>
+  <li><strong>Lleva bombas lapa.</strong> Si una caja de mundo abierto no tiene nota y nadie te da el código, es la vía rápida.</li>
+  <li><strong>Vende rápido.</strong> Las joyas no son dinero hasta que las vendes, y si te atrapan puedes perder la bolsa. Cómo perder a la policía está en la guía de <a href="policia-estrellas-gta-6.html">estrellas</a>.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<dl class="faq">
+  <dt>¿Los códigos de cajas fuertes de GTA 6 son iguales para todos?</dt><dd>Los de escondites de bandas, misiones y secretos, sí. Los de tiendas, casas de empeño, joyerías y bancos que robas por tu cuenta cambian en cada robo.</dd>
+  <dt>¿Cuál es el código de la bolera de Port Gellhorn?</dt><dd>0300, según casi todas las guías. Sale en el mapa de la pared de Brooks Boatworks.</dd>
+  <dt>¿Cuál es el código de Delights en Afternoon Delight?</dt><dd>2008. Te lo da Vicki durante la misión.</dd>
+  <dt>¿Cómo abro una caja fuerte sin código?</dt><dd>Amenaza a un empleado y pídele el código, busca una nota cerca, o fuérzala o vuélala con una bomba lapa, aunque así parte del botín sale dañado.</dd>
+  <dt>¿Hay códigos fijos para los bancos?</dt><dd>No en mundo abierto. Hay que sacarle el código a un cajero o volar la caja.</dd>
+</dl>
+<p>¿Buscas más? Mira los <a href="robos-atracos-gta-6.html">robos y atracos</a>, los <a href="secretos-easter-eggs-gta-6.html">secretos</a> y los <a href="trucos-gta-6.html">trucos</a>.</p>
+{AFF}
+"""
+
 pages = {
+    "codigos-cajas-fuertes-gta-6.html": (cajas, "Códigos de cajas fuertes de GTA 6: lista completa | Leonida Global 305", "Todos los códigos fijos de cajas fuertes y puertas de GTA 6: bolera de Port Gellhorn (0300), Brooks Boatworks, La Cascara, Delights, Yasmani y secretos. Y cómo abrir las que cambian.", True),
     "secretos-easter-eggs-gta-6.html": (secretos, "Secretos y easter eggs de GTA 6: ovnis, cangrejo gigante y más | Leonida Global 305", "Los secretos de GTA 6: abducción ovni, rescate del alien, cangrejo gigante y Crabshack VF5, portal a Vice City 2002, La Llorona y guiños a Scarface, Dexter y Red Dead.", True),
     "misiones-secundarias-gta-6.html": (secundarias, "Misiones secundarias de GTA 6: desconocidos y Strangers & Freaks | Leonida Global 305", "Todos los desconocidos de GTA 6: Kirk, Kyle, Yago, Pilot Pete y más. En qué capítulo aparecen, con qué personaje se juegan y cuáles cuentan para el trofeo Strangers & Freaks.", True),
     "ropa-tatuajes-gimnasio-gta-6.html": (ropa, "Ropa, tatuajes y gimnasio en GTA 6: todas las tiendas | Leonida Global 305", "Dónde comprar ropa y tatuajes en GTA 6: las 67 tiendas, los 11 estudios de tatuaje, las tiendas exclusivas de la Ultimate y cómo funciona el gimnasio.", True),
@@ -3109,6 +3214,7 @@ pages = {
 }
 # Medios consultados por página: se muestran como mención, sin enlace.
 CREDITOS = {
+    "codigos-cajas-fuertes-gta-6.html": ["VGC", "KeenGamer", "All Things How", "BoostBase", "VICE", "The Tab"],
     "secretos-easter-eggs-gta-6.html": ["Red Bull", "Fextralife", "GTA Scoop", "GTASide", "PlayStation LifeStyle", "Dread Central"],
     "misiones-secundarias-gta-6.html": ["FinalBoss", "KeenGamer", "GameLeap", "Checkpoint Magazine", "HeistAtlas", "Gamertag Mythras"],
     "ropa-tatuajes-gimnasio-gta-6.html": ["PowerPyx", "KeenGamer", "Dexerto", "The Tab", "Insider Gaming", "Shacknews", "All Things How", "Timesaver"],
