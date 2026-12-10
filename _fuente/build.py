@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 9 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 10 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -372,7 +372,7 @@ index = f"""
   <li><a href="fecha-precio-ediciones.html"><span class="mile">Lanzamiento</span><h3>Fecha, precio y ediciones</h3><p>Cuánto cuesta, qué trae cada edición y cuándo se puede precargar.</p></a></li>
   <li><a href="hora-de-salida-gta-6.html"><span class="mile">Nuevo</span><h3>Hora de salida por país</h3><p>A qué hora se desbloquea GTA 6 en tu país según la PlayStation Store.</p></a></li>
   <li><a href="mapa-leonida.html"><span class="mile">Mapa</span><h3>Mapa de Leonida</h3><p>Las seis regiones confirmadas y su versión real en Florida.</p></a></li>
-  <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE, Bloomberg y The Washington Post, como sus 33,000 NPC únicos, y la donación de sus archivos a la Biblioteca Nacional de Francia.</p></a></li>
+  <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE, Bloomberg y The Washington Post, como sus 33,000 NPC únicos, la donación de sus archivos a la Biblioteca Nacional de Francia y la prohibición del juego en Irak.</p></a></li>
   <li><a href="trailers-gta-6.html"><span class="mile">Videos</span><h3>Todos los tráilers</h3><p>Los tres tráilers oficiales y el Extended Look.</p></a></li>
   <li><a href="revistas-gta-6.html"><span class="mile">Revistas</span><h3>Las revistas de GTA 6</h3><p>Edge, Game Informer, Dazed, TROISCOULEURS y LOVE: qué trae cada una y cómo conseguirlas.</p></a></li>
   <li><a href="musica-radios-gta-6.html"><span class="mile">Nuevo</span><h3>Radios y GTA VI: The Album</h3><p>Las emisoras con Bad Bunny, Lana Del Rey y Morgan Wallen, la lista oficial de The Album con sus 57 canciones de la Deluxe, el Original Score de Justice y Vice City Dreamin', el disco de CircoLoco para marzo de 2027.</p></a></li>
@@ -829,6 +829,16 @@ conf = f"""
   <li>Xavier de Rosnay, de <strong>Justice</strong>, estuvo en el acto para depositar también la música del juego. Su <a href="musica-radios-gta-6.html">Original Score</a> sale el 11 de diciembre.</li>
   <li>Según la propia BnF, es la primera vez que un estudio como Rockstar le entrega a la vez el juego y el rastro de cómo se diseñó. La biblioteca guarda videojuegos desde 1992 por la ley francesa de depósito legal.</li>
 </ul>
+
+<h2>Irak prohíbe GTA VI (9 de diciembre)</h2>
+<p>La Comisión de Comunicaciones y Medios de Irak, el regulador del Gobierno, anunció el miércoles 9 de diciembre que <strong>prohíbe GTA VI en el país</strong>. Lo informó la agencia estatal INA y lo recogieron AFP, Reuters y Al Jazeera. Es una decisión del Gobierno iraquí, no de Rockstar.</p>
+<ul>
+  <li><strong>El motivo:</strong> proteger a la sociedad, "en particular a niños y menores", de contenido digital dañino. La comisión cita escenas de crímenes, agresiones y violencia, contenido sexual y desnudos, lenguaje fuerte, drogas y alcohol, y material que va "contra la moral pública".</li>
+  <li><strong>Multas:</strong> según Anadolu, citada por Al Jazeera, las tiendas que sigan vendiéndolo o distribuyéndolo se arriesgan a multas de 30 millones de dinares iraquíes, unos $20,000.</li>
+  <li>La comisión dijo que contactará con Rockstar para impedir su venta en Irak. Rockstar y Take-Two no han comentado nada.</li>
+  <li>Las noticias no aclaran si la prohibición alcanza también a las copias digitales de PlayStation Store y Microsoft Store.</li>
+</ul>
+<p>Antes, el 19 de noviembre, la Unión de Eruditos Islámicos del Kurdistán ya había declarado el juego prohibido por motivos religiosos, pero eso no era una ley.</p>
 
 <h2>Reportado por creadores (sin confirmación oficial)</h2>
 <p>Rockstar invitó a TGG, elrubius, Davy Jones y Mike ShowSha a ver gameplay en Edimburgo sin jugarlo. Estos detalles salen de lo que contaron ellos:</p>
@@ -1545,6 +1555,7 @@ resenas = f"""
 <p>Las nominaciones de The Game Awards 2026 se anunciaron el 17 de noviembre, antes de que el juego saliera, y GTA VI está entre los candidatos a <strong>Juego del Año</strong>. Según PC Gamer y Tom's Guide, suma <strong>8 nominaciones</strong> en total. La gala es el <strong>10 de diciembre</strong> en Los Ángeles, y el público puede votar hasta el 9 de diciembre.</p>
 <p>Sus 8 candidaturas, según Push Square: <strong>Juego del Año, Mejor Dirección, Mejor Narrativa, Mejor Dirección de Arte, Mejor Banda Sonora y Música, Mejor Diseño de Audio, Mejor Interpretación</strong> (Manni L. Perez como Lucia) y <strong>Mejor Juego de Acción y Aventura</strong>. Compite por Juego del Año con 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem y The Legend of Zelda: Ocarina of Time.</p>
 <p>Además está en el <strong>Players' Voice</strong>, el premio que vota el público. Rockstar lo celebró en X el 30 de noviembre. La primera ronda, con 30 juegos, cerró el 1 de diciembre; luego quedan 10, después 5, y el ganador se anuncia en la gala.</p>
+<p>La gala, presentada por Geoff Keighley, incluye una actuación especial, <strong>"The Music of Grand Theft Auto VI"</strong>, anunciada por el propio Keighley el 4 de diciembre como algo de "una sola noche". La retransmisión es gratis y arranca a las <strong>7:30 p. m. hora del Este</strong> (4:30 p. m. del Pacífico, 00:30 del 11 de diciembre en Reino Unido). No se ha confirmado quién actúa ni qué temas suenan; algunos medios apuntan a Justice, autores de la banda sonora original, pero ni Rockstar ni The Game Awards lo han dicho. Cuando se conozcan los ganadores, los ponemos aquí.</p>
 
 <dl class="faq">
   <dt>¿Qué nota tiene GTA 6 en Metacritic?</dt><dd>99 sobre 100, la más alta de la página, empatada con Ocarina of Time. La media puede variar un poco mientras se suman reseñas.</dd>
@@ -3232,11 +3243,11 @@ CREDITOS = {
     "trucos-gta-6.html": ["VICE", "Red Bull", "Beebom", "SVG", "Gamer Tweak", "KeenGamer", "MeowDB", "Game Checklists"],
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
-    "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7"],
+    "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7", "Insider Gaming", "GTA BOOM"],
     "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
-    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer"],
+    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer", "Al Jazeera", "Arab News", "Gulf News", "Shafaq News"],
     "leaks-cyberleek.html": ["Dexerto", "iGeeksBlog", "Tech Insider", "BBC"],
     "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC"],
     "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag", "3DMGame", "Vandal", "Euronews"],
