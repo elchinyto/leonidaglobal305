@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 10 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 11 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -368,7 +368,7 @@ index = f"""
   <li><a href="trucos-gta-6.html"><span class="mile">Nuevo</span><h3>Trucos de GTA 6</h3><p>Cómo se desbloquean los 61 trucos, cómo meterlos y los códigos conocidos, incluido el de 250,000 dólares.</p></a></li>
   <li><a href="guia-principiantes-gta-6.html"><span class="mile">Nuevo</span><h3>Guía para empezar GTA 6</h3><p>Las 22 misiones del Capítulo 1, cómo no perder tu dinero y las primeras formas de ganar plata.</p></a></li>
   <li><a href="trofeos-logros-gta-6.html"><span class="mile">Nuevo</span><h3>Trofeos y logros de GTA 6</h3><p>Los 55 trofeos: el platino, los más difíciles y cómo se consigue cada uno.</p></a></li>
-  <li><a href="notas-resenas-gta-6.html"><span class="mile">Nuevo</span><h3>Reseñas y notas de GTA 6</h3><p>99 en Metacritic: las notas de IGN, GameSpot, Game Informer, Edge y más, y lo que critica la prensa.</p></a></li>
+  <li><a href="notas-resenas-gta-6.html"><span class="mile">Nuevo</span><h3>Reseñas, notas y premios de GTA 6</h3><p>Juego del Año en The Game Awards con 8 premios, 99 en Metacritic y las notas de IGN, GameSpot, Game Informer y Edge.</p></a></li>
   <li><a href="fecha-precio-ediciones.html"><span class="mile">Lanzamiento</span><h3>Fecha, precio y ediciones</h3><p>Cuánto cuesta, qué trae cada edición y cuándo se puede precargar.</p></a></li>
   <li><a href="hora-de-salida-gta-6.html"><span class="mile">Nuevo</span><h3>Hora de salida por país</h3><p>A qué hora se desbloquea GTA 6 en tu país según la PlayStation Store.</p></a></li>
   <li><a href="mapa-leonida.html"><span class="mile">Mapa</span><h3>Mapa de Leonida</h3><p>Las seis regiones confirmadas y su versión real en Florida.</p></a></li>
@@ -826,7 +826,7 @@ conf = f"""
 <ul>
   <li><strong>Qué hay:</strong> un disco duro con bocetos, versiones de trabajo del juego, documentos de la historia, diseños de personajes y material de cómo se creó el mundo de Leonida.</li>
   <li><strong>Quién lo puede ver:</strong> solo investigadores con autorización, y a partir de principios de 2027. No es una exposición abierta al público.</li>
-  <li>Xavier de Rosnay, de <strong>Justice</strong>, estuvo en el acto para depositar también la música del juego. Su <a href="musica-radios-gta-6.html">Original Score</a> sale el 11 de diciembre.</li>
+  <li>Xavier de Rosnay, de <strong>Justice</strong>, estuvo en el acto para depositar también la música del juego. Su <a href="musica-radios-gta-6.html">Original Score</a> salió el 11 de diciembre.</li>
   <li>Según la propia BnF, es la primera vez que un estudio como Rockstar le entrega a la vez el juego y el rastro de cómo se diseñó. La biblioteca guarda videojuegos desde 1992 por la ley francesa de depósito legal.</li>
 </ul>
 
@@ -1135,7 +1135,7 @@ musica = f"""
 <span class="mile">Música</span>
 <h1>GTA 6: radios, canciones, The Album y Original Score</h1>
 {UPD}
-<p class="lede">Rockstar ya mostró seis emisoras de radio de GTA 6 con locutores famosos, como Bad Bunny, Lana Del Rey y Morgan Wallen. Además, ya está en streaming <strong>Grand Theft Auto VI: The Album</strong>, con 34 canciones originales y 23 más en la Deluxe Edition, y la banda sonora original del juego es obra del dúo francés Justice, que la lanza el 11 de diciembre.</p>
+<p class="lede">Rockstar ya mostró seis emisoras de radio de GTA 6 con locutores famosos, como Bad Bunny, Lana Del Rey y Morgan Wallen. Además, ya está en streaming <strong>Grand Theft Auto VI: The Album</strong>, con 34 canciones originales y 23 más en la Deluxe Edition, y desde el 11 de diciembre ya se puede escuchar la banda sonora original del juego, obra del dúo francés Justice.</p>
 
 <h2>Las radios confirmadas</h2>
 <p>Estas son las emisoras que Rockstar presentó el 8 de octubre en su web oficial. Es solo un adelanto: el juego tendrá más.</p>
@@ -1236,8 +1236,9 @@ musica = f"""
 <h2>GTA VI: Original Score, de Justice</h2>
 <p>Es la música original que suena en el juego durante las misiones y las persecuciones, aparte de las radios y de The Album. La compuso el dúo francés <strong>Justice</strong>.</p>
 <ul>
-  <li><strong>Sale el 11 de diciembre de 2026</strong>, unas semanas después del juego.</li>
+  <li><strong>Salió el 11 de diciembre de 2026</strong>, unas semanas después del juego, y ya está en streaming.</li>
   <li><strong>30 temas</strong>, más temas extra en las versiones digitales.</li>
+  <li>El 10 de diciembre Justice tocó la música del juego en <strong>The Game Awards</strong>, donde GTA VI ganó Mejor Banda Sonora y Música. Según Rockstar, fue el estreno en directo de <strong>"My Only Vice", con The Weeknd</strong>, y de "Starting from Zero", con Michael McDonald, dos temas del Original Score.</li>
   <li>Desde el 29 de octubre ya está en streaming <strong>"Pusher"</strong>, con el DJ francés Gesaffelstein. También forma parte "Flower in a Hurricane", el tema del tráiler de lanzamiento.</li>
   <li>Se puede reservar en <strong>CD doble</strong> y en <strong>vinilo triple</strong>, normal o en edición limitada transparente.</li>
 </ul>
@@ -1284,8 +1285,8 @@ musica = f"""
   <dt>¿Qué trae la Deluxe Edition de GTA VI: The Album?</dt><dd>23 canciones nuevas de artistas como Travis Scott, 21 Savage, Offset, Anitta, Latto, Denzel Curry, Kodak Black y Overmono, que suman 57 con las 34 del álbum original.</dd>
   <dt>¿Qué artistas salen en GTA VI: The Album?</dt><dd>Travis Scott, Dua Lipa, Playboi Carti, Morgan Wallen, Rauw Alejandro, Cardi B, JENNIE, Camila Cabello, Lana Del Rey, Fuerza Regida, JHAYCO, Justice y muchos más: la lista completa de 34 canciones está arriba.</dd>
   <dt>¿Quién hace la música original de GTA 6?</dt><dd>El dúo electrónico Justice compuso la banda sonora original. Rockstar lo dio a conocer con el tráiler de lanzamiento.</dd>
-  <dt>¿Cuándo sale el Original Score de GTA 6?</dt><dd>El 11 de diciembre de 2026, en streaming, CD y vinilo. El tema "Pusher", con Gesaffelstein, ya se puede escuchar.</dd>
-  <dt>¿Qué diferencia hay entre The Album y el Original Score?</dt><dd>The Album trae 34 canciones de artistas como Travis Scott o Rauw Alejandro (57 con la Deluxe Edition) y ya está en streaming. El Original Score es la música instrumental del juego hecha por Justice y sale el 11 de diciembre.</dd>
+  <dt>¿Cuándo sale el Original Score de GTA 6?</dt><dd>Salió el 11 de diciembre de 2026, en streaming, CD y vinilo.</dd>
+  <dt>¿Qué diferencia hay entre The Album y el Original Score?</dt><dd>The Album trae 34 canciones de artistas como Travis Scott o Rauw Alejandro (57 con la Deluxe Edition) y ya está en streaming. El Original Score es la música del juego hecha por Justice y salió el 11 de diciembre.</dd>
   <dt>¿Qué es Vice City Dreamin'?</dt><dd>Un álbum de CircoLoco Records con todas las canciones de la emisora CircoLoco Records Radio del juego. Sale en marzo de 2027.</dd>
 </dl>
 {AFF}"""
@@ -1506,7 +1507,7 @@ resenas = f"""
 <span class="mile">Reseñas</span>
 <h1>Reseñas de GTA 6: 99 en Metacritic</h1>
 {UPD}
-<p class="lede">Las reseñas de GTA VI salieron el <strong>18 de noviembre</strong>, un día antes del lanzamiento, y la nota media en Metacritic quedó en <strong>99 sobre 100</strong>. Es la nota más alta de la página, empatada con The Legend of Zelda: Ocarina of Time (1998).</p>
+<p class="lede">Las reseñas de GTA VI salieron el <strong>18 de noviembre</strong>, un día antes del lanzamiento, y la nota media en Metacritic quedó en <strong>99 sobre 100</strong>. Es la nota más alta de la página, empatada con The Legend of Zelda: Ocarina of Time (1998). Y el 10 de diciembre ganó <strong>Juego del Año en The Game Awards</strong>, con 8 premios.</p>
 <div class="note"><strong>Ojo:</strong> la media de Metacritic puede moverse unas décimas mientras entran más reseñas. Por lo que se ha publicado, los medios analizaron la versión de PS5. Todavía no hay reseñas centradas en Xbox Series X|S.</div>
 
 <h2>Las notas de cada medio</h2>
@@ -1551,13 +1552,33 @@ resenas = f"""
 <h2>¿Cuánto dura?</h2>
 <p>Las reseñas no dan una duración oficial de la historia. Lo que sí cuentan los críticos son sus horas de juego: el de GAMINGbible pasó de las 70 horas y algunos medios hablan de 100 o más sin haber visto todo el mapa. La duración de 50 horas de historia que se reportó antes del lanzamiento sigue sin confirmar; la tienes en <a href="todo-lo-confirmado.html">todo lo confirmado</a>.</p>
 
-<h2>Nominado a Juego del Año en The Game Awards</h2>
-<p>Las nominaciones de The Game Awards 2026 se anunciaron el 17 de noviembre, antes de que el juego saliera, y GTA VI está entre los candidatos a <strong>Juego del Año</strong>. Según PC Gamer y Tom's Guide, suma <strong>8 nominaciones</strong> en total. La gala es el <strong>10 de diciembre</strong> en Los Ángeles, y el público puede votar hasta el 9 de diciembre.</p>
-<p>Sus 8 candidaturas, según Push Square: <strong>Juego del Año, Mejor Dirección, Mejor Narrativa, Mejor Dirección de Arte, Mejor Banda Sonora y Música, Mejor Diseño de Audio, Mejor Interpretación</strong> (Manni L. Perez como Lucia) y <strong>Mejor Juego de Acción y Aventura</strong>. Compite por Juego del Año con 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem y The Legend of Zelda: Ocarina of Time.</p>
-<p>Además está en el <strong>Players' Voice</strong>, el premio que vota el público. Rockstar lo celebró en X el 30 de noviembre. La primera ronda, con 30 juegos, cerró el 1 de diciembre; luego quedan 10, después 5, y el ganador se anuncia en la gala.</p>
-<p>La gala, presentada por Geoff Keighley, incluye una actuación especial, <strong>"The Music of Grand Theft Auto VI"</strong>, anunciada por el propio Keighley el 4 de diciembre como algo de "una sola noche". La retransmisión es gratis y arranca a las <strong>7:30 p. m. hora del Este</strong> (4:30 p. m. del Pacífico, 00:30 del 11 de diciembre en Reino Unido). No se ha confirmado quién actúa ni qué temas suenan; algunos medios apuntan a Justice, autores de la banda sonora original, pero ni Rockstar ni The Game Awards lo han dicho. Cuando se conozcan los ganadores, los ponemos aquí.</p>
+<h2>Juego del Año en The Game Awards 2026</h2>
+<p>GTA VI ganó <strong>Juego del Año</strong> en The Game Awards 2026, la gala del <strong>10 de diciembre</strong> en el Peacock Theater de Los Ángeles. Se llevó <strong>8 premios</strong>: 7 del jurado y el Players' Voice, el que vota el público. Estaba en 9 categorías y solo perdió una.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Categoría</th><th>Resultado</th></tr></thead>
+  <tbody>
+    <tr><td>Juego del Año</td><td>Ganó</td></tr>
+    <tr><td>Mejor Dirección</td><td>Ganó</td></tr>
+    <tr><td>Mejor Narrativa</td><td>Ganó</td></tr>
+    <tr><td>Mejor Banda Sonora y Música</td><td>Ganó (Justice)</td></tr>
+    <tr><td>Mejor Diseño de Audio</td><td>Ganó</td></tr>
+    <tr><td>Mejor Interpretación</td><td>Ganó (Manni L. Perez, Lucia)</td></tr>
+    <tr><td>Mejor Juego de Acción y Aventura</td><td>Ganó</td></tr>
+    <tr><td>Players' Voice (voto del público)</td><td>Ganó</td></tr>
+    <tr><td>Mejor Dirección de Arte</td><td>Perdió ante The Legend of Zelda: Ocarina of Time</td></tr>
+  </tbody>
+</table></div>
+<ul>
+  <li>En Juego del Año superó a 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem y The Legend of Zelda: Ocarina of Time.</li>
+  <li>El premio grande lo recogió <strong>Rob Nelson</strong>, de Rockstar, que dio las gracias a los fans y habló de que los equipos necesitan tiempo y recursos para hacer juegos para un jugador con historia.</li>
+  <li><strong>Manni L. Perez</strong> subió a recoger el de Mejor Interpretación por Lucia, en su primera aparición pública con el personaje.</li>
+  <li>Con estos 8, GTA VI suma 10 premios de The Game Awards en total, contando los de Juego Más Esperado de 2024 y 2025. Este año ese premio fue para The Witcher IV.</li>
+  <li>Hubo actuación de <strong>Justice</strong>, "The Music of Grand Theft Auto VI", con el estreno en directo de "My Only Vice" junto a The Weeknd y "Starting from Zero" con Michael McDonald. Más detalles en la <a href="musica-radios-gta-6.html">página de música</a>.</li>
+  <li>Rockstar no anunció nada nuevo del juego en la gala: ni tráiler, ni fecha de GTA Online, ni versión de PC.</li>
+</ul>
 
 <dl class="faq">
+  <dt>¿GTA 6 ganó el Juego del Año?</dt><dd>Sí. Ganó Juego del Año en The Game Awards 2026, el 10 de diciembre, y se llevó 8 premios en total.</dd>
   <dt>¿Qué nota tiene GTA 6 en Metacritic?</dt><dd>99 sobre 100, la más alta de la página, empatada con Ocarina of Time. La media puede variar un poco mientras se suman reseñas.</dd>
   <dt>¿Qué nota le dio IGN a GTA 6?</dt><dd>Un 10/10. GameSpot, Game Informer y Edge también le dieron un 10.</dd>
   <dt>¿Las reseñas hablan de la versión de Xbox?</dt><dd>Por ahora no. Los medios analizaron la versión de PS5. Cuando haya análisis de Xbox Series X|S, sobre todo de la Series S, lo añadimos aquí.</dd>
@@ -3209,7 +3230,7 @@ pages = {
     "trucos-gta-6.html": (trucos, "Trucos de GTA 6: todos los códigos para PS5 y Xbox | Leonida Global 305", "Los 61 trucos de GTA 6: cómo se desbloquean, cómo meter los códigos en PS5 y Xbox y los 18 códigos conocidos, incluido el de 250,000 dólares.", True),
     "guia-principiantes-gta-6.html": (principiantes, "Guía para empezar GTA 6: misiones del Capítulo 1 y dinero | Leonida Global 305", "Las 22 misiones del Capítulo 1 de GTA 6 en orden, cómo no perder tu dinero con BuckMe, RydeMe, Pay 'n' Spray y las primeras formas de ganar dinero.", True),
     "trofeos-logros-gta-6.html": (trofeos, "Trofeos y logros de GTA 6: lista completa de los 55 | Leonida Global 305", "Los 55 trofeos y logros de GTA 6: platino, oros, platas y bronces, cómo se consigue cada uno y los ocultos de la historia.", True),
-    "notas-resenas-gta-6.html": (resenas, "Reseñas de GTA 6: notas de IGN, GameSpot y Metacritic | Leonida Global 305", "GTA 6 tiene un 99 en Metacritic. Las notas de IGN, GameSpot, Game Informer, Edge, Eurogamer y más, lo que gusta y lo que critica la prensa.", True),
+    "notas-resenas-gta-6.html": (resenas, "Reseñas y premios de GTA 6: Juego del Año, IGN y Metacritic | Leonida Global 305", "GTA 6 ganó Juego del Año en The Game Awards 2026 con 8 premios y tiene un 99 en Metacritic. Las notas de IGN, GameSpot, Game Informer, Edge, Eurogamer y más, lo que gusta y lo que critica la prensa.", True),
     "revistas-gta-6.html": (revistas, "Las revistas de GTA 6: Edge, Game Informer, Dazed y más | Leonida Global 305", "Las ediciones de Edge, Game Informer, Dazed, TROISCOULEURS y LOVE dedicadas a GTA 6: fotos de los ejemplares, qué trae cada una y cómo conseguirlas.", True),
     "hora-de-salida-gta-6.html": (hora, "¿A qué hora sale GTA 6? Hora de desbloqueo por país | Leonida Global 305", "A qué hora se desbloquea GTA 6 el 19 de noviembre en España, México, Argentina, Colombia, EE.UU. y más países, según la PlayStation Store.", True),
     "trailers-gta-6.html": (trailers, "Todos los tráilers de GTA 6 y el Extended Look | Leonida Global 305", "Mira los tres tráilers oficiales de GTA 6 y el Extended Look de 27 minutos, con lo que muestra cada uno.", True),
@@ -3243,7 +3264,7 @@ CREDITOS = {
     "trucos-gta-6.html": ["VICE", "Red Bull", "Beebom", "SVG", "Gamer Tweak", "KeenGamer", "MeowDB", "Game Checklists"],
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
-    "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7", "Insider Gaming", "GTA BOOM"],
+    "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7", "Insider Gaming", "GTA BOOM", "RockstarINTEL"],
     "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
