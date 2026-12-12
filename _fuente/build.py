@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 11 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 12 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -369,7 +369,7 @@ index = f"""
   <li><a href="guia-principiantes-gta-6.html"><span class="mile">Nuevo</span><h3>Guía para empezar GTA 6</h3><p>Las 22 misiones del Capítulo 1, cómo no perder tu dinero y las primeras formas de ganar plata.</p></a></li>
   <li><a href="trofeos-logros-gta-6.html"><span class="mile">Nuevo</span><h3>Trofeos y logros de GTA 6</h3><p>Los 55 trofeos: el platino, los más difíciles y cómo se consigue cada uno.</p></a></li>
   <li><a href="notas-resenas-gta-6.html"><span class="mile">Nuevo</span><h3>Reseñas, notas y premios de GTA 6</h3><p>Juego del Año en The Game Awards con 8 premios, 99 en Metacritic y las notas de IGN, GameSpot, Game Informer y Edge.</p></a></li>
-  <li><a href="fecha-precio-ediciones.html"><span class="mile">Lanzamiento</span><h3>Fecha, precio y ediciones</h3><p>Cuánto cuesta, qué trae cada edición y cuándo se puede precargar.</p></a></li>
+  <li><a href="fecha-precio-ediciones.html"><span class="mile">Lanzamiento</span><h3>Fecha, precio y ediciones</h3><p>Cuánto cuesta, qué trae cada edición y qué se sabe de la versión de PC y del nuevo GTA Online.</p></a></li>
   <li><a href="hora-de-salida-gta-6.html"><span class="mile">Nuevo</span><h3>Hora de salida por país</h3><p>A qué hora se desbloquea GTA 6 en tu país según la PlayStation Store.</p></a></li>
   <li><a href="mapa-leonida.html"><span class="mile">Mapa</span><h3>Mapa de Leonida</h3><p>Las seis regiones confirmadas y su versión real en Florida.</p></a></li>
   <li><a href="todo-lo-confirmado.html"><span class="mile">Nuevo</span><h3>Todo lo confirmado</h3><p>Lo que contó Rockstar a IGN, Famitsu, Game Informer, Dazed, LOVE, Bloomberg y The Washington Post, como sus 33,000 NPC únicos, la donación de sus archivos a la Biblioteca Nacional de Francia y la prohibición del juego en Irak.</p></a></li>
@@ -427,7 +427,7 @@ fecha = f"""
     <tr><td>Cartas coleccionables físicas de Panini (<a href="#panini">ver abajo</a>)</td><td class="num">Diciembre de 2026</td><td><span class="tag ok">Confirmado</span></td></tr>
     <tr><td>Xbox Cloud Gaming en Xbox One y Xbox Series X|S (1:00 a.&nbsp;m. hora de Miami)</td><td class="num">19 nov 2026</td><td><span class="tag ok">Confirmado</span></td></tr>
     <tr><td>Versión de PC (<a href="#pc">ver abajo</a>)</td><td class="num">Sin fecha (reportado: primer trimestre de 2027)</td><td><span class="tag no">No anunciado</span></td></tr>
-    <tr><td>Nuevo GTA Online</td><td class="num">Sin fecha</td><td><span class="tag no">No anunciado</span></td></tr>
+    <tr><td>Nuevo GTA Online (<a href="#online">ver abajo</a>)</td><td class="num">Sin fecha (reportado: verano de 2027 o después)</td><td><span class="tag no">No anunciado</span></td></tr>
   </tbody>
 </table></div>
 <h2>Precio de cada edición</h2>
@@ -481,6 +481,14 @@ fecha = f"""
   <li>Lo único con fecha sigue siendo un reporte: GamesBeat apuntó al primer trimestre de 2027, sin confirmar. Como referencia, GTA V llegó a PC 19 meses después que a consolas y Red Dead Redemption 2, 13 meses después.</li>
   <li>Las versiones de PC no oficiales que circulan salen de material filtrado. Aparte de ser ilegales, Take-Two las está retirando.</li>
 </ul>
+<h2 id="online">GTA Online de GTA VI: reportado para el verano de 2027 (9 de diciembre)</h2>
+<p>Kotaku publicó el 9 de diciembre, citando fuentes propias, que el modo multijugador de GTA VI sigue en desarrollo y <strong>no llegaría antes del verano de 2027</strong>. <span class="tag no">Sin confirmar</span></p>
+<ul>
+  <li>Según esas fuentes, el plan era sacarlo unos <strong>seis meses después del lanzamiento</strong>, quizá primero como beta, como pasó con Red Dead Online. Otras fuentes hablan de más tarde y algunas no dan fecha.</li>
+  <li>Las mismas fuentes dicen que los rumores de un GTA Online para finales de diciembre <strong>no son ciertos</strong>.</li>
+  <li><strong>Rockstar no ha anunciado el modo online</strong>, ni su nombre ni su fecha, y no respondió a Kotaku.</li>
+  <li>Como referencia, GTA Online salió 14 días después de GTA V y la beta de Red Dead Online, 30 días después de RDR2. Con GTA VI ya han pasado más de tres semanas sin nada.</li>
+</ul>
 <h2>Lo que dijo Take-Two (9 de noviembre)</h2>
 <p>En su último informe de resultados antes del estreno, Take-Two volvió a confirmar el 19 de noviembre y dejó varios datos:</p>
 <ul>
@@ -511,7 +519,7 @@ fecha = f"""
   <dt>¿Cuándo sale GTA 6 en PC?</dt><dd>Rockstar no lo ha anunciado. En una petición de retirada del 3 de diciembre, Take-Two habló de su "lanzamiento comercial" en PC, pero sin fecha. GamesBeat reportó, citando fuentes propias, que llegaría en el primer trimestre de 2027, pero no está confirmado.</dd>
   <dt>¿Ya hay reseñas de GTA 6?</dt><dd>Sí. Las reseñas de la prensa salieron el 18 de noviembre, un día antes del lanzamiento, y el juego tiene un 99 en Metacritic. Tienes las notas de cada medio en <a href="notas-resenas-gta-6.html">reseñas y notas de GTA 6</a>.</dd>
   <dt>¿Cuánto espacio necesito para GTA 6?</dt><dd>Rockstar dice que hasta 212 GB, según la consola. El 6 de noviembre, la base de datos de la tienda de Microsoft se actualizó y lista la versión de Xbox Series X|S en 209.86 GiB, que son unos 225 GB en la unidad que usan las consolas. Esa cifra no la dio Rockstar y puede cambiar con un parche del primer día, así que lo prudente es dejar libres unos 230 GB.</dd>
-  <dt>¿Viene GTA Online incluido?</dt><dd>Rockstar no ha anunciado un modo online para el día del lanzamiento. El lanzamiento confirmado es de un jugador.</dd>
+  <dt>¿Viene GTA Online incluido?</dt><dd>No. GTA VI salió solo con modo historia y Rockstar no ha anunciado su modo online. Kotaku reportó el 9 de diciembre, citando fuentes, que no llegaría antes del verano de 2027, pero no está confirmado.</dd>
 </dl>
 {AFF}"""
 
@@ -839,6 +847,16 @@ conf = f"""
   <li>Las noticias no aclaran si la prohibición alcanza también a las copias digitales de PlayStation Store y Microsoft Store.</li>
 </ul>
 <p>Antes, el 19 de noviembre, la Unión de Eruditos Islámicos del Kurdistán ya había declarado el juego prohibido por motivos religiosos, pero eso no era una ley.</p>
+
+<h2>Rob Nelson y el "ese no es mi GTA" (9 de diciembre)</h2>
+<p>En una entrevista con Eurogamer, Rob Nelson, codirector de Rockstar North, habló de las críticas a la relación entre Jason y Lucia:</p>
+<ul>
+  <li>Rockstar ya esperaba que parte de los fans dijera <strong>"ese no es mi GTA"</strong> al ver que la historia giraba en torno a una pareja.</li>
+  <li>Según Nelson, no querían imponer la relación a nadie ni meter al jugador en una "relación pesada" que le reprocha no estar. Buscaron un equilibrio.</li>
+  <li>Le sorprendió que hubiera gente quejándose de no poder tener otras relaciones virtuales fuera de la pareja.</li>
+  <li>Su conclusión: no se puede hacer demasiado caso a las polémicas, porque nunca sabes qué es lo que va a molestar.</li>
+</ul>
+<p>Sobre el modo online, Kotaku reportó ese mismo día que no llegaría antes del verano de 2027. No está confirmado; los detalles, en <a href="fecha-precio-ediciones.html#online">fecha, precio y ediciones</a>.</p>
 
 <h2>Reportado por creadores (sin confirmación oficial)</h2>
 <p>Rockstar invitó a TGG, elrubius, Davy Jones y Mike ShowSha a ver gameplay en Edimburgo sin jugarlo. Estos detalles salen de lo que contaron ellos:</p>
@@ -3268,7 +3286,7 @@ CREDITOS = {
     "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
-    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer", "Al Jazeera", "Arab News", "Gulf News", "Shafaq News"],
+    "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "Eurogamer", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer", "Al Jazeera", "Arab News", "Gulf News", "Shafaq News"],
     "leaks-cyberleek.html": ["Dexerto", "iGeeksBlog", "Tech Insider", "BBC"],
     "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC"],
     "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag", "3DMGame", "Vandal", "Euronews"],
