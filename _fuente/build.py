@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 12 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 13 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -1002,7 +1002,24 @@ equipo = f"""
 <div class="picks">
   {pick("Decoración", "", "Imanes estilo GTA (12 piezas)", "Doce imanes de vinilo con el \"Wasted\", autos, billetes y el minimapa. Para la nevera, el casillero o el auto. Producto no oficial.", "Babymiu Wasted car adventure game fridge magnet 12 pack")}
   {pick("Parche", "", "Parche bordado \"Wasted\"", "El mensaje más famoso de la saga en un parche con velcro, para la mochila, la gorra o la chaqueta. Producto no oficial.", "Artistry Bloom Wasted patch hook and loop")}
-</div>"""
+</div>
+
+<h3>Merch oficial de GTA VI en la Rockstar Store</h3>
+<p>El 3 de diciembre Rockstar amplió la colección oficial de GTA VI en su tienda con unas 30 piezas nuevas para las fiestas. Varias se vendían antes solo en la tienda temporal de Selfridges, en Londres. Algunos precios en EE.UU.:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Producto</th><th>Precio</th></tr></thead>
+  <tbody>
+    <tr><td>Póster doble cara del mapa de Leonida y la portada (gratis con cualquier artículo físico)</td><td>$0.99</td></tr>
+    <tr><td>Camisetas: I Heart VC, Vice City Varsity, Vice Beach, Chunkee the Manatee y otras</td><td>$29.99</td></tr>
+    <tr><td>Gorra snapback de los Vice City Manatees</td><td>$29.99</td></tr>
+    <tr><td>Peluche de los Vice City Manatees</td><td>$39.99</td></tr>
+    <tr><td>Camiseta de fútbol americano de los Vice City Manatees</td><td>$69.99</td></tr>
+    <tr><td>Sudaderas Vice City Varsity y Vice Beach</td><td>$89.99</td></tr>
+    <tr><td>Diana de dardos Winmau de GTA VI</td><td>$199.99</td></tr>
+    <tr><td>Chaqueta varsity Golden Bear</td><td>$799.99</td></tr>
+  </tbody>
+</table></div>
+<div class="note"><strong>Si es para regalo de Navidad:</strong> según lo reportado, para que llegue antes del 24 de diciembre hay que pedir hasta el 14 de diciembre en EE.UU. y Europa, o hasta el 17 en Reino Unido y Canadá. Revisa los plazos en la propia tienda antes de comprar.</div>"""
 
 # ---------- Mapa real de Miami ----------
 import json as _json
@@ -3288,7 +3305,7 @@ CREDITOS = {
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
     "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "Eurogamer", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer", "Al Jazeera", "Arab News", "Gulf News", "Shafaq News"],
     "leaks-cyberleek.html": ["Dexerto", "iGeeksBlog", "Tech Insider", "BBC"],
-    "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC"],
+    "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC", "GTA BOOM", "GameLeap"],
     "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag", "3DMGame", "Vandal", "Euronews"],
     "trailers-gta-6.html": ["Rockstar Games", "Insider Gaming", "Pure Xbox", "VICE", "Wikipedia", "VideoGamer"],
     "hora-de-salida-gta-6.html": ["HappyGamer", "Beebom", "LibertyCity", "PlayStation Store", "GTA BOOM", "Inven Global", "MP1st", "All Things How", "Kotaku", "Insider Gaming", "Xbox Wire", "YouTube", "Notebookcheck", "Streams Charts", "VICE", "tbreak", "VGTimes", "SourceVI", "Game Rant"],
