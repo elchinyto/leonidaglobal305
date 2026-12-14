@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 13 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 14 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -359,7 +359,7 @@ index = f"""
   <li><a href="actualizaciones-gta-6.html"><span class="mile">Nuevo</span><h3>Actualizaciones de GTA 6</h3><p>Qué arregla el parche del 8 de diciembre: Fully Catered, Power Play, The Cartel Heist y el autoguardado.</p></a></li>
   <li><a href="policia-estrellas-gta-6.html"><span class="mile">Nuevo</span><h3>Cómo perder a la policía en GTA 6</h3><p>Qué significa cada estrella, los iconos de heat y cómo escapar sin perder tu dinero.</p></a></li>
   <li><a href="autos-raros-gta-6.html"><span class="mile">Nuevo</span><h3>Autos raros de GTA 6</h3><p>Dónde están el Infernus, el Hellfire, el Toros dorado y los autos de Randy, a qué hora salen y cómo quedártelos.</p></a></li>
-  <li><a href="misiones-gta-6.html"><span class="mile">Nuevo</span><h3>Misiones de GTA 6</h3><p>Las 91 misiones de los 5 capítulos en orden, cuáles son de Jason o Lucia y las secundarias que se pierden.</p></a></li>
+  <li><a href="misiones-gta-6.html"><span class="mile">Nuevo</span><h3>Misiones de GTA 6</h3><p>Las 91 misiones de los 5 capítulos en orden, cuáles son de Jason o Lucia, las secundarias que se pierden y cómo funciona el final.</p></a></li>
   <li><a href="casas-seguras-garajes-gta-6.html"><span class="mile">Nuevo</span><h3>Casas seguras y garajes de GTA 6</h3><p>Dónde viven Jason y Lucia en cada capítulo, los ocho garajes con sus precios y el trofeo Little Boxes.</p></a></li>
   <li><a href="armas-gta-6.html"><span class="mile">Nuevo</span><h3>Armas de GTA 6</h3><p>Ammu-Nation, el casillero y el maletero, y las más de cien armas únicas de icono amarillo.</p></a></li>
   <li><a href="coleccionables-gta-6.html"><span class="mile">Nuevo</span><h3>Coleccionables de GTA 6</h3><p>Flamencos de cocaína, cartas, WAiNK, tesoros de Kenton y meditación: cuántos hay, cuántos pide el 100% y cuál se pierde.</p></a></li>
@@ -463,6 +463,7 @@ fecha = f"""
   <li>Son jugadores, no copias vendidas: Sony no dio cifras de ventas.</li>
   <li><strong>Estimación, no oficial:</strong> la firma de análisis Alinea Analytics calcula unos <strong>45 millones de copias</strong> vendidas al cierre del fin de semana (unos 33.7 millones en PS5 y 11.2 millones en Xbox Series X|S), más de 4,000 millones de dólares y unos 40.8 millones de jugadores el domingo 22. Take-Two no ha confirmado esas cifras.</li>
   <li><strong>Nueva estimación (27 de noviembre), tampoco oficial:</strong> Alinea Analytics sube su cálculo a unos <strong>53 millones de copias</strong> y unos 4,700 millones de dólares, con cerca de 13 millones en Xbox. Ni Rockstar ni Take-Two han dado una cifra de ventas desde la del primer día.</li>
+  <li><strong>Última estimación (10 de diciembre), tampoco oficial:</strong> Alinea Analytics calcula ya unos <strong>60 millones de copias</strong> en unas tres semanas. A GTA V le costó más de dos años llegar a esa cifra. Otro rastreador, PS Store DB, da una cifra parecida y calcula que más de tres de cada cuatro copias son de PS5. Take-Two no ha confirmado ninguna de estas cifras.</li>
 </ul>
 <h2>Ventas del primer día: 3,790 millones de dólares (20 de noviembre)</h2>
 <p>Take-Two publicó un comunicado oficial con las primeras cifras del lanzamiento:</p>
@@ -1189,6 +1190,13 @@ musica = f"""
   <li>La lista que se filtró el 14 de noviembre, cuando una tienda vendió un vinilo antes de tiempo, era correcta: la oficial tiene los mismos artistas en el mismo orden.</li>
 </ul>
 
+<h3>Número 1 en el Billboard 200</h3>
+<ul>
+  <li><strong>Es la primera banda sonora de un videojuego que llega al número 1</strong> de la Billboard 200, la lista de álbumes más vendidos de Estados Unidos. Antes, ninguna había entrado siquiera en el top 10.</li>
+  <li>Debutó en lo más alto con <strong>165,000 unidades</strong> en su primera semana, la mejor semana de la historia para un disco de videojuego.</li>
+  <li>Repitió como número 1 en su segunda semana (lista del 12 de diciembre) con <strong>109,000 unidades</strong>, un 34% menos. Ninguna banda sonora pasaba sus dos primeras semanas en el número 1 desde la de <em>A Star Is Born</em>, en 2018.</li>
+</ul>
+
 <h3>La lista oficial de The Album (34 canciones)</h3>
 <div class="tbl"><table>
   <thead><tr><th>#</th><th>Artista</th><th>Canción</th></tr></thead>
@@ -1321,6 +1329,7 @@ musica = f"""
   <dt>¿Qué artistas salen en GTA VI: The Album?</dt><dd>Travis Scott, Dua Lipa, Playboi Carti, Morgan Wallen, Rauw Alejandro, Cardi B, JENNIE, Camila Cabello, Lana Del Rey, Fuerza Regida, JHAYCO, Justice y muchos más: la lista completa de 34 canciones está arriba.</dd>
   <dt>¿Quién hace la música original de GTA 6?</dt><dd>El dúo electrónico Justice compuso la banda sonora original. Rockstar lo dio a conocer con el tráiler de lanzamiento.</dd>
   <dt>¿Cuándo sale el Original Score de GTA 6?</dt><dd>Salió el 11 de diciembre de 2026, en streaming, CD y vinilo.</dd>
+  <dt>¿El álbum de GTA 6 fue número 1?</dt><dd>Sí. GTA VI: The Album fue número 1 en la Billboard 200 sus dos primeras semanas. Es la primera banda sonora de un videojuego que lo consigue.</dd>
   <dt>¿Qué diferencia hay entre The Album y el Original Score?</dt><dd>The Album trae 34 canciones de artistas como Travis Scott o Rauw Alejandro (57 con la Deluxe Edition) y ya está en streaming. El Original Score es la música del juego hecha por Justice y salió el 11 de diciembre.</dd>
   <dt>¿Qué es Vice City Dreamin'?</dt><dd>Un álbum de CircoLoco Records con todas las canciones de la emisora CircoLoco Records Radio del juego. Sale en marzo de 2027.</dd>
 </dl>
@@ -2550,7 +2559,19 @@ misiones = f"""
 <ul>
   <li><strong>Tourist Trap (Capítulo 1):</strong> abre la recta final del capítulo y te quita la casa de Jason. Haz un guardado manual antes y mete tu dinero en el ahorro familiar de BuckMe, porque el efectivo se pierde (lo explicamos en la <a href="guia-principiantes-gta-6.html">guía para empezar</a>).</li>
   <li><strong>Checking Out (Capítulo 2):</strong> cierra el capítulo y os muda a Vice City. El motel deja de ser vuestra casa. Termina antes lo que tengas pendiente en Port Gellhorn.</li>
+  <li><strong>Protective Custody (Capítulo 5):</strong> el último punto sin retorno del juego. Lo explicamos justo abajo.</li>
   <li><strong>The Cartel Heist y VCIA Takedown:</strong> son los dos grandes golpes de la historia. Haz antes todas sus misiones de preparación. Cómo funcionan, en la guía de <a href="robos-atracos-gta-6.html">robos y atracos</a>.</li>
+</ul>
+
+<h2>El final: "Proceed" o "Postpone" y qué pasa después</h2>
+<p>Sin destripar la historia, esto es lo que conviene saber antes de terminarla:</p>
+<ul>
+  <li>Después de <strong>Operation Savage Glory</strong> aparece en el mapa la reunión con Abe. En la puerta de su oficina el juego te deja elegir entre <strong>Proceed</strong> (seguir) y <strong>Postpone</strong> (dejarlo para luego). No hay tiempo límite.</li>
+  <li><strong>Postpone</strong> te devuelve al mundo abierto y el icono de la misión se queda en el mapa para cuando quieras volver.</li>
+  <li><strong>Proceed</strong> es el punto sin retorno: arranca Protective Custody y las últimas misiones van seguidas hasta los créditos. Según PC Gamer, el tramo final dura alrededor de una hora y no se puede guardar en medio.</li>
+  <li><strong>Hay más de un final.</strong> Dentro de la misión hay una decisión que cambia el desenlace, y según las guías uno de los finales solo es posible si tienes <strong>2 millones de dólares</strong> en el ahorro familiar de BuckMe antes de seguir. Tener el dinero no lo garantiza: las decisiones posteriores también cuentan.</li>
+  <li><strong>Haz un guardado manual antes de elegir Proceed</strong> y no lo sobrescribas. Así puedes ver los otros finales sin rejugar horas de historia.</li>
+  <li>Después de los créditos <strong>puedes seguir jugando</strong> en el mundo abierto con Jason y Lucia: actividades, coleccionables, misiones secundarias y compras siguen ahí.</li>
 </ul>
 
 <h2>Misiones secundarias que se pueden perder</h2>
@@ -2571,6 +2592,8 @@ misiones = f"""
   <dt>¿Cuántas misiones tiene GTA 6?</dt><dd>91 misiones principales repartidas en 5 capítulos, sin contar las secundarias ni las actividades. Algunas guías dan cifras más altas porque cuentan cada paso por separado.</dd>
   <dt>¿Cuánto dura la historia de GTA 6?</dt><dd>Según las guías, entre 60 y 80 horas. Rob Nelson, de Rockstar North, contó que su partida le llevó unas 80 horas.</dd>
   <dt>¿Cuál es la última misión de GTA 6?</dt><dd>The End of the Road, la séptima del Capítulo 5.</dd>
+  <dt>¿Se puede seguir jugando después de terminar GTA 6?</dt><dd>Sí. Tras los créditos vuelves al mundo abierto con Jason y Lucia y puedes terminar actividades, coleccionables y misiones secundarias.</dd>
+  <dt>¿Cuántos finales tiene GTA 6?</dt><dd>Más de uno. Una decisión durante Protective Custody cambia el desenlace, y según las guías uno de los finales pide tener 2 millones de dólares en el ahorro familiar. Guarda a mano antes de elegir Proceed.</dd>
   <dt>¿Se pueden repetir misiones en GTA 6?</dt><dd>No. No hay repetición de misiones, así que guarda a mano antes de las importantes.</dd>
   <dt>¿Cuándo se puede cambiar entre Jason y Lucia?</dt><dd>Desde el Capítulo 3, al llegar a Vice City.</dd>
   <dt>¿Me puedo perder misiones?</dt><dd>Solo algunas secundarias con reloj de arena. Las principales no se pierden.</dd>
@@ -3290,7 +3313,7 @@ CREDITOS = {
     "actualizaciones-gta-6.html": ["Rockstar Games", "VICE", "Pure Xbox", "Insider Gaming", "GTA VI News", "VGTimes", "PC Games Hardware", "Instant Gaming News"],
     "policia-estrellas-gta-6.html": ["GTABase", "KeenGamer", "Red Bull", "Dexerto", "Beebom", "Mobalytics"],
     "autos-raros-gta-6.html": ["Macetes GTA 6", "GTABay", "Leonida Players", "Prodigy Gamers", "GTA Culture", "Gameta", "PowerPyx", "GTA BOOM"],
-    "misiones-gta-6.html": ["PC Gamer", "Game Rant", "KeenGamer", "PowerPyx", "Beebom"],
+    "misiones-gta-6.html": ["PC Gamer", "Game Rant", "KeenGamer", "PowerPyx", "Beebom", "VGC", "Dot Esports", "games.gg"],
     "casas-seguras-garajes-gta-6.html": ["GTABase", "Game Rant", "Timesaver", "FinalBoss", "BoostBase", "GTA BOOM", "Insider Gaming", "GTA Wiki"],
     "armas-gta-6.html": ["Insider Gaming", "PowerPyx", "Dexerto", "GTABase", "GamesRadar+", "AllGTAWorld"],
     "coleccionables-gta-6.html": ["PowerPyx", "GameTrek", "The Games Wiki", "VICE", "Red Bull"],
@@ -3300,13 +3323,13 @@ CREDITOS = {
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
     "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7", "Insider Gaming", "GTA BOOM", "RockstarINTEL"],
-    "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming"],
+    "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming", "PC Guide"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
     "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "Eurogamer", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer", "Al Jazeera", "Arab News", "Gulf News", "Shafaq News"],
     "leaks-cyberleek.html": ["Dexerto", "iGeeksBlog", "Tech Insider", "BBC"],
     "equipo-gta-6.html": ["RTINGS", "TechRadar", "GamesRadar", "Windows Central", "Turtle Beach", "PC Gamer", "PlayStation Blog", "Kotaku", "Insider Gaming", "Game Informer", "VGC", "GTA BOOM", "GameLeap"],
-    "musica-radios-gta-6.html": ["Rockstar Games", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag", "3DMGame", "Vandal", "Euronews"],
+    "musica-radios-gta-6.html": ["Rockstar Games", "Game Informer", "Music Times", "RTTNews", "Forbes", "Kotaku", "Consequence", "G2A News", "Insider Gaming", "Stereogum", "VICE", "VGC", "Revolt", "Beebom", "VideoGamer", "NME", "Dexerto", "GamesRadar+", "Variety", "DancehallMag", "3DMGame", "Vandal", "Euronews"],
     "trailers-gta-6.html": ["Rockstar Games", "Insider Gaming", "Pure Xbox", "VICE", "Wikipedia", "VideoGamer"],
     "hora-de-salida-gta-6.html": ["HappyGamer", "Beebom", "LibertyCity", "PlayStation Store", "GTA BOOM", "Inven Global", "MP1st", "All Things How", "Kotaku", "Insider Gaming", "Xbox Wire", "YouTube", "Notebookcheck", "Streams Charts", "VICE", "tbreak", "VGTimes", "SourceVI", "Game Rant"],
     "revistas-gta-6.html": ["Edge", "GamesRadar+", "Game Informer", "Dazed", "TROISCOULEURS", "mk2", "LOVE", "GTA Intel", "Beebom", "GTAVice.net"],
