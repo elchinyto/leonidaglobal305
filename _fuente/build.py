@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 14 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 15 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -1647,6 +1647,8 @@ trofeos = f"""
     <tr><td>Ocultos (historia y secretos)</td><td class="num">28</td></tr>
   </tbody>
 </table></div>
+
+<div class="note"><strong>Suspensiones en Xbox por un logro (13 y 14 de diciembre):</strong> varios jugadores de Xbox recibieron bloqueos de comunicación de unos dos días (actividad, mensajes y chat de voz) después de que el logro del capítulo 2, <strong>T**s Ass Drug Money</strong>, apareciera en su feed de actividad público. Lo más probable, según lo reportado, es que otros usuarios denunciaran ese contenido y la moderación automática actuara sola. El 14 de diciembre el soporte de Xbox reconoció que esas cuentas se suspendieron por error, dijo que ya aplicó una solución y que está retirando las suspensiones. Ganar el logro no te banea, y en PS5 no se ha reportado nada parecido con el trofeo.</div>
 
 <h2>Los trofeos más difíciles</h2>
 <ul>
@@ -3321,7 +3323,7 @@ CREDITOS = {
     "robos-atracos-gta-6.html": ["Respawndex", "Timesaver", "ViceCityHQ", "HappyGamer", "MetaForge"],
     "trucos-gta-6.html": ["VICE", "Red Bull", "Beebom", "SVG", "Gamer Tweak", "KeenGamer", "MeowDB", "Game Checklists"],
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
-    "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing"],
+    "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing", "Notebookcheck", "MP1st", "PowerUp Gaming", "Insider Gaming", "Kotaku"],
     "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7", "Insider Gaming", "GTA BOOM", "RockstarINTEL"],
     "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming", "PC Guide"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
