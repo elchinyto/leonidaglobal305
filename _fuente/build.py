@@ -249,7 +249,7 @@ AFF = """<aside class="aff" aria-label="Recomendados">
   <p style="margin:.3em 0 0">Teles, monitores, SSD y accesorios para GTA 6, con opciones económicas y de gama alta: <a href="equipo-gta-6.html">ver el equipo recomendado</a>.</p>
 </aside>"""
 AD = '<div class="ad" aria-hidden="true">Espacio publicitario</div>'
-UPD = '<p class="updated">Actualizado: 15 de diciembre de 2026</p>'
+UPD = '<p class="updated">Actualizado: 16 de diciembre de 2026</p>'
 
 COLECCIONISTA = """
 <h2>Caja de coleccionista: The Goodtime State – Vice City Collection</h2>
@@ -482,6 +482,7 @@ fecha = f"""
   <li>Lo único con fecha sigue siendo un reporte: GamesBeat apuntó al primer trimestre de 2027, sin confirmar. Como referencia, GTA V llegó a PC 19 meses después que a consolas y Red Dead Redemption 2, 13 meses después.</li>
   <li>Las versiones de PC no oficiales que circulan salen de material filtrado. Aparte de ser ilegales, Take-Two las está retirando.</li>
 </ul>
+<div class="note"><strong>Cuidado con los "ports" de GTA 6 para PC (15 de diciembre).</strong> La empresa de ciberseguridad Bitdefender avisó de un repositorio de GitHub que se presenta como "investigación" de una versión de escritorio de GTA VI y tiene un botón para descargar el "port". En realidad lleva a un ZIP con contraseña que instala un <strong>troyano de puerta trasera</strong>: da al atacante acceso completo al PC, se queda instalado aunque reinicies y puede descargar y ejecutar más programas maliciosos. Sus consejos: no fiarse de algo solo porque esté en GitHub, desconfiar de los archivos comprimidos con contraseña y no pegar comandos en PowerShell. Si ya lo ejecutaste, desconecta el PC, guarda tus archivos personales, reinstala Windows y cambia desde otro dispositivo las contraseñas de correo, juegos y banco, con verificación en dos pasos. GTA VI solo existe oficialmente en PS5 y Xbox Series X|S.</div>
 <h2 id="online">GTA Online de GTA VI: reportado para el verano de 2027 (9 de diciembre)</h2>
 <p>Kotaku publicó el 9 de diciembre, citando fuentes propias, que el modo multijugador de GTA VI sigue en desarrollo y <strong>no llegaría antes del verano de 2027</strong>. <span class="tag no">Sin confirmar</span></p>
 <ul>
@@ -3325,7 +3326,7 @@ CREDITOS = {
     "guia-principiantes-gta-6.html": ["Push Square", "VGC", "Kotaku", "GTABase", "NoobFeed", "Beebom", "GTA BOOM"],
     "trofeos-logros-gta-6.html": ["PC Gamer", "CULTR", "TechWiser", "Of Zen and Computing", "Notebookcheck", "MP1st", "PowerUp Gaming", "Insider Gaming", "Kotaku"],
     "notas-resenas-gta-6.html": ["Metacritic", "Push Square", "PC Guide", "PC Gamer", "GAMINGbible", "Forbes", "Tom's Guide", "ABC7", "Insider Gaming", "GTA BOOM", "RockstarINTEL"],
-    "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming", "PC Guide"],
+    "fecha-precio-ediciones.html": ["Rockstar Games", "Gamereactor", "Vandal", "Alinea Analytics", "Wolf's Gaming Blog", "VGTimes", "Panini America", "Screen Rant", "Take-Two Interactive", "Gfinity", "tbreak", "SVG", "GTA Intel", "GamesBeat", "Insider Gaming", "GTA BOOM", "Digit", "Kotaku", "Notebookcheck", "RockstarINTEL", "Yahoo Finance", "Xbox Wire", "PlayStation Blog", "GamesRadar+", "Sensor Tower", "NewsCase", "Gematsu", "TweakTown", "Wccftech", "Rectify Gaming", "PC Guide", "Bitdefender"],
     "mapa-leonida.html": ["Rockstar Games", "LOVE", "Beebom", "All Things How"],
     "personajes.html": ["Rockstar Games", "TechRadar", "PC Gamer", "Dazed", "LOVE", "Associated Press", "Push Square"],
     "todo-lo-confirmado.html": ["IGN", "Famitsu", "Kinda Funny", "Game Informer", "Dazed", "LOVE", "Bloomberg (Jason Schreier)", "PC Gamer", "Kotaku", "Insider Gaming", "GTAVice.net", "iGrandTheftAuto", "Inven Global", "Edge", "GamesRadar+", "Beebom", "GTA BOOM", "Dexerto", "VICE", "TweakTown", "Yahoo Finance", "Forbes", "Xbox Wire", "PlayStation Blog", "VGC", "VideoGamer", "Gematsu", "The New York Times", "Notebookcheck", "Tech4Gamers", "2K", "Beebom", "ComicBook.com", "The Washington Post", "Eurogamer", "VGTimes", "PlayStationInfo", "Euronews", "KeenGamer", "Al Jazeera", "Arab News", "Gulf News", "Shafaq News"],
